@@ -40,7 +40,7 @@
       "title": { "en": "UPLACED & Madrigal Ensemble", "es": "UPLACED y Conjunto de Madrigalistas" },
       "place": { "en": "Valparaíso, Chile", "es": "Valparaíso, Chile" },
       "description": {
-        "en": "Music Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
+        "en": "Music Education Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
         "es": "Profesor de Educación Musical, Licenciado en Educación y Magíster en Administración Educacional mención Gestión en Sistemas Educativos en UPLACED (2008* y 2012**), y barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)."
       }
     },
@@ -73,8 +73,8 @@
       "title": { "en": "University of Oldenburg (Germany)", "es": "Universidad de Oldenburg (Alemania)" },
       "place": { "en": "Oldenburg, Germany", "es": "Oldenburg, Alemania" },
       "description": {
-        "en": "Invited Instructor under the Erasmus+ Programme at the University of Oldenburg, and conference/congress participation in Germany.",
-        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg, y participación en congresos/conferencias en Alemania."
+        "en": "Invited Professor under the Erasmus+ Programme at the University of Oldenburg.",
+        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg."
       }
     },
     {
@@ -191,7 +191,7 @@
   "experience": [
     {
       "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
-      "title": { "en": "Research Academic", "es": "Académico Investigador" },
+      "title": { "en": "Research Professor", "es": "Académico Investigador" },
       "institution": {
         "en": "Frontier Research Center, University of La Serena (ULS)",
         "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
@@ -203,7 +203,7 @@
     },
     {
       "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
-      "title": { "en": "Assistant Faculty Member", "es": "Planta Académica de categoría Asistente" },
+      "title": { "en": "Assistant Professor", "es": "Planta Académica de categoría Asistente" },
       "institution": {
         "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
         "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
@@ -296,7 +296,7 @@
     {
       "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
       "degree": {
-        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
+        "en": "Doctor of Humanities and Social Sciences with International Mention",
         "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
       },
       "institution": {
@@ -325,10 +325,10 @@
   ],
   "publicationsWosScopus": [
     {
-      "year": "forthcoming",
-      "type": { "en": "WoS & Scopus · Forthcoming", "es": "WoS y Scopus · En prensa" },
+      "year": "2026",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
       "title": "Angel-Alvarado, R., Schmidt, P., & López-Íñiguez, G. (forthcoming). Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education.",
-      "venue": "Music Education Research",
+      "venue": "Music Education Research, 28(5), 652-665",
       "url": "https://doi.org/10.1080/14613808.2026.2710640"
     },
     {
