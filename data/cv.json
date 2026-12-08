@@ -56,25 +56,135 @@
       }
     },
     {
-      "id": "helsinki",
-      "shortLabel": { "en": "Helsinki", "es": "Helsinki" },
-      "period": { "en": "January – May 2018", "es": "Enero – Mayo 2018" },
-      "title": { "en": "Sibelius Academy (Uniarts Helsinki)", "es": "Academia Sibelius (Universidad de las Artes Helsinki)" },
-      "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+      "id": "granada",
+      "shortLabel": { "en": "Granada", "es": "Granada" },
+      "period": { "en": "February 2026", "es": "Febrero 2026" },
+      "title": { "en": "University of Granada", "es": "Universidad de Granada" },
+      "place": { "en": "Granada, Spain", "es": "Granada, España" },
       "description": {
-        "en": "Visiting doctoral student stay at the Sibelius Academy, University of the Arts Helsinki.",
-        "es": "Estudiante de doctorado visitante en la Academia Sibelius, Universidad de las Artes Helsinki."
+        "en": "Academic stay within the Doctoral Programme in Educational Sciences at the University of Granada.",
+        "es": "Estancia académica en el Programa de Doctorado en Ciencias de la Educación de la Universidad de Granada."
       }
     },
     {
-      "id": "europe",
-      "shortLabel": { "en": "Granada & Oldenburg", "es": "Granada y Oldenburg" },
-      "period": { "en": "March 2025 & February 2026", "es": "Marzo 2025 y Febrero 2026" },
-      "title": { "en": "Academic Stays: University of Granada & University of Oldenburg", "es": "Estancias Académicas: Universidad de Granada y Universidad de Oldenburg" },
-      "place": { "en": "Granada, Spain & Oldenburg, Germany", "es": "Granada, España y Oldenburg, Alemania" },
+      "id": "oldenburg",
+      "shortLabel": { "en": "Oldenburg", "es": "Oldenburg" },
+      "period": { "en": "March 2025", "es": "Marzo 2025" },
+      "title": { "en": "University of Oldenburg (Germany)", "es": "Universidad de Oldenburg (Alemania)" },
+      "place": { "en": "Oldenburg, Germany", "es": "Oldenburg, Alemania" },
       "description": {
-        "en": "Doctoral Programme in Educational Sciences, University of Granada (February 2026) and Erasmus+ Programme, University of Oldenburg (March 2025).",
-        "es": "Doctorado en Ciencias de la Educación, Universidad de Granada (febrero 2026) y Programa Erasmus+, Universidad de Oldenburg (marzo 2025)."
+        "en": "Academic stay under the Erasmus+ Programme at the University of Oldenburg, and conference/congress participation in Germany.",
+        "es": "Estancia académica en el marco del Programa Erasmus+ en la Universidad de Oldenburg, y participación en congresos/conferencias en Alemania."
+      }
+    },
+    {
+      "id": "helsinki",
+      "shortLabel": { "en": "Helsinki (Finland)", "es": "Helsinki (Finlandia)" },
+      "period": { "en": "Jan–May 2018 & 2024", "es": "Ene–May 2018 y 2024" },
+      "title": { "en": "Sibelius Academy & 36th ISME World Conference", "es": "Academia Sibelius y 36ª Conferencia Mundial ISME" },
+      "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+      "description": {
+        "en": "Visiting doctoral student stay at the Sibelius Academy (2018) and presentation at the 36th ISME World Conference (2024).",
+        "es": "Estancia como estudiante de doctorado visitante en la Academia Sibelius (2018) y ponencia en la 36ª Conferencia Mundial ISME (2024)."
+      }
+    },
+    {
+      "id": "estonia",
+      "shortLabel": { "en": "Tallinn (Estonia)", "es": "Tallin (Estonia)" },
+      "period": { "en": "2024", "es": "2024" },
+      "title": { "en": "ISME MISTEC International Seminar", "es": "Seminario Internacional ISME MISTEC" },
+      "place": { "en": "Estonian Academy of Music and Theatre, Tallinn, Estonia", "es": "Academia de Música y Teatro de Estonia, Tallin, Estonia" },
+      "description": {
+        "en": "Conference presentation at the 2024 International Seminar of the ISME Music in Schools and Teacher Education Commission.",
+        "es": "Participación con ponencia en el Seminario Internacional 2024 de la Comisión de Educación Musical Escolar y Formación Docente de ISME."
+      }
+    },
+    {
+      "id": "mexico",
+      "shortLabel": { "en": "Veracruz (Mexico)", "es": "Veracruz (México)" },
+      "period": { "en": "2023", "es": "2023" },
+      "title": { "en": "XIII International Symposium on Sociology of Music Education", "es": "XIII Simposio Internacional de Sociología de la Educación Musical" },
+      "place": { "en": "Universidad Veracruzana, Mexico", "es": "Universidad Veracruzana, México" },
+      "description": {
+        "en": "Conference presentation on Capitalocene and music education from socio-ecological and humanising perspectives.",
+        "es": "Ponencia sobre Capitaloceno y educación musical desde perspectivas socioecológicas y humanizadoras."
+      }
+    },
+    {
+      "id": "norway",
+      "shortLabel": { "en": "Norway", "es": "Noruega" },
+      "period": { "en": "2021", "es": "2021" },
+      "title": { "en": "12th Biennial ISSME Symposium", "es": "12º Simposio Internacional Bienal ISSME" },
+      "place": { "en": "Inland Norway University of Applied Sciences, Norway", "es": "Universidad de Ciencias Aplicadas del Interior de Noruega, Noruega" },
+      "description": {
+        "en": "Conference presentation on overcoming music education inequities day-to-day in Chile.",
+        "es": "Ponencia sobre la superación cotidiana de las inequidades en la educación musical en Chile."
+      }
+    },
+    {
+      "id": "brazil",
+      "shortLabel": { "en": "Montenegro (Brazil)", "es": "Montenegro (Brasil)" },
+      "period": { "en": "2020–2021", "es": "2020–2021" },
+      "title": { "en": "International Meetings on Music Education (PPGED-Uergs)", "es": "Encuentros Internacionales de Educación Musical (PPGED-Uergs)" },
+      "place": { "en": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brazil", "es": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil" },
+      "description": {
+        "en": "Lectures presented at the 1st and 2nd International Meetings on Music Education hosted by PPGED-Uergs.",
+        "es": "Conferencias presentadas en el 1º y 2º Encuentro Internacional de Educación Musical organizados por PPGED-Uergs."
+      }
+    },
+    {
+      "id": "argentina",
+      "shortLabel": { "en": "Resistencia (Argentina)", "es": "Resistencia (Argentina)" },
+      "period": { "en": "2019", "es": "2019" },
+      "title": { "en": "XII Latin American & IV Pan American ISME Conference", "es": "XII Conferencia Regional Latinoamericana y IV Panamericana ISME" },
+      "place": { "en": "Resistencia, Argentina", "es": "Resistencia, Argentina" },
+      "description": {
+        "en": "Paper presentation on the lack of music classrooms as a reflection of educational model crisis.",
+        "es": "Ponencia sobre la carencia de aulas de música como reflejo de la crisis del modelo educativo."
+      }
+    },
+    {
+      "id": "latvia",
+      "shortLabel": { "en": "Jelgava (Latvia)", "es": "Jelgava (Letonia)" },
+      "period": { "en": "2018", "es": "2018" },
+      "title": { "en": "26th EAS Conference", "es": "26ª Conferencia EAS" },
+      "place": { "en": "European Association for Music in Schools, Jelgava, Latvia", "es": "Asociación Europea de Música en las Escuelas, Jelgava, Letonia" },
+      "description": {
+        "en": "Paper presentation on teaching musical competences and didactical situations in Navarrese schools.",
+        "es": "Ponencia sobre enseñanza de competencias musicales y situaciones didácticas en centros escolares navarros."
+      }
+    },
+    {
+      "id": "denmark",
+      "shortLabel": { "en": "Copenhagen (Denmark)", "es": "Copenhague (Dinamarca)" },
+      "period": { "en": "2017", "es": "2017" },
+      "title": { "en": "ECER — European Conference on Educational Research", "es": "ECER — Conferencia Europea de Investigación Educativa" },
+      "place": { "en": "European Educational Research Association, Copenhagen, Denmark", "es": "Asociación Europea de Investigación Educativa, Copenhague, Dinamarca" },
+      "description": {
+        "en": "Paper presentation on design-based research and didactical engineering in music education.",
+        "es": "Ponencia sobre investigación basada en el diseño e ingeniería didáctica en educación musical."
+      }
+    },
+    {
+      "id": "ireland",
+      "shortLabel": { "en": "Dublin (Ireland)", "es": "Dublín (Irlanda)" },
+      "period": { "en": "2016", "es": "2016" },
+      "title": { "en": "ECER — Dublin", "es": "ECER — Dublín" },
+      "place": { "en": "European Educational Research Association, Dublin, Ireland", "es": "Asociación Europea de Investigación Educativa, Dublín, Irlanda" },
+      "description": {
+        "en": "Poster and Pecha Kucha presentation on the impact of key competences on music education in Spain.",
+        "es": "Póster y Pecha Kucha sobre el impacto de las competencias clave en la educación musical en España."
+      }
+    },
+    {
+      "id": "cuba",
+      "shortLabel": { "en": "Havana (Cuba)", "es": "La Habana (Cuba)" },
+      "period": { "en": "2015", "es": "2015" },
+      "title": { "en": "International Congress PEDAGOGÍA 2015", "es": "Congreso Internacional PEDAGOGÍA 2015" },
+      "place": { "en": "Havana, Cuba", "es": "La Habana, Cuba" },
+      "description": {
+        "en": "Paper presentation on music education disciplinary training in Chilean primary teacher education programs.",
+        "es": "Ponencia sobre formación disciplinar en educación musical en carreras de Pedagogía General Básica en Chile."
       }
     }
   ],
