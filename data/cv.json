@@ -2,10 +2,22 @@
   "mapNodes": [
     {
       "id": "laserena",
-      "shortLabel": { "en": "La Serena", "es": "La Serena" },
-      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
-      "title": { "en": "Frontier Research Center & IIMEDUCA", "es": "Centro de Investigación de Fronteras e IIMEDUCA" },
-      "place": { "en": "University of La Serena (ULS), La Serena, Chile", "es": "Universidad de La Serena (ULS), La Serena, Chile" },
+      "shortLabel": {
+        "en": "La Serena",
+        "es": "La Serena"
+      },
+      "period": {
+        "en": "January 2026 – Present",
+        "es": "Enero 2026 – Actualidad"
+      },
+      "title": {
+        "en": "Frontier Research Center & IIMEDUCA",
+        "es": "Centro de Investigación de Fronteras e IIMEDUCA"
+      },
+      "place": {
+        "en": "University of La Serena (ULS), La Serena, Chile",
+        "es": "Universidad de La Serena (ULS), La Serena, Chile"
+      },
       "description": {
         "en": "Research Professor at the Frontier Research Center, Senior Researcher at IIMEDUCA, and Doctoral Faculty in Education.",
         "es": "Académico Investigador en el Centro de Investigación de Fronteras, Investigador Senior en IIMEDUCA y Claustro Doctorado en Educación."
@@ -13,10 +25,22 @@
     },
     {
       "id": "santiago",
-      "shortLabel": { "en": "Santiago", "es": "Santiago" },
-      "period": { "en": "2013 – 2025", "es": "2013 – 2025" },
-      "title": { "en": "UAH, UAHC & University of Chile", "es": "UAH, UAHC y Universidad de Chile" },
-      "place": { "en": "Santiago, Chile", "es": "Santiago de Chile" },
+      "shortLabel": {
+        "en": "Santiago",
+        "es": "Santiago"
+      },
+      "period": {
+        "en": "2013 – 2025",
+        "es": "2013 – 2025"
+      },
+      "title": {
+        "en": "UAH, UAHC & University of Chile",
+        "es": "UAH, UAHC y Universidad de Chile"
+      },
+      "place": {
+        "en": "Santiago, Chile",
+        "es": "Santiago de Chile"
+      },
       "description": {
         "en": "Assistant Professor at Universidad Alberto Hurtado (2019–2025), PI of Fondecyt Initiation No. 11230492 (2023–2026), UAHC (2020–2022), and Specialist at University of Chile (2013–2015).",
         "es": "Planta Académica Asistente en Universidad Alberto Hurtado (2019–2025), IR de Fondecyt de Iniciación folio 11230492 (2023–2026), UAHC (2020–2022) y Experto en Universidad de Chile (2013–2015)."
@@ -24,10 +48,22 @@
     },
     {
       "id": "valdivia",
-      "shortLabel": { "en": "Valdivia", "es": "Valdivia" },
-      "period": { "en": "April – September 2023", "es": "Abril – Septiembre 2023" },
-      "title": { "en": "Austral University of Chile (UACh)", "es": "Universidad Austral de Chile (UACh)" },
-      "place": { "en": "Valdivia, Chile", "es": "Valdivia, Chile" },
+      "shortLabel": {
+        "en": "Valdivia",
+        "es": "Valdivia"
+      },
+      "period": {
+        "en": "April – September 2023",
+        "es": "Abril – Septiembre 2023"
+      },
+      "title": {
+        "en": "Austral University of Chile (UACh)",
+        "es": "Universidad Austral de Chile (UACh)"
+      },
+      "place": {
+        "en": "Valdivia, Chile",
+        "es": "Valdivia, Chile"
+      },
       "description": {
         "en": "Invited thesis co-advisor under Fondecyt grant at the Faculty of Architecture and Arts.",
         "es": "Co-tutor invitado de tesis en marco de beca Fondecyt, Facultad de Arquitectura y Artes."
@@ -35,21 +71,45 @@
     },
     {
       "id": "valparaiso",
-      "shortLabel": { "en": "Valparaíso", "es": "Valparaíso" },
-      "period": { "en": "2007 – 2012", "es": "2007 – 2012" },
-      "title": { "en": "UPLACED & Madrigal Ensemble", "es": "UPLACED y Conjunto de Madrigalistas" },
-      "place": { "en": "Valparaíso, Chile", "es": "Valparaíso, Chile" },
+      "shortLabel": {
+        "en": "Valparaíso",
+        "es": "Valparaíso"
+      },
+      "period": {
+        "en": "2007 – 2012",
+        "es": "2007 – 2012"
+      },
+      "title": {
+        "en": "UPLACED & Madrigal Ensemble",
+        "es": "UPLACED y Conjunto de Madrigalistas"
+      },
+      "place": {
+        "en": "Valparaíso, Chile",
+        "es": "Valparaíso, Chile"
+      },
       "description": {
-        "en": "Music Education Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
+        "en": "Music Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
         "es": "Profesor de Educación Musical, Licenciado en Educación y Magíster en Administración Educacional mención Gestión en Sistemas Educativos en UPLACED (2008* y 2012**), y barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)."
       }
     },
     {
       "id": "pamplona",
-      "shortLabel": { "en": "Pamplona", "es": "Pamplona" },
-      "period": { "en": "2015 – 2018", "es": "2015 – 2018" },
-      "title": { "en": "Public University of Navarre (UPNA)", "es": "Universidad Pública de Navarra (UPNA)" },
-      "place": { "en": "Pamplona, Spain", "es": "Pamplona, España" },
+      "shortLabel": {
+        "en": "Pamplona",
+        "es": "Pamplona"
+      },
+      "period": {
+        "en": "2015 – 2018",
+        "es": "2015 – 2018"
+      },
+      "title": {
+        "en": "Public University of Navarre (UPNA)",
+        "es": "Universidad Pública de Navarra (UPNA)"
+      },
+      "place": {
+        "en": "Pamplona, Spain",
+        "es": "Pamplona, España"
+      },
       "description": {
         "en": "International Doctor in Humanities and Social Sciences (Oct 2015 – Nov 2018) and supervised researcher in the group 'Education, Professional Development and Social Development' (Nov 2016 – Nov 2018).",
         "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional (octubre 2015 – noviembre 2018) e investigador bajo tutela en Grupo «Educación, Desarrollo Profesional y Desarrollo Social» (noviembre 2016 – noviembre 2018)."
@@ -57,32 +117,68 @@
     },
     {
       "id": "granada",
-      "shortLabel": { "en": "Granada", "es": "Granada" },
-      "period": { "en": "February 2026", "es": "Febrero 2026" },
-      "title": { "en": "University of Granada", "es": "Universidad de Granada" },
-      "place": { "en": "Granada, Spain", "es": "Granada, España" },
+      "shortLabel": {
+        "en": "Granada",
+        "es": "Granada"
+      },
+      "period": {
+        "en": "February 2026",
+        "es": "Febrero 2026"
+      },
+      "title": {
+        "en": "University of Granada",
+        "es": "Universidad de Granada"
+      },
+      "place": {
+        "en": "Granada, Spain",
+        "es": "Granada, España"
+      },
       "description": {
-        "en": "Academic stay within the Doctoral Programme in Educational Sciences at the University of Granada.",
+        "en": "Visiting Professor within the Doctoral Programme in Educational Sciences at the University of Granada.",
         "es": "Estancia académica en el Programa de Doctorado en Ciencias de la Educación de la Universidad de Granada."
       }
     },
     {
       "id": "oldenburg",
-      "shortLabel": { "en": "Oldenburg", "es": "Oldenburg" },
-      "period": { "en": "March 2025", "es": "Marzo 2025" },
-      "title": { "en": "University of Oldenburg (Germany)", "es": "Universidad de Oldenburg (Alemania)" },
-      "place": { "en": "Oldenburg, Germany", "es": "Oldenburg, Alemania" },
+      "shortLabel": {
+        "en": "Oldenburg",
+        "es": "Oldenburg"
+      },
+      "period": {
+        "en": "March 2025",
+        "es": "Marzo 2025"
+      },
+      "title": {
+        "en": "University of Oldenburg (Germany)",
+        "es": "Universidad de Oldenburg (Alemania)"
+      },
+      "place": {
+        "en": "Oldenburg, Germany",
+        "es": "Oldenburg, Alemania"
+      },
       "description": {
-        "en": "Invited Professor under the Erasmus+ Programme at the University of Oldenburg.",
-        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg."
+        "en": "Invited Professor under the Erasmus+ Programme at the University of Oldenburg, and conference/congress participation in Germany.",
+        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg, y participación en congresos/conferencias en Alemania."
       }
     },
     {
       "id": "helsinki",
-      "shortLabel": { "en": "Helsinki (Finland)", "es": "Helsinki (Finlandia)" },
-      "period": { "en": "Jan–May 2018 & 2024", "es": "Ene–May 2018 y 2024" },
-      "title": { "en": "Sibelius Academy & 36th ISME World Conference", "es": "Academia Sibelius y 36ª Conferencia Mundial ISME" },
-      "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+      "shortLabel": {
+        "en": "Helsinki (Finland)",
+        "es": "Helsinki (Finlandia)"
+      },
+      "period": {
+        "en": "Jan–May 2018 & 2024",
+        "es": "Ene–May 2018 y 2024"
+      },
+      "title": {
+        "en": "Sibelius Academy & 36th ISME World Conference",
+        "es": "Academia Sibelius y 36ª Conferencia Mundial ISME"
+      },
+      "place": {
+        "en": "Helsinki, Finland",
+        "es": "Helsinki, Finlandia"
+      },
       "description": {
         "en": "Visiting doctoral student stay at the Sibelius Academy (2018) and presentation at the 36th ISME World Conference (2024).",
         "es": "Estancia como estudiante de doctorado visitante en la Academia Sibelius (2018) y ponencia en la 36ª Conferencia Mundial ISME (2024)."
@@ -90,10 +186,22 @@
     },
     {
       "id": "estonia",
-      "shortLabel": { "en": "Tallinn (Estonia)", "es": "Tallin (Estonia)" },
-      "period": { "en": "2024", "es": "2024" },
-      "title": { "en": "ISME MISTEC International Seminar", "es": "Seminario Internacional ISME MISTEC" },
-      "place": { "en": "Estonian Academy of Music and Theatre, Tallinn, Estonia", "es": "Academia de Música y Teatro de Estonia, Tallin, Estonia" },
+      "shortLabel": {
+        "en": "Tallinn (Estonia)",
+        "es": "Tallin (Estonia)"
+      },
+      "period": {
+        "en": "2024",
+        "es": "2024"
+      },
+      "title": {
+        "en": "ISME MISTEC International Seminar",
+        "es": "Seminario Internacional ISME MISTEC"
+      },
+      "place": {
+        "en": "Estonian Academy of Music and Theatre, Tallinn, Estonia",
+        "es": "Academia de Música y Teatro de Estonia, Tallin, Estonia"
+      },
       "description": {
         "en": "Conference presentation at the 2024 International Seminar of the ISME Music in Schools and Teacher Education Commission.",
         "es": "Participación con ponencia en el Seminario Internacional 2024 de la Comisión de Educación Musical Escolar y Formación Docente de ISME."
@@ -101,10 +209,22 @@
     },
     {
       "id": "mexico",
-      "shortLabel": { "en": "Veracruz (Mexico)", "es": "Veracruz (México)" },
-      "period": { "en": "2023", "es": "2023" },
-      "title": { "en": "XIII International Symposium on Sociology of Music Education", "es": "XIII Simposio Internacional de Sociología de la Educación Musical" },
-      "place": { "en": "Universidad Veracruzana, Mexico", "es": "Universidad Veracruzana, México" },
+      "shortLabel": {
+        "en": "Veracruz (Mexico)",
+        "es": "Veracruz (México)"
+      },
+      "period": {
+        "en": "2023",
+        "es": "2023"
+      },
+      "title": {
+        "en": "XIII International Symposium on Sociology of Music Education",
+        "es": "XIII Simposio Internacional de Sociología de la Educación Musical"
+      },
+      "place": {
+        "en": "Universidad Veracruzana, Mexico",
+        "es": "Universidad Veracruzana, México"
+      },
       "description": {
         "en": "Conference presentation on Capitalocene and music education from socio-ecological and humanising perspectives.",
         "es": "Ponencia sobre Capitaloceno y educación musical desde perspectivas socioecológicas y humanizadoras."
@@ -112,10 +232,22 @@
     },
     {
       "id": "norway",
-      "shortLabel": { "en": "Norway", "es": "Noruega" },
-      "period": { "en": "2021", "es": "2021" },
-      "title": { "en": "12th Biennial ISSME Symposium", "es": "12º Simposio Internacional Bienal ISSME" },
-      "place": { "en": "Inland Norway University of Applied Sciences, Norway", "es": "Universidad de Ciencias Aplicadas del Interior de Noruega, Noruega" },
+      "shortLabel": {
+        "en": "Norway",
+        "es": "Noruega"
+      },
+      "period": {
+        "en": "2021",
+        "es": "2021"
+      },
+      "title": {
+        "en": "12th Biennial ISSME Symposium",
+        "es": "12º Simposio Internacional Bienal ISSME"
+      },
+      "place": {
+        "en": "Inland Norway University of Applied Sciences, Norway",
+        "es": "Universidad de Ciencias Aplicadas del Interior de Noruega, Noruega"
+      },
       "description": {
         "en": "Conference presentation on overcoming music education inequities day-to-day in Chile.",
         "es": "Ponencia sobre la superación cotidiana de las inequidades en la educación musical en Chile."
@@ -123,10 +255,22 @@
     },
     {
       "id": "brazil",
-      "shortLabel": { "en": "Montenegro (Brazil)", "es": "Montenegro (Brasil)" },
-      "period": { "en": "2020–2021", "es": "2020–2021" },
-      "title": { "en": "International Meetings on Music Education (PPGED-Uergs)", "es": "Encuentros Internacionales de Educación Musical (PPGED-Uergs)" },
-      "place": { "en": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brazil", "es": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil" },
+      "shortLabel": {
+        "en": "Montenegro (Brazil)",
+        "es": "Montenegro (Brasil)"
+      },
+      "period": {
+        "en": "2020–2021",
+        "es": "2020–2021"
+      },
+      "title": {
+        "en": "International Meetings on Music Education (PPGED-Uergs)",
+        "es": "Encuentros Internacionales de Educación Musical (PPGED-Uergs)"
+      },
+      "place": {
+        "en": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brazil",
+        "es": "Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil"
+      },
       "description": {
         "en": "Lectures presented at the 1st and 2nd International Meetings on Music Education hosted by PPGED-Uergs.",
         "es": "Conferencias presentadas en el 1º y 2º Encuentro Internacional de Educación Musical organizados por PPGED-Uergs."
@@ -134,10 +278,22 @@
     },
     {
       "id": "argentina",
-      "shortLabel": { "en": "Resistencia (Argentina)", "es": "Resistencia (Argentina)" },
-      "period": { "en": "2019", "es": "2019" },
-      "title": { "en": "XII Latin American & IV Pan American ISME Conference", "es": "XII Conferencia Regional Latinoamericana y IV Panamericana ISME" },
-      "place": { "en": "Resistencia, Argentina", "es": "Resistencia, Argentina" },
+      "shortLabel": {
+        "en": "Resistencia (Argentina)",
+        "es": "Resistencia (Argentina)"
+      },
+      "period": {
+        "en": "2019",
+        "es": "2019"
+      },
+      "title": {
+        "en": "XII Latin American & IV Pan American ISME Conference",
+        "es": "XII Conferencia Regional Latinoamericana y IV Panamericana ISME"
+      },
+      "place": {
+        "en": "Resistencia, Argentina",
+        "es": "Resistencia, Argentina"
+      },
       "description": {
         "en": "Paper presentation on the lack of music classrooms as a reflection of educational model crisis.",
         "es": "Ponencia sobre la carencia de aulas de música como reflejo de la crisis del modelo educativo."
@@ -145,10 +301,22 @@
     },
     {
       "id": "latvia",
-      "shortLabel": { "en": "Jelgava (Latvia)", "es": "Jelgava (Letonia)" },
-      "period": { "en": "2018", "es": "2018" },
-      "title": { "en": "26th EAS Conference", "es": "26ª Conferencia EAS" },
-      "place": { "en": "European Association for Music in Schools, Jelgava, Latvia", "es": "Asociación Europea de Música en las Escuelas, Jelgava, Letonia" },
+      "shortLabel": {
+        "en": "Jelgava (Latvia)",
+        "es": "Jelgava (Letonia)"
+      },
+      "period": {
+        "en": "2018",
+        "es": "2018"
+      },
+      "title": {
+        "en": "26th EAS Conference",
+        "es": "26ª Conferencia EAS"
+      },
+      "place": {
+        "en": "European Association for Music in Schools, Jelgava, Latvia",
+        "es": "Asociación Europea de Música en las Escuelas, Jelgava, Letonia"
+      },
       "description": {
         "en": "Paper presentation on teaching musical competences and didactical situations in Navarrese schools.",
         "es": "Ponencia sobre enseñanza de competencias musicales y situaciones didácticas en centros escolares navarros."
@@ -156,10 +324,22 @@
     },
     {
       "id": "denmark",
-      "shortLabel": { "en": "Copenhagen (Denmark)", "es": "Copenhague (Dinamarca)" },
-      "period": { "en": "2017", "es": "2017" },
-      "title": { "en": "ECER — European Conference on Educational Research", "es": "ECER — Conferencia Europea de Investigación Educativa" },
-      "place": { "en": "European Educational Research Association, Copenhagen, Denmark", "es": "Asociación Europea de Investigación Educativa, Copenhague, Dinamarca" },
+      "shortLabel": {
+        "en": "Copenhagen (Denmark)",
+        "es": "Copenhague (Dinamarca)"
+      },
+      "period": {
+        "en": "2017",
+        "es": "2017"
+      },
+      "title": {
+        "en": "ECER — European Conference on Educational Research",
+        "es": "ECER — Conferencia Europea de Investigación Educativa"
+      },
+      "place": {
+        "en": "European Educational Research Association, Copenhagen, Denmark",
+        "es": "Asociación Europea de Investigación Educativa, Copenhague, Dinamarca"
+      },
       "description": {
         "en": "Paper presentation on design-based research and didactical engineering in music education.",
         "es": "Ponencia sobre investigación basada en el diseño e ingeniería didáctica en educación musical."
@@ -167,10 +347,22 @@
     },
     {
       "id": "ireland",
-      "shortLabel": { "en": "Dublin (Ireland)", "es": "Dublín (Irlanda)" },
-      "period": { "en": "2016", "es": "2016" },
-      "title": { "en": "ECER — Dublin", "es": "ECER — Dublín" },
-      "place": { "en": "European Educational Research Association, Dublin, Ireland", "es": "Asociación Europea de Investigación Educativa, Dublín, Irlanda" },
+      "shortLabel": {
+        "en": "Dublin (Ireland)",
+        "es": "Dublín (Irlanda)"
+      },
+      "period": {
+        "en": "2016",
+        "es": "2016"
+      },
+      "title": {
+        "en": "ECER — Dublin",
+        "es": "ECER — Dublín"
+      },
+      "place": {
+        "en": "European Educational Research Association, Dublin, Ireland",
+        "es": "Asociación Europea de Investigación Educativa, Dublín, Irlanda"
+      },
       "description": {
         "en": "Poster and Pecha Kucha presentation on the impact of key competences on music education in Spain.",
         "es": "Póster y Pecha Kucha sobre el impacto de las competencias clave en la educación musical en España."
@@ -178,10 +370,22 @@
     },
     {
       "id": "cuba",
-      "shortLabel": { "en": "Havana (Cuba)", "es": "La Habana (Cuba)" },
-      "period": { "en": "2015", "es": "2015" },
-      "title": { "en": "International Congress PEDAGOGÍA 2015", "es": "Congreso Internacional PEDAGOGÍA 2015" },
-      "place": { "en": "Havana, Cuba", "es": "La Habana, Cuba" },
+      "shortLabel": {
+        "en": "Havana (Cuba)",
+        "es": "La Habana (Cuba)"
+      },
+      "period": {
+        "en": "2015",
+        "es": "2015"
+      },
+      "title": {
+        "en": "International Congress PEDAGOGÍA 2015",
+        "es": "Congreso Internacional PEDAGOGÍA 2015"
+      },
+      "place": {
+        "en": "Havana, Cuba",
+        "es": "La Habana, Cuba"
+      },
       "description": {
         "en": "Paper presentation on music education disciplinary training in Chilean primary teacher education programs.",
         "es": "Ponencia sobre formación disciplinar en educación musical en carreras de Pedagogía General Básica en Chile."
@@ -190,8 +394,14 @@
   ],
   "experience": [
     {
-      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
-      "title": { "en": "Research Professor", "es": "Académico Investigador" },
+      "period": {
+        "en": "January 2026 – Present",
+        "es": "Enero 2026 – Actualidad"
+      },
+      "title": {
+        "en": "Research Academic",
+        "es": "Académico Investigador"
+      },
       "institution": {
         "en": "Frontier Research Center, University of La Serena (ULS)",
         "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
@@ -202,8 +412,14 @@
       }
     },
     {
-      "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
-      "title": { "en": "Assistant Professor", "es": "Planta Académica de categoría Asistente" },
+      "period": {
+        "en": "March 2019 – December 2025",
+        "es": "Marzo 2019 – Diciembre 2025"
+      },
+      "title": {
+        "en": "Assistant Faculty Member",
+        "es": "Planta Académica de categoría Asistente"
+      },
       "institution": {
         "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
         "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
@@ -214,8 +430,14 @@
       }
     },
     {
-      "period": { "en": "April 2023 – September 2023", "es": "Abril 2023 – Septiembre 2023" },
-      "title": { "en": "Invited Thesis Co-Advisor (Fondecyt Grant)", "es": "Co-tutor invitado de tesis en marco de beca Fondecyt" },
+      "period": {
+        "en": "April 2023 – September 2023",
+        "es": "Abril 2023 – Septiembre 2023"
+      },
+      "title": {
+        "en": "Invited Thesis Co-Advisor (Fondecyt Grant)",
+        "es": "Co-tutor invitado de tesis en marco de beca Fondecyt"
+      },
       "institution": {
         "en": "Faculty of Architecture and Arts, Austral University of Chile (UACh)",
         "es": "Facultad de Arquitectura y Artes, Universidad Austral de Chile"
@@ -226,8 +448,14 @@
       }
     },
     {
-      "period": { "en": "August 2020 – July 2022", "es": "Agosto 2020 – Julio 2022" },
-      "title": { "en": "Category B Faculty", "es": "Categoría B" },
+      "period": {
+        "en": "August 2020 – July 2022",
+        "es": "Agosto 2020 – Julio 2022"
+      },
+      "title": {
+        "en": "Category B Faculty",
+        "es": "Categoría B"
+      },
       "institution": {
         "en": "School of Music, Academia de Humanismo Cristiano University",
         "es": "Escuela de Música, Universidad Academia Humanismo Cristiano"
@@ -238,8 +466,14 @@
       }
     },
     {
-      "period": { "en": "November 2016 – November 2018", "es": "Noviembre 2016 – Noviembre 2018" },
-      "title": { "en": "Supervised Researcher", "es": "Investigador bajo tutela" },
+      "period": {
+        "en": "November 2016 – November 2018",
+        "es": "Noviembre 2016 – Noviembre 2018"
+      },
+      "title": {
+        "en": "Supervised Researcher",
+        "es": "Investigador bajo tutela"
+      },
       "institution": {
         "en": "Faculty of Human, Social and Educational Sciences, Public University of Navarre (UPNA)",
         "es": "Facultad de Ciencias Humanas, Sociales y de la Educación, Universidad Pública de Navarra (UPNA)"
@@ -250,8 +484,14 @@
       }
     },
     {
-      "period": { "en": "August 2013 – July 2015", "es": "Agosto 2013 – Julio 2015" },
-      "title": { "en": "Specialist in Music Education, Department of Education", "es": "Experto en el área de Educación Musical, Departamento de Educación" },
+      "period": {
+        "en": "August 2013 – July 2015",
+        "es": "Agosto 2013 – Julio 2015"
+      },
+      "title": {
+        "en": "Specialist in Music Education, Department of Education",
+        "es": "Experto en el área de Educación Musical, Departamento de Educación"
+      },
       "institution": {
         "en": "Faculty of Social Sciences, University of Chile (UChile)",
         "es": "Facultad de Ciencias Sociales, Universidad de Chile (UChile)"
@@ -264,7 +504,10 @@
   ],
   "education": [
     {
-      "period": { "en": "2008* and 2012**", "es": "2008* y 2012**" },
+      "period": {
+        "en": "2008* and 2012**",
+        "es": "2008* y 2012**"
+      },
       "degree": {
         "en": "* Music Education Teacher · Licentiate in Education ** M.Ed. in Educational Administration (Educational Systems Management)",
         "es": "* Profesor de Educación Musical · Licenciado en Educación ** Magíster en Administración Educacional mención Gestión en Sistemas Educativos"
@@ -279,7 +522,10 @@
       }
     },
     {
-      "period": { "en": "January 2018 – May 2018", "es": "Enero 2018 – Mayo 2018" },
+      "period": {
+        "en": "January 2018 – May 2018",
+        "es": "Enero 2018 – Mayo 2018"
+      },
       "degree": {
         "en": "Visiting Doctoral Student",
         "es": "Estudiante de doctorado visitante"
@@ -294,9 +540,12 @@
       }
     },
     {
-      "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
+      "period": {
+        "en": "October 2015 – November 2018",
+        "es": "Octubre 2015 – Noviembre 2018"
+      },
       "degree": {
-        "en": "Doctor of Humanities and Social Sciences with International Mention",
+        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
         "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
       },
       "institution": {
@@ -311,288 +560,429 @@
   ],
   "academicStays": [
     {
-      "period": { "en": "February 2026", "es": "Febrero 2026" },
-      "title": { "en": "Doctoral Programme in Educational Sciences", "es": "Doctorado en Ciencias de la Educación" },
-      "institution": { "en": "University of Granada", "es": "Universidad de Granada" },
-      "detail": { "en": "Granada, Spain.", "es": "Granada, España." }
+      "period": {
+        "en": "February 2026",
+        "es": "Febrero 2026"
+      },
+      "title": {
+        "en": "Doctoral Programme in Educational Sciences",
+        "es": "Doctorado en Ciencias de la Educación"
+      },
+      "institution": {
+        "en": "University of Granada",
+        "es": "Universidad de Granada"
+      },
+      "detail": {
+        "en": "Granada, Spain.",
+        "es": "Granada, España."
+      }
     },
     {
-      "period": { "en": "March 2025", "es": "Marzo 2025" },
-      "title": { "en": "Erasmus+ Programme", "es": "Programa Erasmus+" },
-      "institution": { "en": "University of Oldenburg", "es": "Universidad de Oldenburg" },
-      "detail": { "en": "Oldenburg, Germany.", "es": "Oldenburg, Alemania." }
+      "period": {
+        "en": "March 2025",
+        "es": "Marzo 2025"
+      },
+      "title": {
+        "en": "Erasmus+ Programme",
+        "es": "Programa Erasmus+"
+      },
+      "institution": {
+        "en": "University of Oldenburg",
+        "es": "Universidad de Oldenburg"
+      },
+      "detail": {
+        "en": "Oldenburg, Germany.",
+        "es": "Oldenburg, Alemania."
+      }
     }
   ],
   "publicationsWosScopus": [
     {
       "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Schmidt, P., & López-Íñiguez, G. (forthcoming). Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education.",
       "venue": "Music Education Research, 28(5), 652-665",
       "url": "https://doi.org/10.1080/14613808.2026.2710640"
     },
     {
       "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Masquiarán-Díaz, N., Silva-Ayarza, M., Aróstegui, J. L., & López-Íñiguez, G. (2026). The characterisation of a problematising and activist music pedagogy: Experiences in music teacher education from Chile.",
       "venue": "Research Studies in Music Education, 48(2), 291–306",
       "url": "https://doi.org/10.1177/1321103X261420074"
     },
     {
       "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Figueroa-Villablanca, C., Angel-Alvarado, R., & Fugellie, D. (2026). Revisitando la Escuela Nueva: narrativas del profesorado de música en Santiago de Chile.",
       "venue": "ITAMAR, (12), 66–79",
       "url": "https://doi.org/10.7203/itamar.12.32616"
     },
     {
       "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2026). Estereotipos sociales y soledad: El estado psicológico de los creadores musicales desde la Teoría de la Autodeterminación.",
       "venue": "Música Hodie, 26",
       "url": "https://doi.org/10.5216/mh.v26.84938"
     },
     {
       "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "López-Íñiguez, G. & Angel-Alvarado, R. (2026). Mental–Perceptual Abilities and Giftedness Identification in Children Gifted for Music: A Study Across Musical and Non-Musical Families.",
       "venue": "Education Sciences, 16(4), 502",
       "url": "https://doi.org/10.3390/educsci16040502"
     },
     {
       "year": "2025",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. & Silva-Ayarza, M. (2025). Nutriendo nuestra agencia activista como profesores de música: la evaluación holística de un taller dirigido a estudiantes de magisterio.",
       "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 22, 247–268",
       "url": "https://doi.org/10.5209/reciem.98930"
     },
     {
       "year": "2025",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2025). Human rights education through collaborative songwriting: a workshop for music teacher education in Chile.",
       "venue": "Music Education Research",
       "url": "https://doi.org/10.1080/14613808.2025.2543372"
     },
     {
       "year": "2025",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Masquiarán-Díaz, N. & Angel-Alvarado, R. (2025). Agencia activista en la educación del profesorado de música en Chile: el caso de un taller extracurricular.",
       "venue": "Música Hodie, 25",
       "url": "https://doi.org/10.5216/mh.v25.83636"
     },
     {
       "year": "2025",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R.; Silva-Ayarza, M.; & Masquiarán-Díaz, N. (2025). Cross-cutting competencies for human rights education in Chile: rethinking music teacher education from the perspective of global competence.",
       "venue": "Arts Education Policy Review, 126(4), 227–239",
       "url": "https://doi.org/10.1080/10632913.2025.2451797"
     },
     {
       "year": "2025",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Belletich, O., & Wilhelmi, M. R. (2025). Didactic transposition in music education: Exploring didactical suitability in three Navarrese schools.",
       "venue": "International Journal of Music Education, 43(3), 548–564",
       "url": "https://doi.org/10.1177/02557614231204895"
     },
     {
       "year": "2024",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Puebla Álvarez, B.; Angel-Alvarado, R. (2024). Self-efficacy in musical performance: Towards humanising processes in assessment of learning.",
       "venue": "Música Hodie, 24",
       "url": "https://doi.org/10.5216/mh.v24.78393"
     },
     {
       "year": "2024",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Quiroga-Fuentes, I., & Gárate-González, B. (2024). Working on the dark side of the moon: overcoming music education inequities in the Chilean school system.",
       "venue": "Arts Education Policy Review, 125(3), 163–174",
       "url": "https://doi.org/10.1080/10632913.2022.2043970"
     },
     {
       "year": "2024",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán-Díaz, N. (2024). Competencia global en la formación inicial del profesorado de música: hacia una educación musical en derechos humanos.",
       "venue": "Revista Internacional de Educación Musical, 12(1), 26–35",
       "url": "https://doi.org/10.1177/23074841241270316"
     },
     {
       "year": "2023",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Casas-Mas, A., López-Íñiguez, G., & Johnson, L. (2023). Patterns of variation in sociomusical identity of school-goers in a condition of social vulnerability and musical gaps in their education.",
       "venue": "Music Education Research, 25(1), 74–87",
       "url": "https://doi.org/10.1080/14613808.2022.2128318"
     },
     {
       "year": "2023",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2023). Capital y educación musical: Análisis desde la controversia.",
       "venue": "Revista Interuniversitaria de Formación del Profesorado, 98(37.3)",
       "url": "https://doi.org/10.47553/rifop.v98i37.3.100752"
     },
     {
       "year": "2022",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., López-Íñiguez, G., Quiroga-Fuentes, I., & Gárate-González, B. (2022). Mapping the cultural elements that support and inhibit music teachers' sociomusical identities in Chile.",
       "venue": "Musicae Scientiae, 26(4), 761–776",
       "url": "https://doi.org/10.1177/10298649221110834"
     },
     {
       "year": "2022",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Trejo, R. (2022). Entender la educación musical como un derecho humano.",
       "venue": "Revista Internacional de Educación Musical, (10), 57–61",
       "url": "https://doi.org/10.1177/23074841211031438"
     },
     {
       "year": "2022",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Hernández-Ascencio, D., & Angel-Alvarado, R. (2022). Ideología patriarcal en la educación musical: Una mirada a las escuelas para hombres.",
       "venue": "Revista Electrónica de LEEME, (50), 1–15",
       "url": "https://doi.org/10.7203/LEEME.50.21856"
     },
     {
       "year": "2022",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "López-Íñiguez, G., McPherson, G., Zarza, F., & Angel-Alvarado, R. (2022). Effects of Passion, Experience, and Cultural Politics on Classical Musicians' Practice During the COVID-19 Pandemic.",
       "venue": "Frontiers in Psychology",
       "url": "https://doi.org/10.3389/fpsyg.2022.888678"
     },
     {
       "year": "2021",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Belletich, O., & Wilhelmi, M. R. (2021). Isolation at the workplace: The case of music teachers in the Spanish primary education system.",
       "venue": "Music Education Research, 23(3), 300–310",
       "url": "https://doi.org/10.1080/14613808.2020.1806809"
     },
     {
       "year": "2021",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2021). Buen Vivir y colonialismo: hacia pedagogías decoloniales en América del Sur.",
       "venue": "Revista Electrónica de LEEME, (48), 94–114",
       "url": "https://doi.org/10.7203/LEEME.48.21662"
     },
     {
       "year": "2021",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Quiroga-Fuentes, I., & Angel-Alvarado, R. (2021). Inclusive Practices in Child-Youth Orchestras: A Case Study in Chile.",
       "venue": "ArtsEduca, (28), 140–151",
       "url": "https://doi.org/10.6035/Artseduca.2020.28.11"
     },
     {
       "year": "2021",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2021). Construct validity: Basic Psychological Needs Scale for Teachers.",
       "venue": "Journal for Educators, Teachers and Trainers, 12(2), 1–10",
       "url": ""
     },
     {
       "year": "2020",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Belletich, O. y Wilhelmi, M. R. (2020). Exploring motivation in music teachers: The case of three primary schools in Spain.",
       "venue": "British Journal of Music Education, 37(3), 196–206",
-      "url": "https://doi.org/10.1017/S02650517200000145"
+      "url": "https://doi.org/10.1017/S0265051720000145"
     },
     {
       "year": "2020",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Huillipan, J. y Angel-Alvarado, R. (2020). Arreglos musicales en el aula: Factores pedagógicos en la educación primaria.",
       "venue": "Revista Electrónica de LEEME, (45), 53–68",
       "url": "https://doi.org/10.7203/LEEME.45.16527"
     },
     {
       "year": "2020",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Wilhelmi, M. R., y Belletich, O. (2020). Teaching autonomy: Does Spanish education system achieve the desired effect?",
       "venue": "Psychology, Society & Education, 12(1), 85–96",
       "url": "https://doi.org/10.25115/psye.v0i0.2585"
     },
     {
       "year": "2020",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2020). The Crisis in Music Education Resulting from the Demise of Educational Institutions.",
       "venue": "Revista de Educación, 44(1), 1–14",
       "url": "https://doi.org/10.15517/revedu.v44i1.39188"
     },
     {
       "year": "2019",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2019). XXXV Aniversario del Conjunto de Madrigalistas de la Universidad de Playa Ancha.",
       "venue": "Revista Musical Chilena, 73(232), 183–184",
       "url": ""
     },
     {
       "year": "2019",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2019). Estimulación musical en el primer año de vida.",
       "venue": "Zona Próxima, 31, 125–136",
       "url": ""
     },
     {
       "year": "2019",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2019). Kertz-Welzel, Alexandra. (2018). \"Globalizing Music Education: A Framework [Globalizando la educación musical: Un marco]\". Bloomington: Indiana University Press.",
       "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 16, 149–152",
       "url": ""
     },
     {
       "year": "2019",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R., Belletich, O., y Wilhelmi, M. R. (2019). Motivación del estudiantado de secundaria en actividades de paisaje sonoro: Un estudio cuasiexperimental en un contexto de vulnerabilidad social.",
       "venue": "Revista Electrónica Educare, 23(2), 1–17",
       "url": "https://doi.org/10.15359/ree.23-2.18"
     },
     {
       "year": "2018a",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2018a). La formación inicial del profesor generalista en Chile: Análisis desde la perspectiva de la educación musical.",
       "venue": "Revista de Docencia Universitaria, 16(1), 87–102",
       "url": "https://doi.org/10.4995/redu.2018.7038"
     },
     {
       "year": "2018b",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2018b). La crisis de la educación musical como consecuencia de la decadencia de la institución educativa.",
       "venue": "Revista de Educación, 42(2), 677–698",
       "url": "https://doi.org/10.15517/revedu.v42i2.29055"
     },
     {
       "year": "2018c",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2018c). Controversias entre la teoría curricular y la práctica educativa en la educación musical.",
       "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 15, 83–95",
       "url": "https://doi.org/10.5209/RECIEM.58530"
     },
     {
       "year": "2018",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. y Álamos, J. E. (2018). Dirección musical en el conjunto de guitarras Guitárregas: Un liderazgo centrado en la autodeterminación del profesorado de música.",
       "venue": "Revista Internacional de Educación Musical, 6(1), 53–61",
       "url": "https://doi.org/10.1177/230748411800600105"
     },
     {
       "year": "2017",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. (2017). El desarrollo auditivo en la primera infancia: Compendio de evidencias científicas relevantes para el profesorado.",
       "venue": "Revista Electrónica Educare, 21(1), 1–8",
       "url": ""
     },
     {
       "year": "2017",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Angel-Alvarado, R. y Lira-Cerda, J. P. (2017). Instalaciones y recursos educativos para la educación musical según la representación social de los estudiantes chilenos.",
       "venue": "Revista Electrónica de LEEME, (40), 1–13",
       "url": "https://doi.org/10.7203/LEEME.40.10412"
     },
     {
       "year": "2017",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Belletich, O., Angel-Alvarado, R. y Wilhelmi, M. R. (2017). Normas epistémicas en la formación musical del maestro de educación primaria.",
       "venue": "Journal for Educators, Teachers and Trainers, 8(1), 199–213",
       "url": ""
     },
     {
       "year": "2016",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "type": {
+        "en": "WoS & Scopus",
+        "es": "WoS y Scopus"
+      },
       "title": "Belletich, O., Wilhelmi, M. R., Angel-Alvarado, R. (2016). La educación musical en la formación básica en España. El problema de la dispersión curricular.",
       "venue": "Perspectiva Educacional, 55(2), 158–170",
       "url": "https://doi.org/10.4151/07189729-Vol.55-Iss.2-Art.454"
@@ -601,35 +991,50 @@
   "publicationsOtherJournals": [
     {
       "year": "2025",
-      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "type": {
+        "en": "Other Journal",
+        "es": "Otra Revista"
+      },
       "title": "Angel-Alvarado, R.; Silva-Ayarza, M.; & Masquiarán-Díaz, N. (2025). Identidades Pedagógicas y Justicia Social: Visiones del Estudiantado Universitario de Pedagogía en Música.",
       "venue": "Enfoques Educacionales, 22(2), 114-133",
       "url": "http://dx.doi.org/10.5354/2735-7279.2025.76209"
     },
     {
       "year": "2021",
-      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "type": {
+        "en": "Other Journal",
+        "es": "Otra Revista"
+      },
       "title": "Angel-Alvarado, R., Gárate-González, B., & Quiroga-Fuentes, I. (2021). Insurrection in Chile: The Effects of Neoliberalism from a Music Education Perspective.",
-      "venue": "Action, Criticism, and Theory for Music Education, 20(3), 108–31",
+      "venue": "Action, Criticism, and Theory for Music Education, 20(3), 108–131",
       "url": "https://doi.org/10.22176/act20.3.108"
     },
     {
       "year": "2021",
-      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "type": {
+        "en": "Other Journal",
+        "es": "Otra Revista"
+      },
       "title": "Valdivia, C. V., & Angel-Alvarado, R. (2021). Representaciones y activismo en la educación musical: El caso de un liceo emblemático.",
       "venue": "Revista Chilena de Pedagogía, 2(2), 105-134",
       "url": "https://doi.org/10.5354/2452-5855.2021.58625"
     },
     {
       "year": "2019",
-      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "type": {
+        "en": "Other Journal",
+        "es": "Otra Revista"
+      },
       "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2019). Holistic Architecture for Music Education: A research design for carrying out empiric and interdisciplinary studies in didactics of music.",
       "venue": "Revista de Investigación Musical: Territorios para el Arte, (5), 335-357",
       "url": ""
     },
     {
       "year": "2018",
-      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "type": {
+        "en": "Other Journal",
+        "es": "Otra Revista"
+      },
       "title": "Angel-Alvarado, R., Cisternas, M., Molina, J., y San Martín, V. (2018). Formación inicial de educadoras preescolares: Una experiencia a centrada en la autodeterminación de la infancia preescolar.",
       "venue": "Infancia, Educación y Aprendizaje, 4(2), 132-146",
       "url": "https://doi.org/10.22370/ieya.2018.4.2.1058"
@@ -638,35 +1043,50 @@
   "bookChapters": [
     {
       "year": "forthcoming",
-      "type": { "en": "Book Chapter · Forthcoming", "es": "Capítulo de Libro · En prensa" },
+      "type": {
+        "en": "Book Chapter · Forthcoming",
+        "es": "Capítulo de Libro · En prensa"
+      },
       "title": "Angel-Alvarado, R. (forthcoming). Demystifying Equal Opportunities: Issues Regarding Social Justice in Child-Youth Orchestras from South America.",
       "venue": "En L. de Bruin, J. Southcott, R. Crawford, & G. McPhail (eds.), Music education, social justice, and the Global South. Bloomsbury",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "type": {
+        "en": "Book Chapter",
+        "es": "Capítulo de Libro"
+      },
       "title": "Silva Ponce, R., & Angel-Alvarado, R. (2024). Sociomusical identities through composition and staging: Co-constructed narratives centred on resistance.",
       "venue": "En L. de Bruin, & J. Southcott (eds.), Guerrilla Music – Musicking as resistance, defiance and subversion. Lexington Books",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "type": {
+        "en": "Book Chapter",
+        "es": "Capítulo de Libro"
+      },
       "title": "Angel-Alvarado, R. (2024). Struggling Against Inequities: Music Education and Human Rights in Times of Capitalocene.",
       "venue": "En J. L. Aróstegui, C. Christophersen, J. Nichols, & K. Matsunobu (eds.), The SAGE Handbook of School Music Education. SAGE",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "type": {
+        "en": "Book Chapter",
+        "es": "Capítulo de Libro"
+      },
       "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán-Díaz, N. (2024). Agencia y activismo en la formación profesional del profesorado de música: propuesta de orientaciones pedagógicas.",
       "venue": "En R. Angel-Alvarado (ed.), Activismo, música y educación: miradas desde la realidad chilena (pp. 17-46). UAH",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "type": {
+        "en": "Book Chapter",
+        "es": "Capítulo de Libro"
+      },
       "title": "Angel-Alvarado, R., Quiroga-Fuentes, I., & Gárate-González, B. (2023). Hegemonías curriculares en la asignatura de Música: dos casos de la Provincia de Parinacota.",
       "venue": "En I. Soto-Silva, & J. Silva-Zurita (eds.), Etnomusicología en el Chile del siglo XXI: música, identidades y territorios en el sur del mundo (pp. 205-225). Universidad de Los Lagos",
       "url": ""
@@ -675,14 +1095,20 @@
   "otherPublications": [
     {
       "year": "2025",
-      "type": { "en": "Other Publication", "es": "Otra Publicación" },
+      "type": {
+        "en": "Other Publication",
+        "es": "Otra Publicación"
+      },
       "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N., Aróstegui, J. L., & López-Íñiguez, G. (2025). Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos.",
       "venue": "Cuadernillo digital financiado por ANID Chile",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Edited Book", "es": "Libro Editado" },
+      "type": {
+        "en": "Edited Book",
+        "es": "Libro Editado"
+      },
       "title": "Angel-Alvarado, R. (2024). Activismo, música y educación: miradas desde la realidad chilena.",
       "venue": "Libro editado por la Universidad Alberto Hurtado",
       "url": ""
@@ -691,203 +1117,290 @@
   "conferencePublications": [
     {
       "year": "2025",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N. (2025). Caracterización de una pedagogía musical problematizadora y activista: experiencias en carreras de pedagogía en música.",
       "venue": "VI Congreso Chileno de Investigación en Educación Musical, Universidad Alberto Hurtado, Santiago, Chile",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2024). Capitalocene and music education: controversial analysis from socio-ecological and humanising perspectives.",
       "venue": "36th ISME World Conference, Sibelius Academy, Helsinki, Finlandia",
       "url": ""
     },
     {
       "year": "2024",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
-      "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N. (2024). Music teacher education towards human rights in Chile: Validating professional guidelines through a proof-of-concep.",
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N. (2024). Music teacher education towards human rights in Chile: Validating professional guidelines through a proof-of-concept.",
       "venue": "2024 International Seminar of the ISME Music in Schools and Teacher Education Commission (MISTEC), Estonian Academy of Music and Theatre, Tallinn, Estonia",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2023). Capitaloceno y educación musical: miradas socioecológicas y humanizadoras.",
       "venue": "V Congreso Chileno de Investigación en Educación Musical, Universidad Alberto Hurtado, Santiago, Chile",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2023). Volviendo a lo esencial: La música para aprender a socializar en la primera infancia.",
       "venue": "Conferencia inaugural en XII Encuentro de Didáctica de la Música, Universidad Mayor, Santiago, Chile",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2023). Panel Plenario: Educación básica, superior y formación docente.",
       "venue": "XXVII Seminario Latinoamericano de Educación Musical del Foro Latinoamericano de Educación Musical (FLADEM), Valparaíso, Chile",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R., Masquiarán, N., & Silva-Ayarza, M. (2023). ¿Promovemos una educación musical humanizadora?",
       "venue": "XXVII Seminario Latinoamericano de Educación Musical de FLADEM, Valparaíso, Chile",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán, N. (2023). Formación inicial del profesorado de música desde la educación en derechos humanos: Debates en torno a un conjunto de orientaciones pedagógicas.",
       "venue": "XIV Conferencia Regional Latinoamericana y V Panamericana de Educación Musical de la ISME, Santiago, Chile",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2023). Capitalocene and music education: Socio-ecological and humanising perspectives.",
       "venue": "XIII International Symposium on Sociology of the Music Education, Universidad Veracruzana, México",
       "url": ""
     },
     {
       "year": "2023",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2023). Educación musical en derechos humanos: Desafíos y oportunidades.",
       "venue": "Conferencia inaugural en IX Seminario Nacional de Educación Musical FLADEM CHILE, Universidad de La Serena, Chile",
       "url": ""
     },
     {
       "year": "2022a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2022a). Capitaloceno y educación musical: miradas socioecológicas y humanizadoras.",
       "venue": "I Congreso \"Educación Musical y Musicología. Diálogo Interdisciplinar\". Universidad de La Serena, Chile",
       "url": ""
     },
     {
       "year": "2022b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2022b). Identidades sociomusicales en el profesorado de música: casos múltiples en Chile.",
       "venue": "XI Congreso de la Sociedad Chilena de Musicología. Universidad Alberto Hurtado, Chile",
       "url": ""
     },
     {
       "year": "2021a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2021a). Overcoming music education inequities day-to-day: Exploring some cases from Chile.",
       "venue": "Conferencia presentada en el 12th biennial International Symposium on the Sociology of Music Education (ISSME) de la Inland Norway University of Applied Sciences, Noruega",
       "url": "https://www.youtube.com/watch?v=XR7ngT358pA&t=41s"
     },
     {
       "year": "2021b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2021b). Efectos del neoliberalismo en la educación musical de Chile.",
       "venue": "Conferencia presentada en el 2º Encontro Internacional de Educação Musical PPGED-Uergs de la Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil",
       "url": "https://www.youtube.com/watch?v=1u4OkD9mZdQ&t=14s"
     },
     {
       "year": "2020a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2020a). Controversias e ignominias en la educación musical chilena.",
       "venue": "Conferencia Inaugural presentada en el Encuentro Virtual de Didáctica de la Música 2020 de la Universidad Mayor, Santiago, Chile",
       "url": "https://www.youtube.com/watch?v=OwzXLijvg8Y&t=171s"
     },
     {
       "year": "2020b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2020b). Pesquisa em educação musical: Um design holístico como proposta metodológica.",
       "venue": "Conferencia presentada en el 1º Encontro Internacional de Educação Musical PPGED-Uergs; Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil",
       "url": "https://www.youtube.com/watch?v=0zG1MNG8WVs"
     },
     {
       "year": "2020c",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2020c). De la crisis a la revolución: Reflexiones basadas en el estado actual de la educación musical.",
       "venue": "Conferencia presentada en la 5ta versión del Día de la Educación Musical de Fladem-Chile, Santiago, Chile",
       "url": "https://www.youtube.com/watch?v=2O5NwNd49fg&t=7s"
     },
     {
       "year": "2020d",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2020d). Dissemination of music education research: the Chilean case of a teacher education programme.",
       "venue": "Póster presentado en la ISME Music in Schools and Teacher Education Commission Virtual Seminar",
       "url": "https://mistec2020.sched.com/event/cdsk/poster-session-6"
     },
     {
       "year": "2020e",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2020e). Music teacher motivation: A study based on self-determination theory.",
       "venue": "Póster presentado en la 28th International Pre-Conference Seminar of the ISME Commission on Research in Music Education, Jyväskylä. Finlandia",
       "url": "https://www.isme-commissions.org/research-programme.html"
     },
     {
       "year": "2019",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2019). La carencia de aulas de música como reflejo de la crisis del modelo educativo.",
       "venue": "Ponencia presentada en la XII Conferencia Regional Latinoamericana de Educación Musical y IV Conferencia Regional Panamericana de Educación Musical de la ISME, Resistencia, Argentina",
       "url": ""
     },
     {
       "year": "2018a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2018a). Autodeterminación del magisterio de música: Análisis desde la psicología ocupacional.",
       "venue": "Ponencia presentada en el V Congreso Nacional y III Internacional de Conservatorios Superiores de Música de la Sociedad para la Educación Musical del Estado Español, Pamplona, España",
       "url": ""
     },
     {
       "year": "2018b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2018b). Teaching of musical competences: Didactical situations in Navarrese schools.",
       "venue": "Ponencia presentada en la 26th European Association for Music in Schools Conference de la European Association for Music in Schools, Jelgava, Letonia",
       "url": ""
     },
     {
       "year": "2018",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2018). Holistic Architecture for Music Education: A proposal for empirical research in educational situations.",
       "venue": "Ponencia presentada en la 4º International Conference on Higher Education Advances (HEAd'18), Valencia. DOI:10.4995/HEAd18.2018.8079",
       "url": ""
     },
     {
       "year": "2017",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2017). Design-based research for music education: Didactical engineering.",
       "venue": "Ponencia presentada en la European Conference Educational Research de la European Educational Research Association (EERA), Copenhague, Dinamarca",
       "url": ""
     },
     {
       "year": "2016a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2016a). La educación musical: La equidad frente al carácter optativo.",
       "venue": "Ponencia presentada en el V Congreso Internacional Multidisciplinar de Investigación Educativa (CIMIE) de la Asociación Multidisciplinar de Investigación Educativa, Sevilla, España",
       "url": ""
     },
     {
       "year": "2016b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2016b). La motivación estudiantil en las actividades creativas.",
       "venue": "Ponencia presentada en el IV Congreso de Educación Musical e Investigación Musical del Real Conservatorio Superior de Música de Madrid y el Instituto de Educación Musical, Madrid, España",
       "url": ""
     },
     {
       "year": "2016",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Belletich, O.; Wilhelmi, M. R., y Angel-Alvarado, R. (2016). The impact of the key competences on Music Education of Spain.",
       "venue": "Póster y Pecha Kucha presentado en EERA, Dublín, Irlanda",
       "url": ""
     },
     {
       "year": "2015a",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2015a). Formación disciplinar en educación musical que imparten las universidades chilenas en las carreras vinculadas a la Pedagogía General Básica.",
       "venue": "Ponencia presentada en el Congreso Internacional PEDAGOGÍA 2015 del Ministerio de Educación de la República de Cuba, La Habana, Cuba",
       "url": ""
     },
     {
       "year": "2015b",
-      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "type": {
+        "en": "Conference",
+        "es": "Conferencia / Congreso"
+      },
       "title": "Angel-Alvarado, R. (2015b). Formación disciplinar en educación musical que reciben los aspirantes a profesores primarios en algunos países occidentales.",
       "venue": "Ponencia presentada en el VIII Congreso Chileno de Musicología de la Sociedad Chilena de Musicología, Valdivia, Chile",
       "url": ""
@@ -896,241 +1409,550 @@
   "otherPublicActivities": [
     {
       "year": "2026",
-      "title": { "en": "2026. Lecture at Jorge Peña Hen Chair: \"Activism of music teachers: sociomusical identities as forms of political agency\".", "es": "2026. Conferencia en Cátedra Jorge Peña Hen: «Activismo del profesorado de música: identidades sociomusicales como formas de agencia política»." },
-      "venue": { "en": "University of La Serena, La Serena, Chile.", "es": "Universidad de La Serena, La Serena, Chile." },
+      "title": {
+        "en": "2026. Lecture at Jorge Peña Hen Chair: \"Activism of music teachers: sociomusical identities as forms of political agency\".",
+        "es": "2026. Conferencia en Cátedra Jorge Peña Hen: «Activismo del profesorado de música: identidades sociomusicales como formas de agencia política»."
+      },
+      "venue": {
+        "en": "University of La Serena, La Serena, Chile.",
+        "es": "Universidad de La Serena, La Serena, Chile."
+      },
       "url": "https://userena.cl/actualidad/8391-m%C3%BAsica.-territorio-y-transformaci%C3%B3n-social-marcaron-la-primera-c%C3%A1tedra-jorge-pe%C3%B1a-hen-2026.html"
     },
     {
       "year": "2025",
-      "title": { "en": "2025. El Mercurio de Calama, Chile. Loa teacher leads educational musical project on human rights.", "es": "2025. El Mercurio de Calama, Chile. Docente loíno lidera proyecto educativo musical en DDHH." },
-      "venue": { "en": "Press coverage.", "es": "Prensa." },
+      "title": {
+        "en": "2025. El Mercurio de Calama, Chile. Loa teacher leads educational musical project on human rights.",
+        "es": "2025. El Mercurio de Calama, Chile. Docente loíno lidera proyecto educativo musical en DDHH."
+      },
+      "venue": {
+        "en": "Press coverage.",
+        "es": "Prensa."
+      },
       "url": "https://www.mercuriocalama.cl/impresa/2025/08/27/papel"
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Atacama Noticias, Chile. Desierto Florido: The flourishing of music education in human rights.", "es": "2025. Atacama Noticias, Chile. Desierto Florido: El florecer de la educación musical en derechos humanos." },
-      "venue": { "en": "Press coverage.", "es": "Prensa." },
+      "title": {
+        "en": "2025. Atacama Noticias, Chile. Desierto Florido: The flourishing of music education in human rights.",
+        "es": "2025. Atacama Noticias, Chile. Desierto Florido: El florecer de la educación musical en derechos humanos."
+      },
+      "venue": {
+        "en": "Press coverage.",
+        "es": "Prensa."
+      },
       "url": "https://www.atacamanoticias.cl/2025/08/22/desierto-florido-el-florecer-de-la-educacion-musical-en-derechos-humanos/"
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena».", "es": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena»; el nuevo libro que invita a viajar por la Educación Musical en Chile." },
-      "venue": { "en": "Portal Educa, Chile.", "es": "Portal Educa, Chile." },
+      "title": {
+        "en": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena».",
+        "es": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena»; el nuevo libro que invita a viajar por la Educación Musical en Chile."
+      },
+      "venue": {
+        "en": "Portal Educa, Chile.",
+        "es": "Portal Educa, Chile."
+      },
       "url": "https://portaleduca.cl/activismo-musica-y-educacion-miradas-desde-la-realidad-chilena-el-nuevo-libro-que-invita-a-viajar-por-la-educacion-musical-en-chile/"
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile.", "es": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile." },
+      "title": {
+        "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile.",
+        "es": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "University of La Serena, La Serena, Chile.", "es": "Universidad de La Serena, La Serena, Chile." },
+      "title": {
+        "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "University of La Serena, La Serena, Chile.",
+        "es": "Universidad de La Serena, La Serena, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "Universidad Adventista de Chile, Chillán, Chile.", "es": "Universidad Adventista de Chile, Chillán, Chile." },
+      "title": {
+        "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "Universidad Adventista de Chile, Chillán, Chile.",
+        "es": "Universidad Adventista de Chile, Chillán, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. 10th Anniversary Lecture \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Conferencia por 10° Aniversario \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "Music Programme, University of Antofagasta, Chile.", "es": "Carrera Música, Universidad de Antofagasta, Chile." },
+      "title": {
+        "en": "2025. 10th Anniversary Lecture \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Conferencia por 10° Aniversario \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "Music Programme, University of Antofagasta, Chile.",
+        "es": "Carrera Música, Universidad de Antofagasta, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "University of Playa Ancha, Valparaíso, Chile.", "es": "Universidad de Playa Ancha, Valparaíso, Chile." },
+      "title": {
+        "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "University of Playa Ancha, Valparaíso, Chile.",
+        "es": "Universidad de Playa Ancha, Valparaíso, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
-      "venue": { "en": "University of Concepción, Chile.", "es": "Universidad de Concepción, Chile." },
+      "title": {
+        "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".",
+        "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"."
+      },
+      "venue": {
+        "en": "University of Concepción, Chile.",
+        "es": "Universidad de Concepción, Chile."
+      },
       "url": ""
     },
     {
       "year": "2025",
-      "title": { "en": "2025. Opening academic year lecture \"Activism as reflective practice in music teaching\".", "es": "2025. Conferencia inaugural de año académico \"El activismo como práctica reflexiva en la docencia musical\"." },
-      "venue": { "en": "Music Pedagogy Programme, University of Valparaíso, Chile.", "es": "Carrera Pedagogía en Música, Universidad de Valparaíso, Chile." },
+      "title": {
+        "en": "2025. Opening academic year lecture \"Activism as reflective practice in music teaching\".",
+        "es": "2025. Conferencia inaugural de año académico \"El activismo como práctica reflexiva en la docencia musical\"."
+      },
+      "venue": {
+        "en": "Music Pedagogy Programme, University of Valparaíso, Chile.",
+        "es": "Carrera Pedagogía en Música, Universidad de Valparaíso, Chile."
+      },
       "url": ""
     },
     {
       "year": "2023",
-      "title": { "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".", "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"." },
-      "venue": { "en": "University of Valparaíso, Chile.", "es": "Universidad de Valparaíso, Chile." },
+      "title": {
+        "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".",
+        "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"."
+      },
+      "venue": {
+        "en": "University of Valparaíso, Chile.",
+        "es": "Universidad de Valparaíso, Chile."
+      },
       "url": ""
     },
     {
       "year": "2023",
-      "title": { "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".", "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"." },
-      "venue": { "en": "University of Concepción, Chile.", "es": "Universidad de Concepción, Chile." },
+      "title": {
+        "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".",
+        "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"."
+      },
+      "venue": {
+        "en": "University of Concepción, Chile.",
+        "es": "Universidad de Concepción, Chile."
+      },
       "url": ""
     },
     {
       "year": "2022",
-      "title": { "en": "2022. Talk \"From musicking to the sociomusical approach\".", "es": "2022. Charla \"Desde el musicking al enfoque sociomusical\"." },
-      "venue": { "en": "Colloquia on Research and Practice in Music Education, University of Playa Ancha, Chile.", "es": "Coloquios en Investigación y Práctica en Educación Musical, Universidad de Playa Ancha, Chile." },
+      "title": {
+        "en": "2022. Talk \"From musicking to the sociomusical approach\".",
+        "es": "2022. Charla \"Desde el musicking al enfoque sociomusical\"."
+      },
+      "venue": {
+        "en": "Colloquia on Research and Practice in Music Education, University of Playa Ancha, Chile.",
+        "es": "Coloquios en Investigación y Práctica en Educación Musical, Universidad de Playa Ancha, Chile."
+      },
       "url": ""
     },
     {
       "year": "2022",
-      "title": { "en": "2022. Talk \"Towards humanising musical pedagogies: Interactions between pedagogical work and human rights\".", "es": "2022. Charla \"Hacia pedagogías musicales humanizadoras: Interacciones entre quehacer pedagógico y derechos humanos\"." },
-      "venue": { "en": "V Encounter of Mediators of Musical Art, PAMN, Ministry of Cultures, Arts and Heritage, Chile.", "es": "V Encuentro de Mediadores del Arte Musical del Programa de Apreciación de la Música Nacional (PAMN), Ministerio de las Culturas las Artes y el Patrimonio, Chile." },
+      "title": {
+        "en": "2022. Talk \"Towards humanising musical pedagogies: Interactions between pedagogical work and human rights\".",
+        "es": "2022. Charla \"Hacia pedagogías musicales humanizadoras: Interacciones entre quehacer pedagógico y derechos humanos\"."
+      },
+      "venue": {
+        "en": "V Encounter of Mediators of Musical Art, PAMN, Ministry of Cultures, Arts and Heritage, Chile.",
+        "es": "V Encuentro de Mediadores del Arte Musical del Programa de Apreciación de la Música Nacional (PAMN), Ministerio de las Culturas las Artes y el Patrimonio, Chile."
+      },
       "url": ""
     },
     {
       "year": "2022",
-      "title": { "en": "2022. Talk \"Construction of identity through music: Critical views of pedagogical relevance\".", "es": "2022. Charla \"Construcción de la identidad mediante la música: Miradas críticas de pertinencia pedagógica\"." },
-      "venue": { "en": "V FEDU-UDLA Summer Version 2022, Universidad de Las Américas, Chile.", "es": "V Escuela FEDU-UDLA Versión Verano 2022, Universidad de Las Américas, Chile." },
+      "title": {
+        "en": "2022. Talk \"Construction of identity through music: Critical views of pedagogical relevance\".",
+        "es": "2022. Charla \"Construcción de la identidad mediante la música: Miradas críticas de pertinencia pedagógica\"."
+      },
+      "venue": {
+        "en": "V FEDU-UDLA Summer Version 2022, Universidad de Las Américas, Chile.",
+        "es": "V Escuela FEDU-UDLA Versión Verano 2022, Universidad de Las Américas, Chile."
+      },
       "url": "https://www.youtube.com/watch?v=05pS1Cq1vml&t=25s"
     },
     {
       "year": "2021",
-      "title": { "en": "2021. Programme Profes con Actitud, organised by Rock al Patio in collaboration with SCD.", "es": "2021. Programa Profes con Actitud, organizado por Rock al Patio en colaboración con la Sociedad de Derecho de Autor, Chile." },
-      "venue": { "en": "Debate on music education.", "es": "Debate en torno a la educación musical." },
+      "title": {
+        "en": "2021. Programme Profes con Actitud, organised by Rock al Patio in collaboration with SCD.",
+        "es": "2021. Programa Profes con Actitud, organizado por Rock al Patio en colaboración con la Sociedad de Derecho de Autor, Chile."
+      },
+      "venue": {
+        "en": "Debate on music education.",
+        "es": "Debate en torno a la educación musical."
+      },
       "url": ""
     },
     {
       "year": "2020–2021",
-      "title": { "en": "2020–2021. Chair of the II and III Chilean Congress of Research in Music Education.", "es": "2020-2021. Responsable del II y III Congreso Chileno de Investigación en Educación Musical." },
-      "venue": { "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.", "es": "Organiza el Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile." },
+      "title": {
+        "en": "2020–2021. Chair of the II and III Chilean Congress of Research in Music Education.",
+        "es": "2020-2021. Responsable del II y III Congreso Chileno de Investigación en Educación Musical."
+      },
+      "venue": {
+        "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.",
+        "es": "Organiza el Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile."
+      },
       "url": ""
     },
     {
       "year": "2020",
-      "title": { "en": "2020. Scientific Committee Member. VII CONSMU.", "es": "2020. Miembro de Comité Científico. VII CONSMU." },
-      "venue": { "en": "VII National and V International Congress of Superior Conservatories of Music, Spain.", "es": "VII Congreso Nacional y V Internacional de Conservatorios Superiores de Música, España." },
+      "title": {
+        "en": "2020. Scientific Committee Member. VII CONSMU.",
+        "es": "2020. Miembro de Comité Científico. VII CONSMU."
+      },
+      "venue": {
+        "en": "VII National and V International Congress of Superior Conservatories of Music, Spain.",
+        "es": "VII Congreso Nacional y V Internacional de Conservatorios Superiores de Música, España."
+      },
       "url": ""
     },
     {
       "year": "2020",
-      "title": { "en": "2020. Encounters of Music, Education and Culture, Academic Body FIEM UV514.", "es": "2020. Encuentros de Música, Educación y Cultura, organizado por el Cuerpo Académico FIEM UV514." },
-      "venue": { "en": "University of Veracruz, Mexico. Interview with Rolando Angel-Alvarado.", "es": "Universidad de Veracruz, México. Entrevista a Rolando Angel-Alvarado." },
+      "title": {
+        "en": "2020. Encounters of Music, Education and Culture, Academic Body FIEM UV514.",
+        "es": "2020. Encuentros de Música, Educación y Cultura, organizado por el Cuerpo Académico FIEM UV514."
+      },
+      "venue": {
+        "en": "University of Veracruz, Mexico. Interview with Rolando Angel-Alvarado.",
+        "es": "Universidad de Veracruz, México. Entrevista a Rolando Angel-Alvarado."
+      },
       "url": "https://www.youtube.com/watch?v=A6ISEUJ2AiU"
     },
     {
       "year": "2019",
-      "title": { "en": "2019. General Coordinator of the Chilean Congress for Music Pedagogy Students.", "es": "2019. Coordinador General del Congreso Chileno para Estudiantes de Pedagogía en Música." },
-      "venue": { "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.", "es": "Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile." },
+      "title": {
+        "en": "2019. General Coordinator of the Chilean Congress for Music Pedagogy Students.",
+        "es": "2019. Coordinador General del Congreso Chileno para Estudiantes de Pedagogía en Música."
+      },
+      "venue": {
+        "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.",
+        "es": "Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile."
+      },
       "url": ""
     },
     {
       "year": "2017",
-      "title": { "en": "2017. Chair of the Paper Session on Music Education.", "es": "2017. Presidente de la Sesión de Ponencias sobre Educación Musical." },
-      "venue": { "en": "European Conference Educational Research, Copenhagen, Denmark.", "es": "European Conference Educational Research, Copenhague, Dinamarca." },
+      "title": {
+        "en": "2017. Chair of the Paper Session on Music Education.",
+        "es": "2017. Presidente de la Sesión de Ponencias sobre Educación Musical."
+      },
+      "venue": {
+        "en": "European Conference Educational Research, Copenhagen, Denmark.",
+        "es": "European Conference Educational Research, Copenhague, Dinamarca."
+      },
       "url": ""
     }
   ],
   "researchProjects": [
     {
-      "period": { "en": "2023–2026", "es": "2023-2026" },
-      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
-      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
-      "detail": { "en": "2023–2026.", "es": "2023-2026." }
+      "period": {
+        "en": "2023–2026",
+        "es": "2023-2026"
+      },
+      "role": {
+        "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)",
+        "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)"
+      },
+      "title": {
+        "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"",
+        "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»"
+      },
+      "detail": {
+        "en": "2023–2026.",
+        "es": "2023-2026."
+      }
     },
     {
-      "period": { "en": "2021–2022", "es": "2021-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
-      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
+      "period": {
+        "en": "2021",
+        "es": "2021"
+      },
+      "role": {
+        "en": "Collaborating Researcher",
+        "es": "Investigador Colaborador"
+      },
+      "title": {
+        "en": "Project \"Semana del Rock 2021\"",
+        "es": "Proyecto «Semana del Rock 2021»"
+      },
+      "detail": {
+        "en": "2021, funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.",
+        "es": "2021, financiado por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile."
+      }
     },
     {
-      "period": { "en": "2020–2022", "es": "2020-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
-      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
+      "period": {
+        "en": "2022",
+        "es": "2022"
+      },
+      "role": {
+        "en": "Collaborating Researcher",
+        "es": "Investigador Colaborador"
+      },
+      "title": {
+        "en": "Project \"Semana del Rock 2022\"",
+        "es": "Proyecto «Semana del Rock 2022»"
+      },
+      "detail": {
+        "en": "2022, funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.",
+        "es": "2022, financiado por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile."
+      }
     },
     {
-      "period": { "en": "2017–2020", "es": "2017-2020" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
-      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
+      "period": {
+        "en": "2020–2022",
+        "es": "2020-2022"
+      },
+      "role": {
+        "en": "Collaborating Researcher",
+        "es": "Investigador Colaborador"
+      },
+      "title": {
+        "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"",
+        "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»"
+      },
+      "detail": {
+        "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.",
+        "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto."
+      }
     },
     {
-      "period": { "en": "2019–2021", "es": "2019-2021" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
-      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
+      "period": {
+        "en": "2017–2020",
+        "es": "2017-2020"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "es": "Investigador Principal"
+      },
+      "title": {
+        "en": "\"Sociomusical approach in the Chilean school panorama\"",
+        "es": "«Enfoque sociomusical en el panorama escolar chileno»"
+      },
+      "detail": {
+        "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".",
+        "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»."
+      }
+    },
+    {
+      "period": {
+        "en": "2019–2021",
+        "es": "2019-2021"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "es": "Investigador Principal"
+      },
+      "title": {
+        "en": "\"Inequity in Chilean music education\"",
+        "es": "«Inequidad en la educación musical chilena»"
+      },
+      "detail": {
+        "en": "2019–2021, self-funded.",
+        "es": "2019-2021, de financiación propia."
+      }
     }
   ],
   "doctoralJuries": [
     {
       "year": "2023",
-      "role": { "en": "International Reviewer / Evaluator", "es": "Revisor/evaluador internacional" },
-      "title": { "en": "Doctoral dissertation by Irene Martínez Cantero, Doctoral Programme in Psychology, Autonomous University of Madrid (Spain)", "es": "Memoria de tesis doctoral presentada por Irene Martínez Cantero en el Programa de Doctorado en Psicología, Universidad Autónoma de Madrid (España)" },
-      "detail": { "en": "Titled \"Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música\".", "es": "Titulada «Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música»." }
+      "role": {
+        "en": "International Reviewer / Evaluator",
+        "es": "Revisor/evaluador internacional"
+      },
+      "title": {
+        "en": "Doctoral dissertation by Irene Martínez Cantero, Doctoral Programme in Psychology, Autonomous University of Madrid (Spain)",
+        "es": "Memoria de tesis doctoral presentada por Irene Martínez Cantero en el Programa de Doctorado en Psicología, Universidad Autónoma de Madrid (España)"
+      },
+      "detail": {
+        "en": "Titled \"Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música\".",
+        "es": "Titulada «Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música»."
+      }
     },
     {
       "year": "2022",
-      "role": { "en": "Committee Member (Vocal)", "es": "Vocal en Tribunal de Tesis Doctoral" },
-      "title": { "en": "Doctoral dissertation presented on November 28, 2022 by Pedro Antonio Rodríguez Cortés, Doctoral Programme in Education, Universitat Jaume I (Spain)", "es": "Tesis Doctoral presentada el 28 de noviembre del 2022 por Pedro Antonio Rodríguez Cortés en el Programa de Doctorado en Educación, Universitat Jaume I (España)" },
-      "detail": { "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".", "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»." }
+      "role": {
+        "en": "Committee Member (Vocal)",
+        "es": "Vocal en Tribunal de Tesis Doctoral"
+      },
+      "title": {
+        "en": "Doctoral dissertation presented on November 28, 2022 by Pedro Antonio Rodríguez Cortés, Doctoral Programme in Education, Universitat Jaume I (Spain)",
+        "es": "Tesis Doctoral presentada el 28 de noviembre del 2022 por Pedro Antonio Rodríguez Cortés en el Programa de Doctorado en Educación, Universitat Jaume I (España)"
+      },
+      "detail": {
+        "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".",
+        "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»."
+      }
     },
     {
       "year": "2022",
-      "role": { "en": "International Reviewer / Evaluator", "es": "Revisor/evaluador internacional" },
-      "title": { "en": "Doctoral dissertation by Pedro Antonio Rodríguez Cortés, Universitat Jaume I (Spain)", "es": "Memoria de tesis doctoral presentada por Pedro Antonio Rodríguez Cortés en la Universitat Jaume I (España)" },
-      "detail": { "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".", "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»." }
+      "role": {
+        "en": "International Reviewer / Evaluator",
+        "es": "Revisor/evaluador internacional"
+      },
+      "title": {
+        "en": "Doctoral dissertation by Pedro Antonio Rodríguez Cortés, Universitat Jaume I (Spain)",
+        "es": "Memoria de tesis doctoral presentada por Pedro Antonio Rodríguez Cortés en la Universitat Jaume I (España)"
+      },
+      "detail": {
+        "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".",
+        "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»."
+      }
     }
   ],
   "awardsAndEditorial": [
     {
-      "period": { "en": "2018 – 2026", "es": "2018 – 2026" },
-      "org": { "en": "International Society for Music Education (ISME)", "es": "International Society for Music Education (ISME)" },
-      "title": { "en": "Editorial Board Member RIEM (2018–2024) & IJME (2020–2026); RIEM Guest Editor \"Entender la educación musical como derecho humano\" (2021–2022)", "es": "Miembro de Consejo Editorial RIEM (2018-2024) e IJME (2020-2026); Editor invitado RIEM número «Entender la educación musical como derecho humano» (2021-2022)" },
+      "period": {
+        "en": "2018 – 2026",
+        "es": "2018 – 2026"
+      },
+      "org": {
+        "en": "International Society for Music Education (ISME)",
+        "es": "International Society for Music Education (ISME)"
+      },
+      "title": {
+        "en": "Editorial Board Member RIEM (2018–2024) & IJME (2020–2026); RIEM Guest Editor \"Entender la educación musical como derecho humano\" (2021–2022)",
+        "es": "Miembro de Consejo Editorial RIEM (2018-2024) e IJME (2020-2026); Editor invitado RIEM número «Entender la educación musical como derecho humano» (2021-2022)"
+      },
       "url": ""
     },
     {
-      "period": { "en": "2020 – 2021", "es": "2020 – 2021" },
-      "org": { "en": "Revista Electrónica de LEEME", "es": "Revista Electrónica de LEEME" },
-      "title": { "en": "Guest editor for special issue \"Desafíos de la educación musical en el Sur Global\" (2020–2021)", "es": "Editor invitado en número: «Desafíos de la educación musical en el Sur Global» (2020-2021)" },
+      "period": {
+        "en": "2020 – 2021",
+        "es": "2020 – 2021"
+      },
+      "org": {
+        "en": "Revista Electrónica de LEEME",
+        "es": "Revista Electrónica de LEEME"
+      },
+      "title": {
+        "en": "Guest editor for special issue \"Desafíos de la educación musical en el Sur Global\" (2020–2021)",
+        "es": "Editor invitado en número: «Desafíos de la educación musical en el Sur Global» (2020-2021)"
+      },
       "url": "https://ojs.uv.es/index.php/LEEME/article/view/22122"
     },
     {
-      "period": { "en": "2020 – Present", "es": "2020 – Actualidad" },
-      "org": { "en": "UAHC", "es": "UAHC" },
-      "title": { "en": "Permanent Editorial Board Member (2020–present), Revista ACTOS", "es": "Miembro permanente del Consejo Editorial (2020-actualidad), Revista ACTOS" },
+      "period": {
+        "en": "2020 – Present",
+        "es": "2020 – Actualidad"
+      },
+      "org": {
+        "en": "UAHC",
+        "es": "UAHC"
+      },
+      "title": {
+        "en": "Permanent Editorial Board Member (2020–present), Revista ACTOS",
+        "es": "Miembro permanente del Consejo Editorial (2020-actualidad), Revista ACTOS"
+      },
       "url": ""
     },
     {
-      "period": { "en": "2016", "es": "2016" },
-      "org": { "en": "European Educational Research Association (2016)", "es": "European Educational Research Association (2016)" },
-      "title": { "en": "Dublin, Ireland · Emerging Researcher Bursary Winner", "es": "Dublín, Irlanda · Ganador de una beca como Investigador Emergente" },
+      "period": {
+        "en": "2016",
+        "es": "2016"
+      },
+      "org": {
+        "en": "European Educational Research Association (2016)",
+        "es": "European Educational Research Association (2016)"
+      },
+      "title": {
+        "en": "Dublin, Ireland · Emerging Researcher Bursary Winner",
+        "es": "Dublín, Irlanda · Ganador de una beca como Investigador Emergente"
+      },
       "url": "https://goo.gl/EkZsEQ"
     },
     {
-      "period": { "en": "October 2015 – September 2018", "es": "Octubre 2015 – septiembre 2018" },
-      "org": { "en": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)", "es": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)" },
-      "title": { "en": "Santiago de Chile · Fellow of \"Doctorado en el Extranjero Becas Chile: Convocatoria 2015\", Grant No. 72160356", "es": "Santiago de Chile · Becario del programa «Doctorado en el Extranjero Becas Chile: Convocatoria 2015», Nro. 72160356" },
+      "period": {
+        "en": "October 2015 – September 2018",
+        "es": "Octubre 2015 – septiembre 2018"
+      },
+      "org": {
+        "en": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)",
+        "es": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)"
+      },
+      "title": {
+        "en": "Santiago de Chile · Fellow of \"Doctorado en el Extranjero Becas Chile: Convocatoria 2015\", Grant No. 72160356",
+        "es": "Santiago de Chile · Becario del programa «Doctorado en el Extranjero Becas Chile: Convocatoria 2015», Nro. 72160356"
+      },
       "url": ""
     }
   ],
   "otherItems": [
     {
-      "title": { "en": "Musician and producer in Guitárregas (2005–2015)", "es": "Músico y productor en Guitárregas (2005–2015)" },
-      "detail": { "en": "Musician and producer (Contrastes).", "es": "Músico y productor (Contrastes)." },
+      "title": {
+        "en": "Musician and producer in Guitárregas (2005–2015)",
+        "es": "Músico y productor en Guitárregas (2005–2015)"
+      },
+      "detail": {
+        "en": "Musician and producer (Contrastes).",
+        "es": "Músico y productor (Contrastes)."
+      },
       "links": [
-        { "label": "Musician (YouTube)", "url": "https://www.youtube.com/watch?v=7zONBBWFmso" },
-        { "label": "Producer & Musician (Apple Music - Contrastes)", "url": "https://music.apple.com/au/album/contrastes/1078683759" }
+        {
+          "label": "Musician (YouTube)",
+          "url": "https://www.youtube.com/watch?v=7zONBBWFmso"
+        },
+        {
+          "label": "Producer & Musician (Apple Music - Contrastes)",
+          "url": "https://music.apple.com/au/album/contrastes/1078683759"
+        }
       ]
     },
     {
-      "title": { "en": "Baritone in UPLACED Madrigal Ensemble (2007–2010)", "es": "Barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)" },
-      "detail": { "en": "University of Playa Ancha Madrigal Ensemble.", "es": "Conjunto de Madrigalistas de la Universidad de Playa Ancha." },
+      "title": {
+        "en": "Baritone in UPLACED Madrigal Ensemble (2007–2010)",
+        "es": "Barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)"
+      },
+      "detail": {
+        "en": "University of Playa Ancha Madrigal Ensemble.",
+        "es": "Conjunto de Madrigalistas de la Universidad de Playa Ancha."
+      },
       "links": [
-        { "label": "Performance (YouTube)", "url": "https://www.youtube.com/watch?v=cyLtX7g43tA" }
+        {
+          "label": "Performance (YouTube)",
+          "url": "https://www.youtube.com/watch?v=cyLtX7g43tA"
+        }
       ]
     },
     {
-      "title": { "en": "Member of the Association of Researchers in Arts and Humanities", "es": "Miembro de la Asociación de Investigadores en Artes y Humanidades" },
-      "detail": { "en": "Academic association membership.", "es": "Membresía académica." },
+      "title": {
+        "en": "Member of the Association of Researchers in Arts and Humanities",
+        "es": "Miembro de la Asociación de Investigadores en Artes y Humanidades"
+      },
+      "detail": {
+        "en": "Academic association membership.",
+        "es": "Membresía académica."
+      },
       "links": []
     }
-  ],
+  ]
 }
