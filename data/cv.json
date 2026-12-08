@@ -40,7 +40,7 @@
       "title": { "en": "UPLACED & Madrigal Ensemble", "es": "UPLACED y Conjunto de Madrigalistas" },
       "place": { "en": "Valparaíso, Chile", "es": "Valparaíso, Chile" },
       "description": {
-        "en": "Music Education Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
+        "en": "Music Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
         "es": "Profesor de Educación Musical, Licenciado en Educación y Magíster en Administración Educacional mención Gestión en Sistemas Educativos en UPLACED (2008* y 2012**), y barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)."
       }
     },
@@ -73,8 +73,8 @@
       "title": { "en": "University of Oldenburg (Germany)", "es": "Universidad de Oldenburg (Alemania)" },
       "place": { "en": "Oldenburg, Germany", "es": "Oldenburg, Alemania" },
       "description": {
-        "en": "Invited Professor under the Erasmus+ Programme at the University of Oldenburg.",
-        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg."
+        "en": "Invited Instructor under the Erasmus+ Programme at the University of Oldenburg, and conference/congress participation in Germany.",
+        "es": "Profesor Invitado en el marco del Programa Erasmus+ en la Universidad de Oldenburg, y participación en congresos/conferencias en Alemania."
       }
     },
     {
@@ -191,7 +191,7 @@
   "experience": [
     {
       "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
-      "title": { "en": "Research Professor", "es": "Académico Investigador" },
+      "title": { "en": "Research Academic", "es": "Académico Investigador" },
       "institution": {
         "en": "Frontier Research Center, University of La Serena (ULS)",
         "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
@@ -203,7 +203,7 @@
     },
     {
       "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
-      "title": { "en": "Assistant Professor", "es": "Planta Académica de categoría Asistente" },
+      "title": { "en": "Assistant Faculty Member", "es": "Planta Académica de categoría Asistente" },
       "institution": {
         "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
         "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
@@ -296,7 +296,7 @@
     {
       "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
       "degree": {
-        "en": "Doctor of Humanities and Social Sciences with International Mention",
+        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
         "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
       },
       "institution": {
@@ -325,10 +325,10 @@
   ],
   "publicationsWosScopus": [
     {
-      "year": "2026",
-      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
-      "title": "Angel-Alvarado, R., Schmidt, P., & López-Íñiguez, G. (2026). Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education.",
-      "venue": "Music Education Research, 28(5), 652-665",
+      "year": "forthcoming",
+      "type": { "en": "WoS & Scopus · Forthcoming", "es": "WoS y Scopus · En prensa" },
+      "title": "Angel-Alvarado, R., Schmidt, P., & López-Íñiguez, G. (forthcoming). Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education.",
+      "venue": "Music Education Research",
       "url": "https://doi.org/10.1080/14613808.2026.2710640"
     },
     {
@@ -893,39 +893,7 @@
       "url": ""
     }
   ],
-  "researchProjects": [
-    {
-      "period": { "en": "2023–2026", "es": "2023-2026" },
-      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
-      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
-      "detail": { "en": "2023–2026.", "es": "2023-2026." }
-    },
-    {
-      "period": { "en": "2021–2022", "es": "2021-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
-      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
-    },
-    {
-      "period": { "en": "2020–2022", "es": "2020-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
-      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
-    },
-    {
-      "period": { "en": "2017–2020", "es": "2017-2020" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
-      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
-    },
-    {
-      "period": { "en": "2019–2021", "es": "2019-2021" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
-      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
-    }
-  ],
-    "massMedia": [ 
+  "otherPublicActivities": [
     {
       "year": "2026",
       "title": { "en": "2026. Lecture at Jorge Peña Hen Chair: \"Activism of music teachers: sociomusical identities as forms of political agency\".", "es": "2026. Conferencia en Cátedra Jorge Peña Hen: «Activismo del profesorado de música: identidades sociomusicales como formas de agencia política»." },
@@ -1057,6 +1025,38 @@
       "title": { "en": "2017. Chair of the Paper Session on Music Education.", "es": "2017. Presidente de la Sesión de Ponencias sobre Educación Musical." },
       "venue": { "en": "European Conference Educational Research, Copenhagen, Denmark.", "es": "European Conference Educational Research, Copenhague, Dinamarca." },
       "url": ""
+    }
+  ],
+  "researchProjects": [
+    {
+      "period": { "en": "2023–2026", "es": "2023-2026" },
+      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
+      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
+      "detail": { "en": "2023–2026.", "es": "2023-2026." }
+    },
+    {
+      "period": { "en": "2021–2022", "es": "2021-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
+      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
+    },
+    {
+      "period": { "en": "2020–2022", "es": "2020-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
+      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
+    },
+    {
+      "period": { "en": "2017–2020", "es": "2017-2020" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
+      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
+    },
+    {
+      "period": { "en": "2019–2021", "es": "2019-2021" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
+      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
     }
   ],
   "doctoralJuries": [
