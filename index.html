@@ -7,25 +7,25 @@
   <style>
     :root {
       --bg: #111312;
-      --surface: rgba(24, 27, 25, 0.86);
-      --surface-2: rgba(32, 36, 34, 0.88);
+      --surface: rgba(24, 27, 25, 0.84);
+      --surface-2: rgba(32, 36, 34, 0.86);
       --text: #f3efe6;
       --muted: #b0a99c;
       --border: rgba(214, 206, 190, 0.16);
       --accent: #95bfa7;
-      --accent-soft: rgba(149, 191, 167, 0.14);
+      --accent-soft: rgba(149, 191, 167, 0.15);
       --tag-bg: rgba(243, 239, 230, 0.06);
       --map-land: #252b27;
       --map-stroke: #3c4640;
       --map-line: #6d917d;
-      --wave-1: rgba(149, 191, 167, 0.14);
-      --wave-2: rgba(196, 169, 118, 0.10);
-      --wave-3: rgba(149, 191, 167, 0.07);
+      --wave-1: rgba(149, 191, 167, 0.28);
+      --wave-2: rgba(214, 184, 126, 0.22);
+      --wave-3: rgba(149, 191, 167, 0.18);
     }
     [data-theme="light"] {
       --bg: #f5f2ec;
-      --surface: rgba(255, 253, 249, 0.90);
-      --surface-2: rgba(250, 247, 241, 0.92);
+      --surface: rgba(255, 253, 249, 0.88);
+      --surface-2: rgba(250, 247, 241, 0.90);
       --text: #1c1b18;
       --muted: #5c584f;
       --border: rgba(28, 27, 24, 0.14);
@@ -35,9 +35,9 @@
       --map-land: #e7e1d4;
       --map-stroke: #c6beae;
       --map-line: #6b8878;
-      --wave-1: rgba(56, 88, 71, 0.10);
-      --wave-2: rgba(145, 112, 56, 0.07);
-      --wave-3: rgba(56, 88, 71, 0.05);
+      --wave-1: rgba(56, 88, 71, 0.16);
+      --wave-2: rgba(145, 112, 56, 0.12);
+      --wave-3: rgba(56, 88, 71, 0.10);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -125,6 +125,37 @@
       padding: 28px 32px;
       margin-bottom: 22px;
     }
+    .hero-top-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+      margin-bottom: 16px;
+    }
+    .avatar-wrap {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2.5px solid var(--accent);
+      background: var(--surface-2);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .avatar-img.hidden {
+      display: none;
+    }
+    .hero-identity {
+      flex: 1;
+      min-width: 0;
+    }
     .hero h1 {
       margin: 0 0 6px;
       font-size: 2.1rem;
@@ -140,7 +171,6 @@
     .submeta {
       color: var(--muted);
       font-size: 0.9rem;
-      margin-bottom: 16px;
     }
     .summary { font-size: 1.02rem; margin: 0; }
     .tags, .links {
@@ -313,11 +343,23 @@
       word-break: break-word;
     }
     a.pub-link:hover { text-decoration: underline; }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
+    .contact-layout {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
       margin-top: 8px;
+    }
+    .contact-avatar {
+      width: 92px;
+      height: 92px;
+    }
+    .contact-grid {
+      flex: 1;
+      min-width: 260px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
     }
     .contact-card {
       background: var(--surface-2);
@@ -348,7 +390,10 @@
     }
     @media (max-width: 640px) {
       .hero, section { padding: 20px; }
-      .hero h1 { font-size: 1.7rem; }
+      .hero-top-row { align-items: center; }
+      .hero h1 { font-size: 1.65rem; }
+      .avatar-wrap { width: 88px; height: 88px; }
+      .contact-avatar { width: 76px; height: 76px; }
     }
   </style>
 </head>
@@ -367,13 +412,60 @@
 
   <main class="container" id="top">
     <div class="hero">
-      <h1 id="hero-name">Rolando Angel-Alvarado</h1>
-      <div class="role sans" id="hero-role"></div>
-      <div class="submeta sans" id="hero-submeta"></div>
+      <div class="hero-top-row">
+        <div class="avatar-wrap" id="avatar-wrap">
+          <img
+            class="avatar-img"
+            id="hero-photo"
+            src="assets/profile.jpg"
+            alt="Rolando Angel-Alvarado"
+          />
+        </div>
+        <div class="hero-identity">
+          <h1 id="hero-name">Rolando Angel-Alvarado</h1>
+          <div class="role sans" id="hero-role"></div>
+          <div class="submeta sans" id="hero-submeta"></div>
+        </div>
+      </div>
       <p class="summary" id="hero-summary"></p>
       <div class="tags sans" id="hero-tags"></div>
       <div class="links sans" id="hero-links"></div>
     </div>
+
+    <div class="toolbar sans">
+      <input
+        class="search-input"
+        id="cv-search"
+        type="search"
+        placeholder=""
+        aria-label="Filter CV entries"
+      />
+      <button class="btn" id="clear-search" type="button"></button>
+    </div>
+
+    <section id="experience">
+      <div class="kicker sans" id="kicker-exp"></div>
+      <h2 id="title-exp"></h2>
+      <div id="experience-list"></div>
+    </section>
+
+    <section id="education">
+      <div class="kicker sans" id="kicker-edu"></div>
+      <h2 id="title-edu"></h2>
+      <div id="education-list"></div>
+    </section>
+
+    <section id="publications">
+      <div class="kicker sans" id="kicker-pub"></div>
+      <h2 id="title-pub"></h2>
+      <div id="publications-list"></div>
+    </section>
+
+    <section id="projects">
+      <div class="kicker sans" id="kicker-proj"></div>
+      <h2 id="title-proj"></h2>
+      <div id="projects-list"></div>
+    </section>
 
     <section id="network-map">
       <div class="kicker sans" id="kicker-map"></div>
@@ -431,52 +523,26 @@
       </div>
     </section>
 
-    <div class="toolbar sans">
-      <input
-        class="search-input"
-        id="cv-search"
-        type="search"
-        placeholder=""
-        aria-label="Filter CV entries"
-      />
-      <button class="btn" id="clear-search" type="button"></button>
-    </div>
-
-    <section id="experience">
-      <div class="kicker sans" id="kicker-exp"></div>
-      <h2 id="title-exp"></h2>
-      <div id="experience-list"></div>
-    </section>
-
-    <section id="education">
-      <div class="kicker sans" id="kicker-edu"></div>
-      <h2 id="title-edu"></h2>
-      <div id="education-list"></div>
-    </section>
-
-    <section id="publications">
-      <div class="kicker sans" id="kicker-pub"></div>
-      <h2 id="title-pub"></h2>
-      <div id="publications-list"></div>
-    </section>
-
-    <section id="projects">
-      <div class="kicker sans" id="kicker-proj"></div>
-      <h2 id="title-proj"></h2>
-      <div id="projects-list"></div>
-    </section>
-
     <section id="contact">
       <div class="kicker sans" id="kicker-contact"></div>
       <h2 id="title-contact"></h2>
-      <div class="contact-grid sans" id="contact-grid"></div>
+      <div class="contact-layout sans">
+        <div class="avatar-wrap contact-avatar" id="contact-avatar-wrap">
+          <img
+            class="avatar-img"
+            id="contact-photo"
+            src="assets/profile.jpg"
+            alt="Rolando Angel-Alvarado"
+          />
+        </div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
     </section>
   </main>
 
   <footer class="sans" id="footer-text"></footer>
 
   <script>
-    // Animated soundwaves background
     (function initSoundwaves() {
       const canvas = document.getElementById("soundwave-bg");
       const ctx = canvas.getContext("2d");
@@ -495,13 +561,13 @@
 
       function drawWave(baseY, amp, freq, speedOffset, color, lineWidth) {
         ctx.beginPath();
-        const step = 8;
+        const step = 6;
         for (let x = 0; x <= width + step; x += step) {
-          const envelope = 0.65 + 0.35 * Math.sin((x / Math.max(width, 1)) * Math.PI);
+          const envelope = 0.72 + 0.28 * Math.sin((x / Math.max(width, 1)) * Math.PI);
           const y =
             baseY +
             Math.sin(x * freq + phase + speedOffset) * amp * envelope +
-            Math.cos(x * (freq * 0.5) - phase * 0.6) * (amp * 0.35);
+            Math.cos(x * (freq * 0.55) - phase * 0.65) * (amp * 0.4);
           if (x === 0) ctx.moveTo(x, y);
           else ctx.lineTo(x, y);
         }
@@ -519,26 +585,26 @@
 
         for (let i = 0; i < 4; i++) {
           drawWave(
-            height * (0.22 + i * 0.18),
-            18 + i * 5,
-            0.0045 + i * 0.0008,
-            i * 0.9,
+            height * (0.20 + i * 0.19),
+            24 + i * 6,
+            0.0048 + i * 0.0009,
+            i * 0.95,
             i % 2 === 0 ? w1 : w3,
-            1.4
+            1.9
           );
         }
         for (let j = 0; j < 2; j++) {
           drawWave(
-            height * (0.35 + j * 0.35),
-            26 + j * 8,
-            0.0032 + j * 0.001,
+            height * (0.32 + j * 0.38),
+            34 + j * 9,
+            0.0034 + j * 0.001,
             j * 1.7 + 0.4,
             w2,
-            1.2
+            1.6
           );
         }
 
-        phase += 0.014;
+        phase += 0.016;
         requestAnimationFrame(frame);
       }
 
@@ -552,15 +618,15 @@
         pageTitleSuffix: "Academic CV",
         nav: [
           { href: "#top", label: "Profile" },
-          { href: "#network-map", label: "Map" },
           { href: "#experience", label: "01 · Experience" },
           { href: "#education", label: "02 · Education" },
           { href: "#publications", label: "03 · Publications" },
           { href: "#projects", label: "04 · Projects" },
-          { href: "#contact", label: "05 · Contact" }
+          { href: "#network-map", label: "05 · Network Map" },
+          { href: "#contact", label: "06 · Contact" }
         ],
-        kickerMap: "Interactive Academic & Mobility Map",
-        titleMap: "Research Hubs, Stays & International Network",
+        kickerMap: "05 · Research Hubs, Stays & International Network",
+        titleMap: "Interactive Academic & Mobility Map",
         searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights)...",
         clearBtn: "Reset",
         noMatches: "No matching entries for this filter.",
@@ -572,7 +638,7 @@
         titlePub: "Selected Publications",
         kickerProj: "04 · Grants, Editorial Roles & Artistic Trajectory",
         titleProj: "Research Projects, Service & Practice",
-        kickerContact: "05 · Academic & Personal Coordinates",
+        kickerContact: "06 · Academic & Personal Coordinates",
         titleContact: "Contact",
         personalLabel: "Personal Email",
         institutionalLabel: "Institutional Email",
@@ -583,15 +649,15 @@
         pageTitleSuffix: "CV Académico",
         nav: [
           { href: "#top", label: "Perfil" },
-          { href: "#network-map", label: "Mapa" },
           { href: "#experience", label: "01 · Trayectoria" },
           { href: "#education", label: "02 · Formación" },
           { href: "#publications", label: "03 · Publicaciones" },
           { href: "#projects", label: "04 · Proyectos" },
-          { href: "#contact", label: "05 · Contacto" }
+          { href: "#network-map", label: "05 · Mapa de Red" },
+          { href: "#contact", label: "06 · Contacto" }
         ],
-        kickerMap: "Mapa Interactivo de Red y Trayectoria",
-        titleMap: "Sedes de Investigación, Pasantías y Red Académica",
+        kickerMap: "05 · Sedes de Investigación, Pasantías y Red Académica",
+        titleMap: "Mapa Interactivo de Red y Trayectoria",
         searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos)...",
         clearBtn: "Limpiar",
         noMatches: "No hay registros que coincidan con el filtro.",
@@ -603,7 +669,7 @@
         titlePub: "Publicaciones Seleccionadas",
         kickerProj: "04 · Proyectos, Consejos Editoriales y Práctica Musical",
         titleProj: "Investigación, Gestión y Trayectoria",
-        kickerContact: "05 · Coordenadas Académicas y de Contacto",
+        kickerContact: "06 · Coordenadas Académicas y de Contacto",
         titleContact: "Contacto",
         personalLabel: "Correo Personal",
         institutionalLabel: "Correo Institucional",
@@ -707,6 +773,16 @@
           [pick(profileData.affiliation), pick(profileData.location)].filter(Boolean).join(" · ");
         document.getElementById("hero-summary").textContent = pick(profileData.summary);
 
+        ["hero-photo", "contact-photo"].forEach((id) => {
+          const imgEl = document.getElementById(id);
+          if (!imgEl) return;
+          imgEl.alt = name;
+          if (profileData.photo) {
+            imgEl.src = profileData.photo;
+            imgEl.classList.remove("hidden");
+          }
+        });
+
         const tags = (profileData.researchLines && profileData.researchLines[currentLang]) || [];
         document.getElementById("hero-tags").innerHTML = tags
           .map((tag) => `<span class="tag">${tag}</span>`)
@@ -799,6 +875,15 @@
         );
       }
     }
+
+    ["hero-photo", "contact-photo"].forEach((id) => {
+      const imgEl = document.getElementById(id);
+      if (imgEl) {
+        imgEl.addEventListener("error", function () {
+          this.classList.add("hidden");
+        });
+      }
+    });
 
     document.querySelectorAll(".map-node").forEach((g) => {
       g.addEventListener("click", () => {
