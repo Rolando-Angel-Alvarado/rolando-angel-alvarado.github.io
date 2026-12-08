@@ -1,24 +1,14 @@
 {
-  "name": "Rolando Alfredo Angel-Alvarado",
-  "rut": "15.825.621-5",
-  "birth": {
-    "en": "Born July 28, 1984 in Chuquicamata, Chile",
-    "es": "28 de julio de 1984 en Chuquicamata, Chile"
-  },
+  "name": "Rolando Angel-Alvarado",
   "photo": "assets/profile.jpg",
   "location": {
     "en": "La Serena, Chile",
     "es": "La Serena, Chile"
   },
-  "personalAddress": {
-    "en": "Av. Rodolfo Wagenknecht 4317, Dept. A2 508, La Serena, Chile",
-    "es": "Av. Rodolfo Wagenknecht 4317, depto. A2 508, La Serena"
-  },
   "workAddress": {
     "en": "Av. Raúl Bitrán 1305, Edificio FRC, University of La Serena, La Serena, Chile",
     "es": "Av. Raúl Bitrán 1305, Edificio FRC, La Serena"
   },
-  "phone": "(+56) 966 565 669",
   "email": "rolando.angel.alvarado@gmail.com",
   "institutionalEmail": "rolando.angel@userena.cl",
   "role": {
@@ -54,7 +44,7 @@
     { "label": "GitHub Repository", "url": "https://github.com/Rolando-Angel-Alvarado/rangel.github.io" }
   ]
 }
-```[cite: 1]
+```[cite: 2]
 
 ---
 
@@ -556,8 +546,8 @@
       "year": "2025",
       "type": { "en": "Other Journal", "es": "Otra Revista" },
       "title": "Angel-Alvarado, R.; Silva-Ayarza, M.; & Masquiarán-Díaz, N. (2025). Identidades Pedagógicas y Justicia Social: Visiones del Estudiantado Universitario de Pedagogía en Música.",
-      "venue": "Enfoques Educacionales, 22(2)",
-      "url": "https://doi.org/10.5354/2735-7279.2025.76209"
+      "venue": "Enfoques Educacionales, 22(2), 114-133",
+      "url": "http://dx.doi.org/10.5354/2735-7279.2025.76209"
     },
     {
       "year": "2021",
@@ -1104,7 +1094,7 @@
     }
   ]
 }
-```[cite: 1]
+```[cite: 2]
 
 ---
 
@@ -1116,24 +1106,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rolando Alfredo Angel-Alvarado — Academic CV</title>
+  <title>Rolando Angel-Alvarado — Academic CV</title>
   <style>
     :root {
-      --bg: #111312;
-      --surface: rgba(24, 27, 25, 0.84);
-      --surface-2: rgba(32, 36, 34, 0.86);
+      --bg: #0e1312;
+      --surface: rgba(21, 26, 25, 0.80);
+      --surface-2: rgba(29, 36, 34, 0.84);
       --text: #f3efe6;
-      --muted: #b0a99c;
-      --border: rgba(214, 206, 190, 0.16);
+      --muted: #b5aea0;
+      --border: rgba(214, 206, 190, 0.17);
       --accent: #95bfa7;
-      --accent-soft: rgba(149, 191, 167, 0.15);
+      --accent-soft: rgba(149, 191, 167, 0.16);
       --tag-bg: rgba(243, 239, 230, 0.06);
-      --map-land: #252b27;
-      --map-stroke: #3c4640;
+      --map-land: #222a27;
+      --map-stroke: #3c4842;
       --map-line: #6d917d;
-      --wave-1: rgba(149, 191, 167, 0.28);
-      --wave-2: rgba(214, 184, 126, 0.22);
-      --wave-3: rgba(149, 191, 167, 0.18);
+      --wave-1: rgba(149, 191, 167, 0.30);
+      --wave-2: rgba(214, 184, 126, 0.24);
+      --wave-3: rgba(118, 176, 178, 0.22);
     }
     [data-theme="light"] {
       --bg: #f5f2ec;
@@ -1148,20 +1138,56 @@
       --map-land: #e7e1d4;
       --map-stroke: #c6beae;
       --map-line: #6b8878;
-      --wave-1: rgba(56, 88, 71, 0.16);
-      --wave-2: rgba(145, 112, 56, 0.12);
-      --wave-3: rgba(56, 88, 71, 0.10);
+      --wave-1: rgba(56, 88, 71, 0.17);
+      --wave-2: rgba(145, 112, 56, 0.13);
+      --wave-3: rgba(46, 104, 110, 0.12);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.65;
       transition: background-color 0.25s ease, color 0.25s ease;
       overflow-x: hidden;
+      min-height: 100vh;
+    }
+    .iridescent-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 85% 65% at 14% 18%, rgba(62, 116, 96, 0.28), transparent 62%),
+        radial-gradient(ellipse 75% 60% at 86% 24%, rgba(126, 98, 52, 0.22), transparent 60%),
+        radial-gradient(ellipse 80% 70% at 52% 84%, rgba(44, 92, 104, 0.26), transparent 64%),
+        linear-gradient(135deg, #0d1211 0%, #131b18 36%, #181713 70%, #0e1516 100%);
+      background-size: 160% 160%;
+      animation: iridescentShift 18s ease-in-out infinite alternate;
+    }
+    [data-theme="light"] .iridescent-layer {
+      background:
+        radial-gradient(ellipse 85% 65% at 14% 18%, rgba(149, 191, 167, 0.28), transparent 62%),
+        radial-gradient(ellipse 75% 60% at 86% 24%, rgba(214, 184, 126, 0.24), transparent 60%),
+        radial-gradient(ellipse 80% 70% at 52% 84%, rgba(124, 174, 180, 0.22), transparent 64%),
+        linear-gradient(135deg, #f6f3ed 0%, #eef3ef 45%, #f5efe3 100%);
+      background-size: 160% 160%;
+    }
+    @keyframes iridescentShift {
+      0% {
+        background-position: 0% 15%;
+        filter: hue-rotate(0deg);
+      }
+      50% {
+        background-position: 65% 75%;
+        filter: hue-rotate(14deg);
+      }
+      100% {
+        background-position: 100% 25%;
+        filter: hue-rotate(-10deg);
+      }
     }
     #soundwave-bg {
       position: fixed;
@@ -1232,7 +1258,7 @@
     }
     .hero, section {
       background: var(--surface);
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(7px);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 28px 32px;
@@ -1406,7 +1432,7 @@
     }
     .toolbar {
       background: var(--surface);
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(7px);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 14px 18px;
@@ -1520,10 +1546,11 @@
   </style>
 </head>
 <body>
+  <div class="iridescent-layer" aria-hidden="true"></div>
   <canvas id="soundwave-bg" aria-hidden="true"></canvas>
 
   <header class="topbar sans">
-    <a class="brand" href="#top" id="brand-name">Rolando Alfredo Angel-Alvarado</a>
+    <a class="brand" href="#top" id="brand-name">Rolando Angel-Alvarado</a>
     <nav class="nav" id="nav-links"></nav>
     <div class="controls">
       <button class="btn active" id="lang-en" type="button">EN</button>
@@ -1540,11 +1567,11 @@
             class="avatar-img"
             id="hero-photo"
             src="assets/profile.jpg"
-            alt="Rolando Alfredo Angel-Alvarado"
+            alt="Rolando Angel-Alvarado"
           />
         </div>
         <div class="hero-identity">
-          <h1 id="hero-name">Rolando Alfredo Angel-Alvarado</h1>
+          <h1 id="hero-name">Rolando Angel-Alvarado</h1>
           <div class="role sans" id="hero-role"></div>
           <div class="submeta sans" id="hero-submeta"></div>
         </div>
@@ -1681,7 +1708,7 @@
             class="avatar-img"
             id="contact-photo"
             src="assets/profile.jpg"
-            alt="Rolando Alfredo Angel-Alvarado"
+            alt="Rolando Angel-Alvarado"
           />
         </div>
         <div class="contact-grid" id="contact-grid"></div>
@@ -1801,15 +1828,10 @@
         searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights, Granada)...",
         clearBtn: "Reset",
         noMatches: "No matching entries for this filter.",
-        rutLabel: "ID / RUT",
-        birthLabel: "Birth",
-        phoneLabel: "Mobile",
         institutionalLabel: "Institutional Email",
         personalLabel: "Personal Email",
-        locationLabel: "Location",
         workAddressLabel: "Work Address",
-        personalAddressLabel: "Personal Address",
-        footer: "Rolando Alfredo Angel-Alvarado · Academic CV on GitHub Pages"
+        footer: "Rolando Angel-Alvarado · Academic CV on GitHub Pages"
       },
       es: {
         pageTitleSuffix: "CV Académico",
@@ -1849,15 +1871,10 @@
         searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos, Granada)...",
         clearBtn: "Limpiar",
         noMatches: "No hay registros que coincidan con el filtro.",
-        rutLabel: "RUT",
-        birthLabel: "Nacimiento",
-        phoneLabel: "Móvil",
         institutionalLabel: "Correo Institucional",
         personalLabel: "Correo Personal",
-        locationLabel: "Ubicación",
         workAddressLabel: "Dirección Laboral",
-        personalAddressLabel: "Dirección Personal",
-        footer: "Rolando Alfredo Angel-Alvarado · CV Académico en GitHub Pages"
+        footer: "Rolando Angel-Alvarado · CV Académico en GitHub Pages"
       }
     };
 
@@ -1995,15 +2012,14 @@
       document.getElementById("cv-search").placeholder = t.searchPlaceholder;
 
       if (profileData) {
-        const name = profileData.name || "Rolando Alfredo Angel-Alvarado";
+        const name = profileData.name || "Rolando Angel-Alvarado";
         document.title = `${name} — ${t.pageTitleSuffix}`;
         document.getElementById("brand-name").textContent = name;
         document.getElementById("hero-name").textContent = name;
         document.getElementById("hero-role").textContent = pick(profileData.role);
         document.getElementById("hero-submeta").textContent = [
           pick(profileData.affiliation),
-          pick(profileData.birth),
-          profileData.rut ? `${t.rutLabel}: ${profileData.rut}` : ""
+          pick(profileData.location)
         ]
           .filter(Boolean)
           .join(" · ");
@@ -2031,28 +2047,19 @@
           )
           .join("");
 
-        document.getElementById("contact-grid").innerHTML = `
-          <div class="contact-card">
-            <div class="contact-label">${t.institutionalLabel}</div>
-            <div>${profileData.institutionalEmail || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.personalLabel}</div>
-            <div>${profileData.email || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.phoneLabel}</div>
-            <div>${profileData.phone || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.workAddressLabel}</div>
-            <div>${pick(profileData.workAddress)}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.personalAddressLabel}</div>
-            <div>${pick(profileData.personalAddress)}</div>
-          </div>
-        `;
+        const contactCards = [
+          profileData.institutionalEmail
+            ? `<div class="contact-card"><div class="contact-label">${t.institutionalLabel}</div><div>${profileData.institutionalEmail}</div></div>`
+            : "",
+          profileData.email
+            ? `<div class="contact-card"><div class="contact-label">${t.personalLabel}</div><div>${profileData.email}</div></div>`
+            : "",
+          pick(profileData.workAddress)
+            ? `<div class="contact-card"><div class="contact-label">${t.workAddressLabel}</div><div>${pick(profileData.workAddress)}</div></div>`
+            : ""
+        ].filter(Boolean);
+
+        document.getElementById("contact-grid").innerHTML = contactCards.join("");
       }
 
       if (cvData) {
@@ -2260,4 +2267,4 @@
   </script>
 </body>
 </html>
-```[cite: 1]
+```[cite: 2]
