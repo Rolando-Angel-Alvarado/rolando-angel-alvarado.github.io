@@ -1,4 +1,72 @@
 {
+  "mapNodes": [
+    {
+      "id": "laserena",
+      "shortLabel": { "en": "La Serena", "es": "La Serena" },
+      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
+      "title": { "en": "Frontier Research Center & IIMEDUCA", "es": "Centro de Investigación de Fronteras e IIMEDUCA" },
+      "place": { "en": "University of La Serena (ULS), La Serena, Chile", "es": "Universidad de La Serena (ULS), La Serena, Chile" },
+      "description": {
+        "en": "Research Academic at the Frontier Research Center, Senior Researcher at IIMEDUCA, and Doctoral Faculty in Education.",
+        "es": "Académico Investigador en el Centro de Investigación de Fronteras, Investigador Senior en IIMEDUCA y Claustro del Doctorado en Educación."
+      }
+    },
+    {
+      "id": "santiago",
+      "shortLabel": { "en": "Santiago", "es": "Santiago" },
+      "period": { "en": "2013 – 2025", "es": "2013 – 2025" },
+      "title": { "en": "UAH, UAHC & University of Chile", "es": "UAH, UAHC y Universidad de Chile" },
+      "place": { "en": "Santiago, Chile", "es": "Santiago de Chile" },
+      "description": {
+        "en": "Assistant Faculty at Universidad Alberto Hurtado (2019–2025), PI of Fondecyt Initiation No. 11230492, teaching/research at UAHC (2020–2022), and specialist at University of Chile (2013–2015).",
+        "es": "Planta Académica Asistente en Universidad Alberto Hurtado (2019–2025), IR de Fondecyt de Iniciación N.º 11230492, docencia/investigación en UAHC (2020–2022) y especialista en Universidad de Chile (2013–2015)."
+      }
+    },
+    {
+      "id": "valparaiso",
+      "shortLabel": { "en": "Valparaíso", "es": "Valparaíso" },
+      "period": { "en": "2007 – 2012", "es": "2007 – 2012" },
+      "title": { "en": "UPLACED & Madrigal Ensemble", "es": "UPLACED y Conjunto de Madrigalistas" },
+      "place": { "en": "Valparaíso, Chile", "es": "Valparaíso, Chile" },
+      "description": {
+        "en": "B.Ed. in Music Education, Licentiate in Education, M.Ed. in Educational Administration, and baritone in the UPLACED Madrigal Ensemble (2007–2010).",
+        "es": "Profesor de Educación Musical, Licenciado en Educación, Magíster en Administración Educacional y barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)."
+      }
+    },
+    {
+      "id": "pamplona",
+      "shortLabel": { "en": "Pamplona", "es": "Pamplona" },
+      "period": { "en": "2015 – 2018", "es": "2015 – 2018" },
+      "title": { "en": "Public University of Navarre (UPNA)", "es": "Universidad Pública de Navarra (UPNA)" },
+      "place": { "en": "Pamplona, Spain", "es": "Pamplona, España" },
+      "description": {
+        "en": "International Ph.D. in Humanities and Social Sciences (Becas Chile / CONICYT) and research within the group 'Education, Professional Development and Social Development'.",
+        "es": "Doctorado Internacional en Humanidades y Ciencias Sociales (Becas Chile / CONICYT) e investigación en el grupo «Educación, Desarrollo Profesional y Desarrollo Social»."
+      }
+    },
+    {
+      "id": "helsinki",
+      "shortLabel": { "en": "Helsinki", "es": "Helsinki" },
+      "period": { "en": "January – May 2018", "es": "Enero – Mayo 2018" },
+      "title": { "en": "Sibelius Academy (Uniarts Helsinki)", "es": "Academia Sibelius (Universidad de las Artes Helsinki)" },
+      "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+      "description": {
+        "en": "Visiting doctoral student stay and international congress participation (36th ISME World Conference at Sibelius Academy).",
+        "es": "Pasantía como estudiante de doctorado visitante y participación en congresos internacionales (36.ª Conferencia Mundial ISME en la Academia Sibelius)."
+      }
+    },
+    {
+      "id": "europe",
+      "shortLabel": { "en": "Germany / Spain / ISME", "es": "Alemania / España / ISME" },
+      "period": { "en": "2016 – 2026", "es": "2016 – 2026" },
+      "title": { "en": "Erasmus+, Doctoral Teaching & Editorial Network", "es": "Erasmus+, Docencia Doctoral y Red Editorial" },
+      "place": { "en": "University of Oldenburg, University of Granada & ISME", "es": "Universidad de Oldenburg, Universidad de Granada e ISME" },
+      "description": {
+        "en": "Erasmus+ international instructor at University of Oldenburg (Germany), visiting doctoral professor at University of Granada (Spain), and ISME / LEEME editorial work.",
+        "es": "Instructor internacional Erasmus+ en la Universidad de Oldenburg (Alemania), profesor visitante de doctorado en la Universidad de Granada (España) y labor editorial en ISME / LEEME."
+      }
+    }
+  ],
   "experience": [
     {
       "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
@@ -8,8 +76,8 @@
         "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
       },
       "detail": {
-        "en": "Senior Researcher at the Interdisciplinary Institute for Educational Research (IIMEDUCA) · Doctoral Faculty in Education, La Serena, Chile.",
-        "es": "Investigador Senior del Instituto Inter y Multidisciplinario de Investigación en Educación (IIMEDUCA) · Claustro Doctorado en Educación, La Serena, Chile."
+        "en": "Senior Researcher at the Interdisciplinary Institute for Educational Research (IIMEDUCA) · Doctoral Faculty in Education · Av. Raúl Bitrán 1305, Edificio FRC, La Serena, Chile.",
+        "es": "Investigador Senior del Instituto Inter y Multidisciplinario de Investigación en Educación (IIMEDUCA) · Claustro Doctorado en Educación · Av. Raúl Bitrán 1305, Edificio FRC, La Serena, Chile."
       }
     },
     {
@@ -20,8 +88,8 @@
         "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
       },
       "detail": {
-        "en": "Santiago, Chile.",
-        "es": "Santiago de Chile."
+        "en": "Teaching, research, and academic leadership in music teacher education, Santiago, Chile.",
+        "es": "Docencia, investigación y gestión académica en formación inicial del profesorado de música, Santiago de Chile."
       }
     },
     {
@@ -85,8 +153,8 @@
         "es": "Universidad Pública de Navarra (UPNA), Pamplona, España"
       },
       "detail": {
-        "en": "Doctoral dissertation: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory.",
-        "es": "Tesis doctoral: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory."
+        "en": "Doctoral dissertation: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory (Becas Chile / CONICYT grant No. 72160356).",
+        "es": "Tesis doctoral: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory (Becario Doctorado en el Extranjero Becas Chile / CONICYT N.º 72160356)."
       }
     },
     {
@@ -100,8 +168,8 @@
         "es": "Academia Sibelius, Universidad de las Artes Helsinki (SibA), Finlandia"
       },
       "detail": {
-        "en": "International doctoral research stay.",
-        "es": "Pasantía doctoral internacional."
+        "en": "International doctoral research stay in music education.",
+        "es": "Pasantía doctoral internacional en educación musical."
       }
     },
     {
@@ -115,38 +183,78 @@
         "es": "Universidad de Playa Ancha de Ciencias de la Educación (UPLACED), Valparaíso, Chile"
       },
       "detail": {
-        "en": "Initial teacher education and postgraduate studies in education and educational management.",
-        "es": "Formación inicial y postgrado en educación y gestión educativa."
+        "en": "Initial teacher education and postgraduate degree in educational management.",
+        "es": "Formación inicial docente y magíster en gestión de sistemas educativos."
       }
     }
   ],
-  "featuredPublications": [
+  "publications": [
     {
       "year": "2026",
+      "type": { "en": "Forthcoming · WoS / Scopus", "es": "En prensa · WoS / Scopus" },
+      "title": "Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education",
+      "venue": "Music Education Research",
+      "url": "https://doi.org/10.1080/14613808.2026.2710640"
+    },
+    {
+      "year": "2026",
+      "type": { "en": "WoS / Scopus", "es": "WoS / Scopus" },
       "title": "The characterisation of a problematising and activist music pedagogy: Experiences in music teacher education from Chile",
       "venue": "Research Studies in Music Education, 48(2), 291–306",
       "url": "https://doi.org/10.1177/1321103X261420074"
     },
     {
       "year": "2026",
+      "type": { "en": "Indexed Journal", "es": "Revista Indexada" },
       "title": "Revisitando la Escuela Nueva: narrativas del profesorado de música en Santiago de Chile",
       "venue": "ITAMAR, (12), 66–79",
       "url": "https://doi.org/10.7203/itamar.12.32616"
     },
     {
       "year": "2026",
+      "type": { "en": "Indexed Journal", "es": "Revista Indexada" },
       "title": "Estereotipos sociales y soledad: El estado psicológico de los creadores musicales desde la Teoría de la Autodeterminación",
       "venue": "Música Hodie, 26",
       "url": "https://doi.org/10.5216/mh.v26.84938"
     },
     {
+      "year": "2026",
+      "type": { "en": "WoS / Scopus", "es": "WoS / Scopus" },
+      "title": "Mental–Perceptual Abilities and Giftedness Identification in Children Gifted for Music: A Study Across Musical and Non-Musical Families",
+      "venue": "Education Sciences, 16(4), 502",
+      "url": "https://doi.org/10.3390/educsci16040502"
+    },
+    {
       "year": "2025",
+      "type": { "en": "WoS / Scopus", "es": "WoS / Scopus" },
       "title": "Human rights education through collaborative songwriting: a workshop for music teacher education in Chile",
       "venue": "Music Education Research",
       "url": "https://doi.org/10.1080/14613808.2025.2543372"
     },
     {
+      "year": "2025",
+      "type": { "en": "WoS / Scopus", "es": "WoS / Scopus" },
+      "title": "Cross-cutting competencies for human rights education in Chile: rethinking music teacher education from the perspective of global competence",
+      "venue": "Arts Education Policy Review, 126(4), 227–239",
+      "url": "https://doi.org/10.1080/10632913.2025.2451797"
+    },
+    {
       "year": "2024",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Struggling Against Inequities: Music Education and Human Rights in Times of Capitalocene",
+      "venue": "The SAGE Handbook of School Music Education. SAGE",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Agencia y activismo en la formación profesional del profesorado de música: propuesta de orientaciones pedagógicas",
+      "venue": "Activismo, música y educación: miradas desde la realidad chilena (pp. 17–46). UAH",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "WoS / Scopus", "es": "WoS / Scopus" },
       "title": "Working on the dark side of the moon: overcoming music education inequities in the Chilean school system",
       "venue": "Arts Education Policy Review, 125(3), 163–174",
       "url": "https://doi.org/10.1080/10632913.2022.2043970"
@@ -156,46 +264,46 @@
     {
       "period": { "en": "2023 – 2026", "es": "2023 – 2026" },
       "role": {
-        "en": "Principal Investigator · Fondecyt Initiation Grant No. 11230492",
-        "es": "Investigador Responsable · Fondecyt de Iniciación N.º 11230492"
+        "en": "Principal Investigator · Fondecyt Initiation Project No. 11230492",
+        "es": "Investigador Responsable · Proyecto Fondecyt de Iniciación N.º 11230492"
       },
       "title": {
-        "en": "Characterisation of a problematising and activist music pedagogy: Experiences in Music Pedagogy programs",
+        "en": "Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs",
         "es": "Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música"
       },
       "detail": {
         "en": "National competitive research grant.",
-        "es": "Financiación competitiva nacional."
+        "es": "Proyecto de investigación financiado por Fondecyt de Iniciación."
       }
     },
     {
-      "period": { "en": "2020 – 2026", "es": "2020 – 2026" },
+      "period": { "en": "2018 – 2026", "es": "2018 – 2026" },
       "role": {
-        "en": "Editorial Boards & Special Issues",
-        "es": "Consejos Editoriales y Edición Especial"
+        "en": "Editorial Boards & Guest Editing",
+        "es": "Consejos Editoriales y Edición Invitada"
       },
       "title": {
         "en": "RIEM (ISME), IJME (ISME), Revista ACTOS (UAHC), and Revista Electrónica de LEEME",
         "es": "RIEM (ISME), IJME (ISME), Revista ACTOS (UAHC) y Revista Electrónica de LEEME"
       },
       "detail": {
-        "en": "Editorial board service and guest editing on human rights and music education.",
-        "es": "Participación en consejos editoriales y números monográficos vinculados a derechos humanos y educación musical."
+        "en": "Editorial board member and guest editor of special issues on human rights and music education in the Global South.",
+        "es": "Miembro de consejos editoriales y editor invitado en números especiales sobre derechos humanos y educación musical en el Sur Global."
       }
     },
     {
       "period": { "en": "2005 – 2015", "es": "2005 – 2015" },
       "role": {
-        "en": "Musical Practice & Production",
-        "es": "Práctica Musical y Producción"
+        "en": "Musical Practice, Production & Vocal Ensemble",
+        "es": "Práctica Musical, Producción y Ensamble Vocal"
       },
       "title": {
         "en": "Guitárregas (musician and producer) and UPLACED Madrigal Ensemble (baritone, 2007–2010)",
         "es": "Guitárregas (músico y productor) y Conjunto de Madrigalistas UPLACED (barítono, 2007–2010)"
       },
       "detail": {
-        "en": "Artistic career and musical creation alongside academic research.",
-        "es": "Trayectoria artística y creación musical paralela a la investigación."
+        "en": "Musician, producer (Contrastes), and member of the Association of Researchers in Arts and Humanities.",
+        "es": "Músico, productor (Contrastes) y miembro de la Asociación de Investigadores en Artes y Humanidades."
       }
     }
   ]
