@@ -48,7 +48,7 @@
 
 ---
 
-### 2. `data/cv.json`
+### 2. `data/cv.json` (solo datos del CV)
 
 ```json
 {
@@ -1098,7 +1098,7 @@
 
 ---
 
-### 3. `index.html`
+### 3. `index.html` (código HTML de la página web)
 
 ```html
 <!DOCTYPE html>
