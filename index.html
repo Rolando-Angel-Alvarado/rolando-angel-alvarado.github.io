@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rolando Alfredo Angel-Alvarado — Academic CV</title>
+  <title>Rolando Angel-Alvarado — Academic CV</title>
   <style>
     :root {
       --bg: #0e1312;
@@ -447,7 +447,7 @@
   <canvas id="soundwave-bg" aria-hidden="true"></canvas>
 
   <header class="topbar sans">
-    <a class="brand" href="#top" id="brand-name">Rolando Alfredo Angel-Alvarado</a>
+    <a class="brand" href="#top" id="brand-name">Rolando Angel-Alvarado</a>
     <nav class="nav" id="nav-links"></nav>
     <div class="controls">
       <button class="btn active" id="lang-en" type="button">EN</button>
@@ -464,11 +464,11 @@
             class="avatar-img"
             id="hero-photo"
             src="assets/profile.jpg"
-            alt="Rolando Alfredo Angel-Alvarado"
+            alt="Rolando Angel-Alvarado"
           />
         </div>
         <div class="hero-identity">
-          <h1 id="hero-name">Rolando Alfredo Angel-Alvarado</h1>
+          <h1 id="hero-name">Rolando Angel-Alvarado</h1>
           <div class="role sans" id="hero-role"></div>
           <div class="submeta sans" id="hero-submeta"></div>
         </div>
@@ -605,7 +605,7 @@
             class="avatar-img"
             id="contact-photo"
             src="assets/profile.jpg"
-            alt="Rolando Alfredo Angel-Alvarado"
+            alt="Rolando Angel-Alvarado"
           />
         </div>
         <div class="contact-grid" id="contact-grid"></div>
@@ -725,15 +725,10 @@
         searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights, Granada)...",
         clearBtn: "Reset",
         noMatches: "No matching entries for this filter.",
-        rutLabel: "ID / RUT",
-        birthLabel: "Birth",
-        phoneLabel: "Mobile",
         institutionalLabel: "Institutional Email",
         personalLabel: "Personal Email",
-        locationLabel: "Location",
         workAddressLabel: "Work Address",
-        personalAddressLabel: "Personal Address",
-        footer: "Rolando Alfredo Angel-Alvarado · Academic CV on GitHub Pages"
+        footer: "Rolando Angel-Alvarado · Academic CV on GitHub Pages"
       },
       es: {
         pageTitleSuffix: "CV Académico",
@@ -773,15 +768,10 @@
         searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos, Granada)...",
         clearBtn: "Limpiar",
         noMatches: "No hay registros que coincidan con el filtro.",
-        rutLabel: "RUT",
-        birthLabel: "Nacimiento",
-        phoneLabel: "Móvil",
         institutionalLabel: "Correo Institucional",
         personalLabel: "Correo Personal",
-        locationLabel: "Ubicación",
         workAddressLabel: "Dirección Laboral",
-        personalAddressLabel: "Dirección Personal",
-        footer: "Rolando Alfredo Angel-Alvarado · CV Académico en GitHub Pages"
+        footer: "Rolando Angel-Alvarado · CV Académico en GitHub Pages"
       }
     };
 
@@ -919,15 +909,14 @@
       document.getElementById("cv-search").placeholder = t.searchPlaceholder;
 
       if (profileData) {
-        const name = profileData.name || "Rolando Alfredo Angel-Alvarado";
+        const name = profileData.name || "Rolando Angel-Alvarado";
         document.title = `${name} — ${t.pageTitleSuffix}`;
         document.getElementById("brand-name").textContent = name;
         document.getElementById("hero-name").textContent = name;
         document.getElementById("hero-role").textContent = pick(profileData.role);
         document.getElementById("hero-submeta").textContent = [
           pick(profileData.affiliation),
-          pick(profileData.birth),
-          profileData.rut ? `${t.rutLabel}: ${profileData.rut}` : ""
+          pick(profileData.location)
         ]
           .filter(Boolean)
           .join(" · ");
@@ -955,28 +944,19 @@
           )
           .join("");
 
-        document.getElementById("contact-grid").innerHTML = `
-          <div class="contact-card">
-            <div class="contact-label">${t.institutionalLabel}</div>
-            <div>${profileData.institutionalEmail || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.personalLabel}</div>
-            <div>${profileData.email || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.phoneLabel}</div>
-            <div>${profileData.phone || ""}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.workAddressLabel}</div>
-            <div>${pick(profileData.workAddress)}</div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">${t.personalAddressLabel}</div>
-            <div>${pick(profileData.personalAddress)}</div>
-          </div>
-        `;
+        const contactCards = [
+          profileData.institutionalEmail
+            ? `<div class="contact-card"><div class="contact-label">${t.institutionalLabel}</div><div>${profileData.institutionalEmail}</div></div>`
+            : "",
+          profileData.email
+            ? `<div class="contact-card"><div class="contact-label">${t.personalLabel}</div><div>${profileData.email}</div></div>`
+            : "",
+          pick(profileData.workAddress)
+            ? `<div class="contact-card"><div class="contact-label">${t.workAddressLabel}</div><div>${pick(profileData.workAddress)}</div></div>`
+            : ""
+        ].filter(Boolean);
+
+        document.getElementById("contact-grid").innerHTML = contactCards.join("");
       }
 
       if (cvData) {
