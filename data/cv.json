@@ -1,0 +1,203 @@
+{
+  "experience": [
+    {
+      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
+      "title": { "en": "Research Academic", "es": "Académico Investigador" },
+      "institution": {
+        "en": "Frontier Research Center, University of La Serena (ULS)",
+        "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
+      },
+      "detail": {
+        "en": "Senior Researcher at the Interdisciplinary Institute for Educational Research (IIMEDUCA) · Doctoral Faculty in Education, La Serena, Chile.",
+        "es": "Investigador Senior del Instituto Inter y Multidisciplinario de Investigación en Educación (IIMEDUCA) · Claustro Doctorado en Educación, La Serena, Chile."
+      }
+    },
+    {
+      "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
+      "title": { "en": "Assistant Faculty Member", "es": "Planta Académica de categoría Asistente" },
+      "institution": {
+        "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
+        "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
+      },
+      "detail": {
+        "en": "Santiago, Chile.",
+        "es": "Santiago de Chile."
+      }
+    },
+    {
+      "period": { "en": "April 2023 – September 2023", "es": "Abril 2023 – Septiembre 2023" },
+      "title": { "en": "Invited Thesis Co-Advisor (Fondecyt Grant)", "es": "Co-tutor invitado de tesis (marco beca Fondecyt)" },
+      "institution": {
+        "en": "Faculty of Architecture and Arts, Austral University of Chile",
+        "es": "Facultad de Arquitectura y Artes, Universidad Austral de Chile"
+      },
+      "detail": {
+        "en": "Valdivia, Chile.",
+        "es": "Valdivia, Chile."
+      }
+    },
+    {
+      "period": { "en": "August 2020 – July 2022", "es": "Agosto 2020 – Julio 2022" },
+      "title": { "en": "Teaching & Research — Category B", "es": "Docencia / Investigación — Categoría B" },
+      "institution": {
+        "en": "School of Music, Academia de Humanismo Cristiano University",
+        "es": "Escuela de Música, Universidad Academia Humanismo Cristiano"
+      },
+      "detail": {
+        "en": "Santiago, Chile.",
+        "es": "Santiago de Chile."
+      }
+    },
+    {
+      "period": { "en": "November 2016 – November 2018", "es": "Noviembre 2016 – Noviembre 2018" },
+      "title": { "en": "Supervised Researcher", "es": "Investigador bajo tutela" },
+      "institution": {
+        "en": "Public University of Navarre (UPNA)",
+        "es": "Universidad Pública de Navarra (UPNA)"
+      },
+      "detail": {
+        "en": "Research Group 'Education, Professional Development and Social Development', Pamplona, Spain.",
+        "es": "Grupo «Educación, Desarrollo Profesional y Desarrollo Social», Pamplona, España."
+      }
+    },
+    {
+      "period": { "en": "August 2013 – July 2015", "es": "Agosto 2013 – Julio 2015" },
+      "title": { "en": "Specialist in Music Education", "es": "Experto en el área de Educación Musical" },
+      "institution": {
+        "en": "Faculty of Social Sciences, University of Chile",
+        "es": "Facultad de Ciencias Sociales, Universidad de Chile"
+      },
+      "detail": {
+        "en": "Department of Education, Santiago, Chile.",
+        "es": "Departamento de Educación, Santiago de Chile."
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
+      "degree": {
+        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
+        "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
+      },
+      "institution": {
+        "en": "Public University of Navarre (UPNA), Pamplona, Spain",
+        "es": "Universidad Pública de Navarra (UPNA), Pamplona, España"
+      },
+      "detail": {
+        "en": "Doctoral dissertation: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory.",
+        "es": "Tesis doctoral: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory."
+      }
+    },
+    {
+      "period": { "en": "January 2018 – May 2018", "es": "Enero 2018 – Mayo 2018" },
+      "degree": {
+        "en": "Visiting Doctoral Student",
+        "es": "Estudiante de doctorado visitante"
+      },
+      "institution": {
+        "en": "Sibelius Academy, University of the Arts Helsinki (SibA), Finland",
+        "es": "Academia Sibelius, Universidad de las Artes Helsinki (SibA), Finlandia"
+      },
+      "detail": {
+        "en": "International doctoral research stay.",
+        "es": "Pasantía doctoral internacional."
+      }
+    },
+    {
+      "period": { "en": "2008 and 2012", "es": "2008 y 2012" },
+      "degree": {
+        "en": "B.Ed. in Music Education · Licentiate in Education · M.Ed. in Educational Administration (Educational Systems Management)",
+        "es": "Profesor de Educación Musical · Licenciado en Educación · Magíster en Administración Educacional (Gestión en Sistemas Educativos)"
+      },
+      "institution": {
+        "en": "University of Playa Ancha of Educational Sciences (UPLACED), Valparaíso, Chile",
+        "es": "Universidad de Playa Ancha de Ciencias de la Educación (UPLACED), Valparaíso, Chile"
+      },
+      "detail": {
+        "en": "Initial teacher education and postgraduate studies in education and educational management.",
+        "es": "Formación inicial y postgrado en educación y gestión educativa."
+      }
+    }
+  ],
+  "featuredPublications": [
+    {
+      "year": "2026",
+      "title": "The characterisation of a problematising and activist music pedagogy: Experiences in music teacher education from Chile",
+      "venue": "Research Studies in Music Education, 48(2), 291–306",
+      "url": "https://doi.org/10.1177/1321103X261420074"
+    },
+    {
+      "year": "2026",
+      "title": "Revisitando la Escuela Nueva: narrativas del profesorado de música en Santiago de Chile",
+      "venue": "ITAMAR, (12), 66–79",
+      "url": "https://doi.org/10.7203/itamar.12.32616"
+    },
+    {
+      "year": "2026",
+      "title": "Estereotipos sociales y soledad: El estado psicológico de los creadores musicales desde la Teoría de la Autodeterminación",
+      "venue": "Música Hodie, 26",
+      "url": "https://doi.org/10.5216/mh.v26.84938"
+    },
+    {
+      "year": "2025",
+      "title": "Human rights education through collaborative songwriting: a workshop for music teacher education in Chile",
+      "venue": "Music Education Research",
+      "url": "https://doi.org/10.1080/14613808.2025.2543372"
+    },
+    {
+      "year": "2024",
+      "title": "Working on the dark side of the moon: overcoming music education inequities in the Chilean school system",
+      "venue": "Arts Education Policy Review, 125(3), 163–174",
+      "url": "https://doi.org/10.1080/10632913.2022.2043970"
+    }
+  ],
+  "projectsAndService": [
+    {
+      "period": { "en": "2023 – 2026", "es": "2023 – 2026" },
+      "role": {
+        "en": "Principal Investigator · Fondecyt Initiation Grant No. 11230492",
+        "es": "Investigador Responsable · Fondecyt de Iniciación N.º 11230492"
+      },
+      "title": {
+        "en": "Characterisation of a problematising and activist music pedagogy: Experiences in Music Pedagogy programs",
+        "es": "Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música"
+      },
+      "detail": {
+        "en": "National competitive research grant.",
+        "es": "Financiación competitiva nacional."
+      }
+    },
+    {
+      "period": { "en": "2020 – 2026", "es": "2020 – 2026" },
+      "role": {
+        "en": "Editorial Boards & Special Issues",
+        "es": "Consejos Editoriales y Edición Especial"
+      },
+      "title": {
+        "en": "RIEM (ISME), IJME (ISME), Revista ACTOS (UAHC), and Revista Electrónica de LEEME",
+        "es": "RIEM (ISME), IJME (ISME), Revista ACTOS (UAHC) y Revista Electrónica de LEEME"
+      },
+      "detail": {
+        "en": "Editorial board service and guest editing on human rights and music education.",
+        "es": "Participación en consejos editoriales y números monográficos vinculados a derechos humanos y educación musical."
+      }
+    },
+    {
+      "period": { "en": "2005 – 2015", "es": "2005 – 2015" },
+      "role": {
+        "en": "Musical Practice & Production",
+        "es": "Práctica Musical y Producción"
+      },
+      "title": {
+        "en": "Guitárregas (musician and producer) and UPLACED Madrigal Ensemble (baritone, 2007–2010)",
+        "es": "Guitárregas (músico y productor) y Conjunto de Madrigalistas UPLACED (barítono, 2007–2010)"
+      },
+      "detail": {
+        "en": "Artistic career and musical creation alongside academic research.",
+        "es": "Trayectoria artística y creación musical paralela a la investigación."
+      }
+    }
+  ]
+}
+```[cite: 1]
