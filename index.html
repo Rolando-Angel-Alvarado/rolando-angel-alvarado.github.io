@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rolando Angel-Alvarado — Academic CV</title>
+  <title>Rolando Alfredo Angel-Alvarado — Academic CV</title>
   <style>
     :root {
-      --bg: #111312;
-      --surface: rgba(24, 27, 25, 0.84);
-      --surface-2: rgba(32, 36, 34, 0.86);
+      --bg: #0e1312;
+      --surface: rgba(21, 26, 25, 0.80);
+      --surface-2: rgba(29, 36, 34, 0.84);
       --text: #f3efe6;
-      --muted: #b0a99c;
-      --border: rgba(214, 206, 190, 0.16);
+      --muted: #b5aea0;
+      --border: rgba(214, 206, 190, 0.17);
       --accent: #95bfa7;
-      --accent-soft: rgba(149, 191, 167, 0.15);
+      --accent-soft: rgba(149, 191, 167, 0.16);
       --tag-bg: rgba(243, 239, 230, 0.06);
-      --map-land: #252b27;
-      --map-stroke: #3c4640;
+      --map-land: #222a27;
+      --map-stroke: #3c4842;
       --map-line: #6d917d;
-      --wave-1: rgba(149, 191, 167, 0.28);
-      --wave-2: rgba(214, 184, 126, 0.22);
-      --wave-3: rgba(149, 191, 167, 0.18);
+      --wave-1: rgba(149, 191, 167, 0.30);
+      --wave-2: rgba(214, 184, 126, 0.24);
+      --wave-3: rgba(118, 176, 178, 0.22);
     }
     [data-theme="light"] {
       --bg: #f5f2ec;
@@ -35,20 +35,56 @@
       --map-land: #e7e1d4;
       --map-stroke: #c6beae;
       --map-line: #6b8878;
-      --wave-1: rgba(56, 88, 71, 0.16);
-      --wave-2: rgba(145, 112, 56, 0.12);
-      --wave-3: rgba(56, 88, 71, 0.10);
+      --wave-1: rgba(56, 88, 71, 0.17);
+      --wave-2: rgba(145, 112, 56, 0.13);
+      --wave-3: rgba(46, 104, 110, 0.12);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.65;
       transition: background-color 0.25s ease, color 0.25s ease;
       overflow-x: hidden;
+      min-height: 100vh;
+    }
+    .iridescent-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 85% 65% at 14% 18%, rgba(62, 116, 96, 0.28), transparent 62%),
+        radial-gradient(ellipse 75% 60% at 86% 24%, rgba(126, 98, 52, 0.22), transparent 60%),
+        radial-gradient(ellipse 80% 70% at 52% 84%, rgba(44, 92, 104, 0.26), transparent 64%),
+        linear-gradient(135deg, #0d1211 0%, #131b18 36%, #181713 70%, #0e1516 100%);
+      background-size: 160% 160%;
+      animation: iridescentShift 18s ease-in-out infinite alternate;
+    }
+    [data-theme="light"] .iridescent-layer {
+      background:
+        radial-gradient(ellipse 85% 65% at 14% 18%, rgba(149, 191, 167, 0.28), transparent 62%),
+        radial-gradient(ellipse 75% 60% at 86% 24%, rgba(214, 184, 126, 0.24), transparent 60%),
+        radial-gradient(ellipse 80% 70% at 52% 84%, rgba(124, 174, 180, 0.22), transparent 64%),
+        linear-gradient(135deg, #f6f3ed 0%, #eef3ef 45%, #f5efe3 100%);
+      background-size: 160% 160%;
+    }
+    @keyframes iridescentShift {
+      0% {
+        background-position: 0% 15%;
+        filter: hue-rotate(0deg);
+      }
+      50% {
+        background-position: 65% 75%;
+        filter: hue-rotate(14deg);
+      }
+      100% {
+        background-position: 100% 25%;
+        filter: hue-rotate(-10deg);
+      }
     }
     #soundwave-bg {
       position: fixed;
@@ -83,14 +119,14 @@
     }
     .nav {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
     }
     .nav a {
       color: var(--muted);
       text-decoration: none;
-      padding: 4px 2px;
+      padding: 3px 2px;
     }
     .nav a:hover { color: var(--accent); }
     .controls { display: flex; gap: 8px; align-items: center; }
@@ -113,13 +149,13 @@
       color: #ffffff;
     }
     .container {
-      max-width: 980px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 36px 24px 80px;
     }
     .hero, section {
       background: var(--surface);
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(7px);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 28px 32px;
@@ -149,16 +185,11 @@
       object-fit: cover;
       display: block;
     }
-    .avatar-img.hidden {
-      display: none;
-    }
-    .hero-identity {
-      flex: 1;
-      min-width: 0;
-    }
+    .avatar-img.hidden { display: none; }
+    .hero-identity { flex: 1; min-width: 0; }
     .hero h1 {
       margin: 0 0 6px;
-      font-size: 2.1rem;
+      font-size: 2rem;
       font-weight: 600;
       line-height: 1.2;
     }
@@ -172,7 +203,7 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    .summary { font-size: 1.02rem; margin: 0; }
+    .summary { font-size: 1rem; margin: 0; }
     .tags, .links {
       display: flex;
       gap: 8px;
@@ -209,6 +240,14 @@
     h2 {
       margin: 0 0 18px;
       font-size: 1.45rem;
+      font-weight: 600;
+    }
+    h3.subhead {
+      margin: 22px 0 12px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 1.08rem;
+      color: var(--accent);
       font-weight: 600;
     }
     .map-grid {
@@ -290,7 +329,7 @@
     }
     .toolbar {
       background: var(--surface);
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(7px);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 14px 18px;
@@ -312,10 +351,10 @@
       font-size: 0.9rem;
     }
     .entry {
-      padding: 14px 0;
+      padding: 12px 0;
       border-top: 1px solid var(--border);
     }
-    .entry:first-of-type { border-top: 0; padding-top: 0; }
+    .entry:first-child { border-top: 0; padding-top: 0; }
     .entry-period {
       font-size: 0.82rem;
       color: var(--muted);
@@ -323,29 +362,35 @@
     }
     .entry-title {
       font-weight: 700;
-      font-size: 1.02rem;
+      font-size: 0.98rem;
       margin-top: 2px;
     }
     .entry-org {
       color: var(--accent);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       margin-top: 2px;
     }
     .entry-detail {
       color: var(--muted);
-      font-size: 0.92rem;
-      margin-top: 5px;
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+    .inline-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 6px;
     }
     a.pub-link {
       color: var(--accent);
       text-decoration: none;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       word-break: break-word;
     }
     a.pub-link:hover { text-decoration: underline; }
     .contact-layout {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 22px;
       flex-wrap: wrap;
       margin-top: 8px;
@@ -358,7 +403,7 @@
       flex: 1;
       min-width: 260px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
     }
     .contact-card {
@@ -398,10 +443,11 @@
   </style>
 </head>
 <body>
+  <div class="iridescent-layer" aria-hidden="true"></div>
   <canvas id="soundwave-bg" aria-hidden="true"></canvas>
 
   <header class="topbar sans">
-    <a class="brand" href="#top" id="brand-name">Rolando Angel-Alvarado</a>
+    <a class="brand" href="#top" id="brand-name">Rolando Alfredo Angel-Alvarado</a>
     <nav class="nav" id="nav-links"></nav>
     <div class="controls">
       <button class="btn active" id="lang-en" type="button">EN</button>
@@ -418,11 +464,11 @@
             class="avatar-img"
             id="hero-photo"
             src="assets/profile.jpg"
-            alt="Rolando Angel-Alvarado"
+            alt="Rolando Alfredo Angel-Alvarado"
           />
         </div>
         <div class="hero-identity">
-          <h1 id="hero-name">Rolando Angel-Alvarado</h1>
+          <h1 id="hero-name">Rolando Alfredo Angel-Alvarado</h1>
           <div class="role sans" id="hero-role"></div>
           <div class="submeta sans" id="hero-submeta"></div>
         </div>
@@ -453,18 +499,40 @@
       <div class="kicker sans" id="kicker-edu"></div>
       <h2 id="title-edu"></h2>
       <div id="education-list"></div>
+      <h3 class="subhead sans" id="subtitle-stays"></h3>
+      <div id="stays-list"></div>
     </section>
 
     <section id="publications">
       <div class="kicker sans" id="kicker-pub"></div>
       <h2 id="title-pub"></h2>
-      <div id="publications-list"></div>
+      <h3 class="subhead sans" id="subtitle-wos"></h3>
+      <div id="pub-wos-list"></div>
+      <h3 class="subhead sans" id="subtitle-other-journals"></h3>
+      <div id="pub-other-journals-list"></div>
+      <h3 class="subhead sans" id="subtitle-chapters"></h3>
+      <div id="pub-chapters-list"></div>
+      <h3 class="subhead sans" id="subtitle-other-pubs"></h3>
+      <div id="pub-other-list"></div>
+      <h3 class="subhead sans" id="subtitle-conferences"></h3>
+      <div id="pub-conferences-list"></div>
     </section>
 
     <section id="projects">
       <div class="kicker sans" id="kicker-proj"></div>
       <h2 id="title-proj"></h2>
+      <h3 class="subhead sans" id="subtitle-activities"></h3>
+      <div id="activities-list"></div>
+      <h3 class="subhead sans" id="subtitle-projects"></h3>
       <div id="projects-list"></div>
+      <h3 class="subhead sans" id="subtitle-juries"></h3>
+      <div id="juries-list"></div>
+      <h3 class="subhead sans" id="subtitle-awards"></h3>
+      <div id="awards-list"></div>
+      <h3 class="subhead sans" id="subtitle-other"></h3>
+      <div id="other-list"></div>
+      <h3 class="subhead sans" id="subtitle-references"></h3>
+      <div id="references-list"></div>
     </section>
 
     <section id="network-map">
@@ -482,6 +550,7 @@
 
             <path class="map-arc" d="M176,238 Q182,246 184,254" />
             <path class="map-arc" d="M176,238 Q174,244 173,249" />
+            <path class="map-arc" d="M176,238 Q180,255 186,272" />
             <path class="map-arc" d="M176,238 Q265,135 322,76" />
             <path class="map-arc" d="M176,238 Q285,110 368,54" />
             <path class="map-arc" d="M176,238 Q275,120 345,62" />
@@ -493,6 +562,10 @@
             <g class="map-node" data-node="santiago" transform="translate(184, 254)">
               <circle r="6.5"></circle>
               <text class="map-label" x="10" y="4">Santiago (UAH/UChile)</text>
+            </g>
+            <g class="map-node" data-node="valdivia" transform="translate(186, 272)">
+              <circle r="6"></circle>
+              <text class="map-label" x="10" y="4">Valdivia (UACh)</text>
             </g>
             <g class="map-node" data-node="valparaiso" transform="translate(173, 249)">
               <circle r="6"></circle>
@@ -508,7 +581,7 @@
             </g>
             <g class="map-node" data-node="europe" transform="translate(345, 62)">
               <circle r="6"></circle>
-              <text class="map-label" x="10" y="16">DE / ES / ISME</text>
+              <text class="map-label" x="10" y="16">Granada &amp; Oldenburg</text>
             </g>
           </svg>
         </div>
@@ -532,7 +605,7 @@
             class="avatar-img"
             id="contact-photo"
             src="assets/profile.jpg"
-            alt="Rolando Angel-Alvarado"
+            alt="Rolando Alfredo Angel-Alvarado"
           />
         </div>
         <div class="contact-grid" id="contact-grid"></div>
@@ -621,29 +694,46 @@
           { href: "#experience", label: "01 · Experience" },
           { href: "#education", label: "02 · Education" },
           { href: "#publications", label: "03 · Publications" },
-          { href: "#projects", label: "04 · Projects" },
+          { href: "#projects", label: "04 · Projects & Service" },
           { href: "#network-map", label: "05 · Network Map" },
           { href: "#contact", label: "06 · Contact" }
         ],
-        kickerMap: "05 · Research Hubs, Stays & International Network",
-        titleMap: "Interactive Academic & Mobility Map",
-        searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights)...",
-        clearBtn: "Reset",
-        noMatches: "No matching entries for this filter.",
         kickerExp: "01 · Appointments & Trajectory",
         titleExp: "Academic Experience",
         kickerEdu: "02 · Degrees, Postgraduate & Research Stays",
         titleEdu: "Relevant University Education",
-        kickerPub: "03 · Indexed Articles & Chapters",
-        titlePub: "Selected Publications",
-        kickerProj: "04 · Grants, Editorial Roles & Artistic Trajectory",
-        titleProj: "Research Projects, Service & Practice",
+        subtitleStays: "Academic Stays",
+        kickerPub: "03 · Articles, Chapters & Conferences",
+        titlePub: "Publications",
+        subtitleWos: "Publications in Web of Science and Scopus Indexed Journals",
+        subtitleOtherJournals: "Publications in Other Journals",
+        subtitleChapters: "Book Chapters",
+        subtitleOtherPubs: "Other Publications",
+        subtitleConferences: "Conference & Congress Publications",
+        kickerProj: "04 · Activities, Grants, Doctoral Juries, Awards & References",
+        titleProj: "Research Projects, Service, Activities & References",
+        subtitleActivities: "Other Public Activities",
+        subtitleProjects: "Research Projects",
+        subtitleJuries: "Participation in Doctoral Dissertation Juries",
+        subtitleAwards: "Awards, Recognition & Editorial Boards",
+        subtitleOther: "Other",
+        subtitleReferences: "References",
+        kickerMap: "05 · Research Hubs, Stays & International Network",
+        titleMap: "Interactive Academic & Mobility Map",
         kickerContact: "06 · Academic & Personal Coordinates",
         titleContact: "Contact",
-        personalLabel: "Personal Email",
+        searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights, Granada)...",
+        clearBtn: "Reset",
+        noMatches: "No matching entries for this filter.",
+        rutLabel: "ID / RUT",
+        birthLabel: "Birth",
+        phoneLabel: "Mobile",
         institutionalLabel: "Institutional Email",
+        personalLabel: "Personal Email",
         locationLabel: "Location",
-        footer: "Rolando Angel-Alvarado · Academic CV on GitHub Pages"
+        workAddressLabel: "Work Address",
+        personalAddressLabel: "Personal Address",
+        footer: "Rolando Alfredo Angel-Alvarado · Academic CV on GitHub Pages"
       },
       es: {
         pageTitleSuffix: "CV Académico",
@@ -652,29 +742,46 @@
           { href: "#experience", label: "01 · Trayectoria" },
           { href: "#education", label: "02 · Formación" },
           { href: "#publications", label: "03 · Publicaciones" },
-          { href: "#projects", label: "04 · Proyectos" },
+          { href: "#projects", label: "04 · Proyectos y Gestión" },
           { href: "#network-map", label: "05 · Mapa de Red" },
           { href: "#contact", label: "06 · Contacto" }
         ],
-        kickerMap: "05 · Sedes de Investigación, Pasantías y Red Académica",
-        titleMap: "Mapa Interactivo de Red y Trayectoria",
-        searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos)...",
-        clearBtn: "Limpiar",
-        noMatches: "No hay registros que coincidan con el filtro.",
         kickerExp: "01 · Cargos y Trayectoria",
         titleExp: "Experiencia Académica",
-        kickerEdu: "02 · Grados, Postgrados y Pasantías",
+        kickerEdu: "02 · Grados, Postgrados y Estancias",
         titleEdu: "Formación Universitaria Relevante",
-        kickerPub: "03 · Artículos Indexados y Capítulos",
-        titlePub: "Publicaciones Seleccionadas",
-        kickerProj: "04 · Proyectos, Consejos Editoriales y Práctica Musical",
-        titleProj: "Investigación, Gestión y Trayectoria",
+        subtitleStays: "Estancias Académicas",
+        kickerPub: "03 · Artículos, Capítulos y Congresos",
+        titlePub: "Publicaciones",
+        subtitleWos: "Publicaciones en Revistas Indexadas en Web of Science y Scopus",
+        subtitleOtherJournals: "Publicaciones en Otras Revistas",
+        subtitleChapters: "Capítulos de Libro",
+        subtitleOtherPubs: "Otras Publicaciones",
+        subtitleConferences: "Publicaciones en Conferencias y Congresos",
+        kickerProj: "04 · Actividades, Proyectos, Tribunales, Premios y Referencias",
+        titleProj: "Investigación, Gestión, Actividades y Referencias",
+        subtitleActivities: "Otras Actividades Públicas",
+        subtitleProjects: "Proyectos de Investigación",
+        subtitleJuries: "Participación en Tribunales de Tesis Doctoral",
+        subtitleAwards: "Premios, Reconocimientos y Consejos Editoriales",
+        subtitleOther: "Otros",
+        subtitleReferences: "Referencias",
+        kickerMap: "05 · Sedes de Investigación, Estancias y Red Académica",
+        titleMap: "Mapa Interactivo de Red y Trayectoria",
         kickerContact: "06 · Coordenadas Académicas y de Contacto",
         titleContact: "Contacto",
-        personalLabel: "Correo Personal",
+        searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos, Granada)...",
+        clearBtn: "Limpiar",
+        noMatches: "No hay registros que coincidan con el filtro.",
+        rutLabel: "RUT",
+        birthLabel: "Nacimiento",
+        phoneLabel: "Móvil",
         institutionalLabel: "Correo Institucional",
+        personalLabel: "Correo Personal",
         locationLabel: "Ubicación",
-        footer: "Rolando Angel-Alvarado · CV Académico en GitHub Pages"
+        workAddressLabel: "Dirección Laboral",
+        personalAddressLabel: "Dirección Personal",
+        footer: "Rolando Alfredo Angel-Alvarado · CV Académico en GitHub Pages"
       }
     };
 
@@ -695,12 +802,33 @@
 
     function renderEntries(containerId, list, mapper, noMatchesText) {
       const el = document.getElementById(containerId);
+      if (!el) return;
       const filtered = (list || []).filter(matchesFilter);
       if (!filtered.length) {
         el.innerHTML = `<p class="empty-msg sans">${noMatchesText}</p>`;
         return;
       }
       el.innerHTML = filtered.map(mapper).join("");
+    }
+
+    function renderPubList(containerId, list, noMatchesText) {
+      renderEntries(
+        containerId,
+        list,
+        (pub) => `
+          <div class="entry">
+            <div class="entry-period sans">${pick(pub.year)} · ${pick(pub.type)}</div>
+            <div class="entry-title">${pub.title}</div>
+            <div class="entry-org sans">${pub.venue || ""}</div>
+            ${
+              pub.url
+                ? `<div class="sans"><a class="pub-link" href="${pub.url}" target="_blank" rel="noopener noreferrer">${pub.url}</a></div>`
+                : ""
+            }
+          </div>
+        `,
+        noMatchesText
+      );
     }
 
     function renderMap() {
@@ -744,33 +872,65 @@
         .map((n) => `<a href="${n.href}">${n.label}</a>`)
         .join("");
 
-      document.getElementById("kicker-map").textContent = t.kickerMap;
-      document.getElementById("title-map").textContent = t.titleMap;
+      const mapKeys = [
+        "kicker-exp", "title-exp",
+        "kicker-edu", "title-edu", "subtitle-stays",
+        "kicker-pub", "title-pub", "subtitle-wos", "subtitle-other-journals",
+        "subtitle-chapters", "subtitle-other-pubs", "subtitle-conferences",
+        "kicker-proj", "title-proj", "subtitle-activities", "subtitle-projects",
+        "subtitle-juries", "subtitle-awards", "subtitle-other", "subtitle-references",
+        "kicker-map", "title-map",
+        "kicker-contact", "title-contact",
+        "footer-text", "clear-search"
+      ];
+      const propMap = {
+        "kicker-exp": "kickerExp",
+        "title-exp": "titleExp",
+        "kicker-edu": "kickerEdu",
+        "title-edu": "titleEdu",
+        "subtitle-stays": "subtitleStays",
+        "kicker-pub": "kickerPub",
+        "title-pub": "titlePub",
+        "subtitle-wos": "subtitleWos",
+        "subtitle-other-journals": "subtitleOtherJournals",
+        "subtitle-chapters": "subtitleChapters",
+        "subtitle-other-pubs": "subtitleOtherPubs",
+        "subtitle-conferences": "subtitleConferences",
+        "kicker-proj": "kickerProj",
+        "title-proj": "titleProj",
+        "subtitle-activities": "subtitleActivities",
+        "subtitle-projects": "subtitleProjects",
+        "subtitle-juries": "subtitleJuries",
+        "subtitle-awards": "subtitleAwards",
+        "subtitle-other": "subtitleOther",
+        "subtitle-references": "subtitleReferences",
+        "kicker-map": "kickerMap",
+        "title-map": "titleMap",
+        "kicker-contact": "kickerContact",
+        "title-contact": "titleContact",
+        "footer-text": "footer",
+        "clear-search": "clearBtn"
+      };
+      mapKeys.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = t[propMap[id]];
+      });
 
-      const searchEl = document.getElementById("cv-search");
-      searchEl.placeholder = t.searchPlaceholder;
-      document.getElementById("clear-search").textContent = t.clearBtn;
-
-      document.getElementById("kicker-exp").textContent = t.kickerExp;
-      document.getElementById("title-exp").textContent = t.titleExp;
-      document.getElementById("kicker-edu").textContent = t.kickerEdu;
-      document.getElementById("title-edu").textContent = t.titleEdu;
-      document.getElementById("kicker-pub").textContent = t.kickerPub;
-      document.getElementById("title-pub").textContent = t.titlePub;
-      document.getElementById("kicker-proj").textContent = t.kickerProj;
-      document.getElementById("title-proj").textContent = t.titleProj;
-      document.getElementById("kicker-contact").textContent = t.kickerContact;
-      document.getElementById("title-contact").textContent = t.titleContact;
-      document.getElementById("footer-text").textContent = t.footer;
+      document.getElementById("cv-search").placeholder = t.searchPlaceholder;
 
       if (profileData) {
-        const name = profileData.name || "Rolando Angel-Alvarado";
+        const name = profileData.name || "Rolando Alfredo Angel-Alvarado";
         document.title = `${name} — ${t.pageTitleSuffix}`;
         document.getElementById("brand-name").textContent = name;
         document.getElementById("hero-name").textContent = name;
         document.getElementById("hero-role").textContent = pick(profileData.role);
-        document.getElementById("hero-submeta").textContent =
-          [pick(profileData.affiliation), pick(profileData.location)].filter(Boolean).join(" · ");
+        document.getElementById("hero-submeta").textContent = [
+          pick(profileData.affiliation),
+          pick(profileData.birth),
+          profileData.rut ? `${t.rutLabel}: ${profileData.rut}` : ""
+        ]
+          .filter(Boolean)
+          .join(" · ");
         document.getElementById("hero-summary").textContent = pick(profileData.summary);
 
         ["hero-photo", "contact-photo"].forEach((id) => {
@@ -805,8 +965,16 @@
             <div>${profileData.email || ""}</div>
           </div>
           <div class="contact-card">
-            <div class="contact-label">${t.locationLabel}</div>
-            <div>${pick(profileData.location)}</div>
+            <div class="contact-label">${t.phoneLabel}</div>
+            <div>${profileData.phone || ""}</div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-label">${t.workAddressLabel}</div>
+            <div>${pick(profileData.workAddress)}</div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-label">${t.personalAddressLabel}</div>
+            <div>${pick(profileData.personalAddress)}</div>
           </div>
         `;
       }
@@ -843,16 +1011,36 @@
         );
 
         renderEntries(
-          "publications-list",
-          cvData.publications,
-          (pub) => `
+          "stays-list",
+          cvData.academicStays,
+          (item) => `
             <div class="entry">
-              <div class="entry-period sans">${pick(pub.year)} · ${pick(pub.type)}</div>
-              <div class="entry-title">${pick(pub.title)}</div>
-              <div class="entry-org sans">${pick(pub.venue)}</div>
+              <div class="entry-period sans">${pick(item.period)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-org sans">${pick(item.institution)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderPubList("pub-wos-list", cvData.publicationsWosScopus, t.noMatches);
+        renderPubList("pub-other-journals-list", cvData.publicationsOtherJournals, t.noMatches);
+        renderPubList("pub-chapters-list", cvData.bookChapters, t.noMatches);
+        renderPubList("pub-other-list", cvData.otherPublications, t.noMatches);
+        renderPubList("pub-conferences-list", cvData.conferencePublications, t.noMatches);
+
+        renderEntries(
+          "activities-list",
+          cvData.otherPublicActivities,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.year)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-org sans">${pick(item.venue)}</div>
               ${
-                pub.url
-                  ? `<div class="sans"><a class="pub-link" href="${pub.url}" target="_blank" rel="noopener noreferrer">${pub.url}</a></div>`
+                item.url
+                  ? `<div class="sans"><a class="pub-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a></div>`
                   : ""
               }
             </div>
@@ -862,13 +1050,79 @@
 
         renderEntries(
           "projects-list",
-          cvData.projectsAndService,
+          cvData.researchProjects,
           (item) => `
             <div class="entry">
               <div class="entry-period sans">${pick(item.period)}</div>
               <div class="entry-title">${pick(item.title)}</div>
               <div class="entry-org sans">${pick(item.role)}</div>
               <div class="entry-detail">${pick(item.detail)}</div>
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "juries-list",
+          cvData.doctoralJuries,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.year)} · ${pick(item.role)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "awards-list",
+          cvData.awardsAndEditorial,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.period)}</div>
+              <div class="entry-title">${pick(item.org)}</div>
+              <div class="entry-detail">${pick(item.title)}</div>
+              ${
+                item.url
+                  ? `<div class="sans"><a class="pub-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a></div>`
+                  : ""
+              }
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "other-list",
+          cvData.otherItems,
+          (item) => `
+            <div class="entry">
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+              ${
+                (item.links || []).length
+                  ? `<div class="inline-links sans">${item.links
+                      .map(
+                        (l) =>
+                          `<a class="pub-link" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`
+                      )
+                      .join("")}</div>`
+                  : ""
+              }
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "references-list",
+          cvData.references,
+          (item) => `
+            <div class="entry">
+              <div class="entry-title">${item.name}</div>
+              <div class="entry-org sans">${pick(item.role)}</div>
+              <div class="entry-detail sans">${item.email || ""}</div>
             </div>
           `,
           t.noMatches
