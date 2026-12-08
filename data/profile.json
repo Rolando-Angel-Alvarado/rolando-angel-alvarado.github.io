@@ -1,0 +1,25 @@
+{
+  "name": "Rolando Angel-Alvarado",
+  "location": {
+    "en": "La Serena, Chile",
+    "es": "La Serena, Chile"
+  },
+  "role": {
+    "en": "Music Education Professor · Ph.D. in Humanities and Social Sciences",
+    "es": "Profesor de Educación Musical · Dr. en Humanidades y Ciencias Sociales"
+  },
+  "affiliation": {
+    "en": "Research Academic — University of La Serena (ULS)",
+    "es": "Académico Investigador — Universidad de La Serena (ULS)"
+  },
+  "summary": {
+    "en": "Musician, teacher, researcher, and International Doctor in Humanities and Social Sciences from the Public University of Navarre. His research focuses on sociomusical identities, problematising and activist music pedagogy, human rights, music education inequities, and orchestral practices.",
+    "es": "Músico, profesor, investigador y Doctor Internacional en Humanidades y Ciencias Sociales por la Universidad Pública de Navarra. Su investigación aborda las identidades sociomusicales, la pedagogía musical problematizadora y activista, los derechos humanos, las brechas educativo-musicales y las prácticas orquestales."
+  },
+  "email": "rolando.angel.alvarado@gmail.com",
+  "institutionalEmail": "rolando.angel@userena.cl",
+  "links": [
+    { "label": "ORCID", "url": "https://orcid.org/0000-0002-1800-2667" },
+    { "label": "GitHub", "url": "https://github.com/Rolando-Angel-Alvarado/rangel.github.io" }
+  ]
+}
