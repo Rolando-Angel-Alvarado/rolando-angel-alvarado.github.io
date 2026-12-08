@@ -894,6 +894,39 @@
     }
   ],
   "otherPublicActivities": [
+    "researchProjects": [
+    {
+      "period": { "en": "2023–2026", "es": "2023-2026" },
+      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
+      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
+      "detail": { "en": "2023–2026.", "es": "2023-2026." }
+    },
+    {
+      "period": { "en": "2021–2022", "es": "2021-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
+      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
+    },
+    {
+      "period": { "en": "2020–2022", "es": "2020-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
+      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
+    },
+    {
+      "period": { "en": "2017–2020", "es": "2017-2020" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
+      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
+    },
+    {
+      "period": { "en": "2019–2021", "es": "2019-2021" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
+      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
+    }
+  ],
+    "Mass Media": [ 
     {
       "year": "2026",
       "title": { "en": "2026. Lecture at Jorge Peña Hen Chair: \"Activism of music teachers: sociomusical identities as forms of political agency\".", "es": "2026. Conferencia en Cátedra Jorge Peña Hen: «Activismo del profesorado de música: identidades sociomusicales como formas de agencia política»." },
@@ -1027,38 +1060,6 @@
       "url": ""
     }
   ],
-  "researchProjects": [
-    {
-      "period": { "en": "2023–2026", "es": "2023-2026" },
-      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
-      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
-      "detail": { "en": "2023–2026.", "es": "2023-2026." }
-    },
-    {
-      "period": { "en": "2021–2022", "es": "2021-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
-      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
-    },
-    {
-      "period": { "en": "2020–2022", "es": "2020-2022" },
-      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
-      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
-      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
-    },
-    {
-      "period": { "en": "2017–2020", "es": "2017-2020" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
-      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
-    },
-    {
-      "period": { "en": "2019–2021", "es": "2019-2021" },
-      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
-      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
-      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
-    }
-  ],
   "doctoralJuries": [
     {
       "year": "2023",
@@ -1101,7 +1102,7 @@
     {
       "period": { "en": "2016", "es": "2016" },
       "org": { "en": "European Educational Research Association (2016)", "es": "European Educational Research Association (2016)" },
-      "title": { "en": "Dublin, Ireland · Emerging Researcher Grant Winner", "es": "Dublín, Irlanda · Ganador de una beca como Investigador Emergente" },
+      "title": { "en": "Dublin, Ireland · Emerging Researcher Bursary Winner", "es": "Dublín, Irlanda · Ganador de una beca como Investigador Emergente" },
       "url": "https://goo.gl/EkZsEQ"
     },
     {
@@ -1133,21 +1134,4 @@
       "links": []
     }
   ],
-  "references": [
-    {
-      "name": "Dr. Juan Carlos Poveda",
-      "role": { "en": "Director of the Institute of Music, Alberto Hurtado University", "es": "Director del Instituto de Música, Universidad Alberto Hurtado" },
-      "email": "jpoveda@uahurtado.cl"
-    },
-    {
-      "name": "Dr. Miguel R. Wilhelmi",
-      "role": { "en": "Full Professor, Department of Statistics, Computer Science and Mathematics, UPNA", "es": "Catedrático, Departamento de Estadística, Informática y Matemáticas, UPNA" },
-      "email": "miguelr.wilhelmi@unavarra.es"
-    },
-    {
-      "name": "Dra. Heidi Westerlund",
-      "role": { "en": "Professor responsible for doctoral studies at the Sibelius Academy in Helsinki", "es": "Catedrática responsable de los estudios doctorales en Academia Sibelius de Helsinki" },
-      "email": "heidi.westerlund@uniarts.fi"
-    }
-  ]
 }
