@@ -5,21 +5,37 @@
     "es": "La Serena, Chile"
   },
   "role": {
-    "en": "Music Education Professor · Ph.D. in Humanities and Social Sciences",
-    "es": "Profesor de Educación Musical · Dr. en Humanidades y Ciencias Sociales"
+    "en": "Music Education Professor · International Ph.D. in Humanities and Social Sciences",
+    "es": "Profesor de Educación Musical · Doctor Internacional en Humanidades y Ciencias Sociales"
   },
   "affiliation": {
-    "en": "Research Academic — University of La Serena (ULS)",
-    "es": "Académico Investigador — Universidad de La Serena (ULS)"
+    "en": "Research Academic — University of La Serena (ULS) · Senior Researcher IIMEDUCA",
+    "es": "Académico Investigador — Universidad de La Serena (ULS) · Investigador Senior IIMEDUCA"
   },
   "summary": {
-    "en": "Musician, teacher, researcher, and International Doctor in Humanities and Social Sciences from the Public University of Navarre. His research focuses on sociomusical identities, problematising and activist music pedagogy, human rights, music education inequities, and orchestral practices.",
-    "es": "Músico, profesor, investigador y Doctor Internacional en Humanidades y Ciencias Sociales por la Universidad Pública de Navarra. Su investigación aborda las identidades sociomusicales, la pedagogía musical problematizadora y activista, los derechos humanos, las brechas educativo-musicales y las prácticas orquestales."
+    "en": "Musician, teacher, researcher, and International Doctor in Humanities and Social Sciences from the Public University of Navarre (UPNA), with a research stay at the Sibelius Academy (Finland) and Erasmus+ / visiting doctoral teaching in Germany and Spain. Principal Investigator of Fondecyt Initiation Project No. 11230492 and member of editorial boards in Web of Science and Scopus indexed journals.",
+    "es": "Músico, profesor, investigador y Doctor Internacional en Humanidades y Ciencias Sociales por la Universidad Pública de Navarra (UPNA), con pasantía en la Academia Sibelius (Finlandia) y docencia/investigación en Alemania y España. Investigador Responsable del proyecto Fondecyt de Iniciación N.º 11230492 y miembro de consejos editoriales en revistas indexadas en Web of Science y Scopus."
+  },
+  "researchLines": {
+    "en": [
+      "Sociomusical Identities",
+      "Problematising & Activist Pedagogy",
+      "Human Rights in Music Education",
+      "Educational Inequities",
+      "Orchestral Practices"
+    ],
+    "es": [
+      "Identidades Sociomusicales",
+      "Pedagogía Problematizadora y Activista",
+      "Derechos Humanos y Educación Musical",
+      "Brechas Educativo-Musicales",
+      "Prácticas Orquestales"
+    ]
   },
   "email": "rolando.angel.alvarado@gmail.com",
   "institutionalEmail": "rolando.angel@userena.cl",
   "links": [
     { "label": "ORCID", "url": "https://orcid.org/0000-0002-1800-2667" },
-    { "label": "GitHub", "url": "https://github.com/Rolando-Angel-Alvarado/rangel.github.io" }
+    { "label": "GitHub Repository", "url": "https://github.com/Rolando-Angel-Alvarado/rangel.github.io" }
   ]
 }
