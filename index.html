@@ -1011,14 +1011,27 @@ html_content = """<!DOCTYPE html>
           .join(" · ");
         document.getElementById("hero-summary").textContent = pick(profileData.summary);
 
+        const photoCandidates = Array.from(
+          new Set([
+            profileData && profileData.photo,
+            "assets/profile.jpg",
+            "assets/profile.JPG",
+            "assets/profile.jpeg",
+            "assets/profile.JPEG",
+            "assets/profile.png",
+            "assets/profile.PNG",
+            "assets/foto.jpg",
+            "profile.jpg"
+          ].filter(Boolean))
+        );
+
         ["hero-photo", "contact-photo"].forEach((id) => {
           const imgEl = document.getElementById(id);
           if (!imgEl) return;
           imgEl.alt = name;
-          if (profileData.photo) {
-            imgEl.src = profileData.photo;
-            imgEl.classList.remove("hidden");
-          }
+          imgEl.dataset.candidateIndex = "0";
+          imgEl.classList.remove("hidden");
+          imgEl.src = photoCandidates[0] || "assets/profile.jpg";
         });
 
         const tags = (profileData.researchLines && profileData.researchLines[currentLang]) || [];
@@ -1036,9 +1049,6 @@ html_content = """<!DOCTYPE html>
         const contactCards = [
           profileData.institutionalEmail
             ? `<div class="contact-card"><div class="contact-label">${t.institutionalLabel}</div><div class="contact-value">${profileData.institutionalEmail}</div></div>`
-            : "",
-          profileData.email
-            ? `<div class="contact-card"><div class="contact-label">${t.personalLabel}</div><div class="contact-value">${profileData.email}</div></div>`
             : "",
           pick(profileData.workAddress)
             ? `<div class="contact-card"><div class="contact-label">${t.workAddressLabel}</div><div class="contact-value">${pick(profileData.workAddress)}</div></div>`
@@ -1199,13 +1209,33 @@ html_content = """<!DOCTYPE html>
       }
     }
 
+    const defaultCandidates = [
+      "assets/profile.jpg",
+      "assets/profile.JPG",
+      "assets/profile.jpeg",
+      "assets/profile.JPEG",
+      "assets/profile.png",
+      "assets/profile.PNG",
+      "assets/foto.jpg",
+      "profile.jpg"
+    ];
+
     ["hero-photo", "contact-photo"].forEach((id) => {
       const imgEl = document.getElementById(id);
-      if (imgEl) {
-        imgEl.addEventListener("error", function () {
+      if (!imgEl) return;
+      imgEl.addEventListener("error", function () {
+        const list =
+          profileData && profileData.photo
+            ? Array.from(new Set([profileData.photo, ...defaultCandidates]))
+            : defaultCandidates;
+        const nextIdx = (parseInt(this.dataset.candidateIndex || "0", 10) || 0) + 1;
+        if (nextIdx < list.length) {
+          this.dataset.candidateIndex = String(nextIdx);
+          this.src = list[nextIdx];
+        } else {
           this.classList.add("hidden");
-        });
-      }
+        }
+      });
     });
 
     document.querySelectorAll(".map-node").forEach((g) => {
