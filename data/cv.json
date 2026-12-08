@@ -191,7 +191,7 @@
   "experience": [
     {
       "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
-      "title": { "en": "Research Academic", "es": "Académico Investigador" },
+      "title": { "en": "Research Professor", "es": "Académico Investigador" },
       "institution": {
         "en": "Frontier Research Center, University of La Serena (ULS)",
         "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
@@ -203,7 +203,7 @@
     },
     {
       "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
-      "title": { "en": "Assistant Faculty Member", "es": "Planta Académica de categoría Asistente" },
+      "title": { "en": "Assistant Professor", "es": "Planta Académica de categoría Asistente" },
       "institution": {
         "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
         "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
@@ -296,7 +296,7 @@
     {
       "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
       "degree": {
-        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
+        "en": "Doctor of Humanities and Social Sciences with International Mention",
         "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
       },
       "institution": {
