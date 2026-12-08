@@ -1,28 +1,44 @@
 {
-  "name": "Rolando Angel-Alvarado",
+  "name": "Rolando Alfredo Angel-Alvarado",
+  "rut": "15.825.621-5",
+  "birth": {
+    "en": "Born July 28, 1984 in Chuquicamata, Chile",
+    "es": "28 de julio de 1984 en Chuquicamata, Chile"
+  },
   "photo": "assets/profile.jpg",
   "location": {
     "en": "La Serena, Chile",
     "es": "La Serena, Chile"
   },
+  "personalAddress": {
+    "en": "Av. Rodolfo Wagenknecht 4317, Dept. A2 508, La Serena, Chile",
+    "es": "Av. Rodolfo Wagenknecht 4317, depto. A2 508, La Serena"
+  },
+  "workAddress": {
+    "en": "Av. Raúl Bitrán 1305, Edificio FRC, University of La Serena, La Serena, Chile",
+    "es": "Av. Raúl Bitrán 1305, Edificio FRC, La Serena"
+  },
+  "phone": "(+56) 966 565 669",
+  "email": "rolando.angel.alvarado@gmail.com",
+  "institutionalEmail": "rolando.angel@userena.cl",
   "role": {
-    "en": "Music Education Professor · International Ph.D. in Humanities and Social Sciences",
+    "en": "Professor of Music Education · International Ph.D. in Humanities and Social Sciences",
     "es": "Profesor de Educación Musical · Doctor Internacional en Humanidades y Ciencias Sociales"
   },
   "affiliation": {
-    "en": "Research Academic — University of La Serena (ULS) · Senior Researcher IIMEDUCA",
-    "es": "Académico Investigador — Universidad de La Serena (ULS) · Investigador Senior IIMEDUCA"
+    "en": "Research Academic — Frontier Research Center, University of La Serena (ULS) · Senior Researcher IIMEDUCA",
+    "es": "Académico Investigador — Centro de Investigación de Fronteras, Universidad de La Serena (ULS) · Investigador Senior IIMEDUCA"
   },
   "summary": {
-    "en": "Musician, teacher, researcher, and International Doctor in Humanities and Social Sciences from the Public University of Navarre (UPNA), with a research stay at the Sibelius Academy (Finland) and Erasmus+ / visiting doctoral teaching in Germany and Spain. Principal Investigator of Fondecyt Initiation Project No. 11230492 and member of editorial boards in Web of Science and Scopus indexed journals.",
-    "es": "Músico, profesor, investigador y Doctor Internacional en Humanidades y Ciencias Sociales por la Universidad Pública de Navarra (UPNA), con pasantía en la Academia Sibelius (Finlandia) y docencia/investigación en Alemania y España. Investigador Responsable del proyecto Fondecyt de Iniciación N.º 11230492 y miembro de consejos editoriales en revistas indexadas en Web of Science y Scopus."
+    "en": "Musician, teacher, researcher, and International Doctor in Humanities and Social Sciences from the Public University of Navarre (Spain). He completed research stays at the Sibelius Academy in Helsinki (Finland), served as international instructor in the Erasmus+ programme at the University of Oldenburg (Germany), and was visiting professor in the Doctoral Programme in Educational Sciences at the University of Granada (Spain). He was Principal Investigator of the Fondecyt Initiation Research Project (2023–2026; folio 11230492) titled 'Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs'. Currently Research Academic at the University of La Serena and member of editorial boards of journals indexed in Web of Science Core Collection and Scopus. His research lines focus on sociomusical identities, educational-musical gaps, orchestral practices, and human rights.",
+    "es": "Músico, profesor, investigador y Doctor Internacional en Humanidades y Ciencias Sociales por la Universidad Pública de Navarra (España). Ha realizado dos pasantías en la Academia Sibelius de Helsinki (Finlandia), fue instructor internacional en el programa Erasmus+ dirigido por la Universidad de Oldenburg (Alemania) y actuó como profesor visitante en el Programa de Doctorado en Ciencias de la Educación de la Universidad de Granada (España). También fue responsable del proyecto Fondecyt de Iniciación en Investigación (2023-2026; folio 11230492) titulado «Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música». Actualmente se desempeña como Académico Investigador en la Universidad de La Serena. Además, ha sido miembro en comités editoriales de revistas indexadas en la Colección Principal de Web of Science y Scopus. Sus líneas de investigación se centran en las identidades sociomusicales, las brechas educativo-musicales, las prácticas orquestales y los derechos humanos."
   },
   "researchLines": {
     "en": [
       "Sociomusical Identities",
       "Problematising & Activist Pedagogy",
       "Human Rights in Music Education",
-      "Educational Inequities",
+      "Educational-Musical Gaps",
       "Orchestral Practices"
     ],
     "es": [
@@ -33,8 +49,6 @@
       "Prácticas Orquestales"
     ]
   },
-  "email": "rolando.angel.alvarado@gmail.com",
-  "institutionalEmail": "rolando.angel@userena.cl",
   "links": [
     { "label": "ORCID", "url": "https://orcid.org/0000-0002-1800-2667" },
     { "label": "GitHub Repository", "url": "https://github.com/Rolando-Angel-Alvarado/rangel.github.io" }
@@ -44,7 +58,1057 @@
 
 ---
 
-### 3. `index.html` (con tu foto de perfil en la portada)
+### 2. `data/cv.json`
+
+```json
+{
+  "mapNodes": [
+    {
+      "id": "laserena",
+      "shortLabel": { "en": "La Serena", "es": "La Serena" },
+      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
+      "title": { "en": "Frontier Research Center & IIMEDUCA", "es": "Centro de Investigación de Fronteras e IIMEDUCA" },
+      "place": { "en": "University of La Serena (ULS), La Serena, Chile", "es": "Universidad de La Serena (ULS), La Serena, Chile" },
+      "description": {
+        "en": "Research Academic at the Frontier Research Center, Senior Researcher at IIMEDUCA, and Doctoral Faculty in Education.",
+        "es": "Académico Investigador en el Centro de Investigación de Fronteras, Investigador Senior en IIMEDUCA y Claustro Doctorado en Educación."
+      }
+    },
+    {
+      "id": "santiago",
+      "shortLabel": { "en": "Santiago", "es": "Santiago" },
+      "period": { "en": "2013 – 2025", "es": "2013 – 2025" },
+      "title": { "en": "UAH, UAHC & University of Chile", "es": "UAH, UAHC y Universidad de Chile" },
+      "place": { "en": "Santiago, Chile", "es": "Santiago de Chile" },
+      "description": {
+        "en": "Assistant Faculty at Universidad Alberto Hurtado (2019–2025), PI of Fondecyt Initiation No. 11230492 (2023–2026), UAHC (2020–2022), and Specialist at University of Chile (2013–2015).",
+        "es": "Planta Académica Asistente en Universidad Alberto Hurtado (2019–2025), IR de Fondecyt de Iniciación folio 11230492 (2023–2026), UAHC (2020–2022) y Experto en Universidad de Chile (2013–2015)."
+      }
+    },
+    {
+      "id": "valdivia",
+      "shortLabel": { "en": "Valdivia", "es": "Valdivia" },
+      "period": { "en": "April – September 2023", "es": "Abril – Septiembre 2023" },
+      "title": { "en": "Austral University of Chile (UACh)", "es": "Universidad Austral de Chile (UACh)" },
+      "place": { "en": "Valdivia, Chile", "es": "Valdivia, Chile" },
+      "description": {
+        "en": "Invited thesis co-advisor under Fondecyt grant at the Faculty of Architecture and Arts.",
+        "es": "Co-tutor invitado de tesis en marco de beca Fondecyt, Facultad de Arquitectura y Artes."
+      }
+    },
+    {
+      "id": "valparaiso",
+      "shortLabel": { "en": "Valparaíso", "es": "Valparaíso" },
+      "period": { "en": "2007 – 2012", "es": "2007 – 2012" },
+      "title": { "en": "UPLACED & Madrigal Ensemble", "es": "UPLACED y Conjunto de Madrigalistas" },
+      "place": { "en": "Valparaíso, Chile", "es": "Valparaíso, Chile" },
+      "description": {
+        "en": "Music Education Teacher, Licentiate in Education, M.Ed. in Educational Administration (Educational Systems Management) at UPLACED (2008* and 2012**), and baritone in UPLACED Madrigal Ensemble (2007–2010).",
+        "es": "Profesor de Educación Musical, Licenciado en Educación y Magíster en Administración Educacional mención Gestión en Sistemas Educativos en UPLACED (2008* y 2012**), y barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)."
+      }
+    },
+    {
+      "id": "pamplona",
+      "shortLabel": { "en": "Pamplona", "es": "Pamplona" },
+      "period": { "en": "2015 – 2018", "es": "2015 – 2018" },
+      "title": { "en": "Public University of Navarre (UPNA)", "es": "Universidad Pública de Navarra (UPNA)" },
+      "place": { "en": "Pamplona, Spain", "es": "Pamplona, España" },
+      "description": {
+        "en": "International Ph.D. in Humanities and Social Sciences (Oct 2015 – Nov 2018) and supervised researcher in the group 'Education, Professional Development and Social Development' (Nov 2016 – Nov 2018).",
+        "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional (octubre 2015 – noviembre 2018) e investigador bajo tutela en Grupo «Educación, Desarrollo Profesional y Desarrollo Social» (noviembre 2016 – noviembre 2018)."
+      }
+    },
+    {
+      "id": "helsinki",
+      "shortLabel": { "en": "Helsinki", "es": "Helsinki" },
+      "period": { "en": "January – May 2018", "es": "Enero – Mayo 2018" },
+      "title": { "en": "Sibelius Academy (Uniarts Helsinki)", "es": "Academia Sibelius (Universidad de las Artes Helsinki)" },
+      "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+      "description": {
+        "en": "Visiting doctoral student stay at the Sibelius Academy, University of the Arts Helsinki.",
+        "es": "Estudiante de doctorado visitante en la Academia Sibelius, Universidad de las Artes Helsinki."
+      }
+    },
+    {
+      "id": "europe",
+      "shortLabel": { "en": "Granada & Oldenburg", "es": "Granada y Oldenburg" },
+      "period": { "en": "March 2025 & February 2026", "es": "Marzo 2025 y Febrero 2026" },
+      "title": { "en": "Academic Stays: University of Granada & University of Oldenburg", "es": "Estancias Académicas: Universidad de Granada y Universidad de Oldenburg" },
+      "place": { "en": "Granada, Spain & Oldenburg, Germany", "es": "Granada, España y Oldenburg, Alemania" },
+      "description": {
+        "en": "Doctoral Programme in Educational Sciences, University of Granada (February 2026) and Erasmus+ Programme, University of Oldenburg (March 2025).",
+        "es": "Doctorado en Ciencias de la Educación, Universidad de Granada (febrero 2026) y Programa Erasmus+, Universidad de Oldenburg (marzo 2025)."
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": { "en": "January 2026 – Present", "es": "Enero 2026 – Actualidad" },
+      "title": { "en": "Research Academic", "es": "Académico Investigador" },
+      "institution": {
+        "en": "Frontier Research Center, University of La Serena (ULS)",
+        "es": "Centro de Investigación de Fronteras, Universidad de La Serena (ULS)"
+      },
+      "detail": {
+        "en": "La Serena, Chile · Senior Researcher at the Interdisciplinary Institute for Educational Research (IIMEDUCA) · Doctoral Faculty in Education.",
+        "es": "La Serena, Chile · Investigador Senior del Instituto Inter y Multidisciplinario de Investigación en Educación (IIMEDUCA) · Claustro Doctorado en Educación."
+      }
+    },
+    {
+      "period": { "en": "March 2019 – December 2025", "es": "Marzo 2019 – Diciembre 2025" },
+      "title": { "en": "Assistant Faculty Member", "es": "Planta Académica de categoría Asistente" },
+      "institution": {
+        "en": "Faculty of Philosophy and Humanities, Alberto Hurtado University (UAH)",
+        "es": "Facultad de Filosofía y Humanidades, Universidad Alberto Hurtado (UAH)"
+      },
+      "detail": {
+        "en": "Santiago, Chile.",
+        "es": "Santiago de Chile."
+      }
+    },
+    {
+      "period": { "en": "April 2023 – September 2023", "es": "Abril 2023 – Septiembre 2023" },
+      "title": { "en": "Invited Thesis Co-Advisor (Fondecyt Grant)", "es": "Co-tutor invitado de tesis en marco de beca Fondecyt" },
+      "institution": {
+        "en": "Faculty of Architecture and Arts, Austral University of Chile (UACh)",
+        "es": "Facultad de Arquitectura y Artes, Universidad Austral de Chile"
+      },
+      "detail": {
+        "en": "Valdivia, Chile.",
+        "es": "Valdivia, Chile."
+      }
+    },
+    {
+      "period": { "en": "August 2020 – July 2022", "es": "Agosto 2020 – Julio 2022" },
+      "title": { "en": "Category B Faculty", "es": "Categoría B" },
+      "institution": {
+        "en": "School of Music, Academia de Humanismo Cristiano University",
+        "es": "Escuela de Música, Universidad Academia Humanismo Cristiano"
+      },
+      "detail": {
+        "en": "Santiago, Chile.",
+        "es": "Santiago de Chile."
+      }
+    },
+    {
+      "period": { "en": "November 2016 – November 2018", "es": "Noviembre 2016 – Noviembre 2018" },
+      "title": { "en": "Supervised Researcher", "es": "Investigador bajo tutela" },
+      "institution": {
+        "en": "Faculty of Human, Social and Educational Sciences, Public University of Navarre (UPNA)",
+        "es": "Facultad de Ciencias Humanas, Sociales y de la Educación, Universidad Pública de Navarra (UPNA)"
+      },
+      "detail": {
+        "en": "Pamplona, Spain · Research Group 'Education, Professional Development and Social Development'.",
+        "es": "Pamplona, España · Grupo «Educación, Desarrollo Profesional y Desarrollo Social»."
+      }
+    },
+    {
+      "period": { "en": "August 2013 – July 2015", "es": "Agosto 2013 – Julio 2015" },
+      "title": { "en": "Specialist in Music Education, Department of Education", "es": "Experto en el área de Educación Musical, Departamento de Educación" },
+      "institution": {
+        "en": "Faculty of Social Sciences, University of Chile (UChile)",
+        "es": "Facultad de Ciencias Sociales, Universidad de Chile (UChile)"
+      },
+      "detail": {
+        "en": "Santiago, Chile.",
+        "es": "Santiago de Chile."
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": { "en": "2008* and 2012**", "es": "2008* y 2012**" },
+      "degree": {
+        "en": "* Music Education Teacher · Licentiate in Education ** M.Ed. in Educational Administration (Educational Systems Management)",
+        "es": "* Profesor de Educación Musical · Licenciado en Educación ** Magíster en Administración Educacional mención Gestión en Sistemas Educativos"
+      },
+      "institution": {
+        "en": "University of Playa Ancha of Educational Sciences (UPLACED)",
+        "es": "Universidad de Playa Ancha de Ciencias de la Educación (UPLACED)"
+      },
+      "detail": {
+        "en": "Valparaíso, Chile.",
+        "es": "Valparaíso, Chile."
+      }
+    },
+    {
+      "period": { "en": "January 2018 – May 2018", "es": "Enero 2018 – Mayo 2018" },
+      "degree": {
+        "en": "Visiting Doctoral Student",
+        "es": "Estudiante de doctorado visitante"
+      },
+      "institution": {
+        "en": "Sibelius Academy, University of the Arts Helsinki (SibA)",
+        "es": "Academia Sibelius, Universidad de las Artes Helsinki (SibA)"
+      },
+      "detail": {
+        "en": "Helsinki, Finland.",
+        "es": "Helsinki, Finlandia."
+      }
+    },
+    {
+      "period": { "en": "October 2015 – November 2018", "es": "Octubre 2015 – Noviembre 2018" },
+      "degree": {
+        "en": "Ph.D. in Humanities and Social Sciences with International Mention",
+        "es": "Doctorado en Humanidades y Ciencias Sociales con Mención Internacional"
+      },
+      "institution": {
+        "en": "Public University of Navarre (UPNA)",
+        "es": "UPNA"
+      },
+      "detail": {
+        "en": "Pamplona, Spain · Doctoral Dissertation: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory.",
+        "es": "Pamplona, España · Tesis Doctoral: Music teacher motivation in Spanish primary education: A study based on the Self-Determination Theory."
+      }
+    }
+  ],
+  "academicStays": [
+    {
+      "period": { "en": "February 2026", "es": "Febrero 2026" },
+      "title": { "en": "Doctoral Programme in Educational Sciences", "es": "Doctorado en Ciencias de la Educación" },
+      "institution": { "en": "University of Granada", "es": "Universidad de Granada" },
+      "detail": { "en": "Granada, Spain.", "es": "Granada, España." }
+    },
+    {
+      "period": { "en": "March 2025", "es": "Marzo 2025" },
+      "title": { "en": "Erasmus+ Programme", "es": "Programa Erasmus+" },
+      "institution": { "en": "University of Oldenburg", "es": "Universidad de Oldenburg" },
+      "detail": { "en": "Oldenburg, Germany.", "es": "Oldenburg, Alemania." }
+    }
+  ],
+  "publicationsWosScopus": [
+    {
+      "year": "forthcoming",
+      "type": { "en": "WoS & Scopus · Forthcoming", "es": "WoS y Scopus · En prensa" },
+      "title": "Angel-Alvarado, R., Schmidt, P., & López-Íñiguez, G. (forthcoming). Activism at the pivot of agenda and agency: critical relatedness and the promise of global citizenship in music education.",
+      "venue": "Music Education Research",
+      "url": "https://doi.org/10.1080/14613808.2026.2710640"
+    },
+    {
+      "year": "2026",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Masquiarán-Díaz, N., Silva-Ayarza, M., Aróstegui, J. L., & López-Íñiguez, G. (2026). The characterisation of a problematising and activist music pedagogy: Experiences in music teacher education from Chile.",
+      "venue": "Research Studies in Music Education, 48(2), 291–306",
+      "url": "https://doi.org/10.1177/1321103X261420074"
+    },
+    {
+      "year": "2026",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Figueroa-Villablanca, C., Angel-Alvarado, R., & Fugellie, D. (2026). Revisitando la Escuela Nueva: narrativas del profesorado de música en Santiago de Chile.",
+      "venue": "ITAMAR, (12), 66–79",
+      "url": "https://doi.org/10.7203/itamar.12.32616"
+    },
+    {
+      "year": "2026",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2026). Estereotipos sociales y soledad: El estado psicológico de los creadores musicales desde la Teoría de la Autodeterminación.",
+      "venue": "Música Hodie, 26",
+      "url": "https://doi.org/10.5216/mh.v26.84938"
+    },
+    {
+      "year": "2026",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "López-Íñiguez, G. & Angel-Alvarado, R. (2026). Mental–Perceptual Abilities and Giftedness Identification in Children Gifted for Music: A Study Across Musical and Non-Musical Families.",
+      "venue": "Education Sciences, 16(4), 502",
+      "url": "https://doi.org/10.3390/educsci16040502"
+    },
+    {
+      "year": "2025",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. & Silva-Ayarza, M. (2025). Nutriendo nuestra agencia activista como profesores de música: la evaluación holística de un taller dirigido a estudiantes de magisterio.",
+      "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 22, 247–268",
+      "url": "https://doi.org/10.5209/reciem.98930"
+    },
+    {
+      "year": "2025",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2025). Human rights education through collaborative songwriting: a workshop for music teacher education in Chile.",
+      "venue": "Music Education Research",
+      "url": "https://doi.org/10.1080/14613808.2025.2543372"
+    },
+    {
+      "year": "2025",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Masquiarán-Díaz, N. & Angel-Alvarado, R. (2025). Agencia activista en la educación del profesorado de música en Chile: el caso de un taller extracurricular.",
+      "venue": "Música Hodie, 25",
+      "url": "https://doi.org/10.5216/mh.v25.83636"
+    },
+    {
+      "year": "2025",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R.; Silva-Ayarza, M.; & Masquiarán-Díaz, N. (2025). Cross-cutting competencies for human rights education in Chile: rethinking music teacher education from the perspective of global competence.",
+      "venue": "Arts Education Policy Review, 126(4), 227–239",
+      "url": "https://doi.org/10.1080/10632913.2025.2451797"
+    },
+    {
+      "year": "2025",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Belletich, O., & Wilhelmi, M. R. (2025). Didactic transposition in music education: Exploring didactical suitability in three Navarrese schools.",
+      "venue": "International Journal of Music Education, 43(3), 548–564",
+      "url": "https://doi.org/10.1177/02557614231204895"
+    },
+    {
+      "year": "2024",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Puebla Álvarez, B.; Angel-Alvarado, R. (2024). Self-efficacy in musical performance: Towards humanising processes in assessment of learning.",
+      "venue": "Música Hodie, 24",
+      "url": "https://doi.org/10.5216/mh.v24.78393"
+    },
+    {
+      "year": "2024",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Quiroga-Fuentes, I., & Gárate-González, B. (2024). Working on the dark side of the moon: overcoming music education inequities in the Chilean school system.",
+      "venue": "Arts Education Policy Review, 125(3), 163–174",
+      "url": "https://doi.org/10.1080/10632913.2022.2043970"
+    },
+    {
+      "year": "2024",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán-Díaz, N. (2024). Competencia global en la formación inicial del profesorado de música: hacia una educación musical en derechos humanos.",
+      "venue": "Revista Internacional de Educación Musical, 12(1), 26–35",
+      "url": "https://doi.org/10.1177/23074841241270316"
+    },
+    {
+      "year": "2023",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Casas-Mas, A., López-Íñiguez, G., & Johnson, L. (2023). Patterns of variation in sociomusical identity of school-goers in a condition of social vulnerability and musical gaps in their education.",
+      "venue": "Music Education Research, 25(1), 74–87",
+      "url": "https://doi.org/10.1080/14613808.2022.2128318"
+    },
+    {
+      "year": "2023",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2023). Capital y educación musical: Análisis desde la controversia.",
+      "venue": "Revista Interuniversitaria de Formación del Profesorado, 98(37.3)",
+      "url": "https://doi.org/10.47553/rifop.v98i37.3.100752"
+    },
+    {
+      "year": "2022",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., López-Íñiguez, G., Quiroga-Fuentes, I., & Gárate-González, B. (2022). Mapping the cultural elements that support and inhibit music teachers' sociomusical identities in Chile.",
+      "venue": "Musicae Scientiae, 26(4), 761–776",
+      "url": "https://doi.org/10.1177/10298649221110834"
+    },
+    {
+      "year": "2022",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Trejo, R. (2022). Entender la educación musical como un derecho humano.",
+      "venue": "Revista Internacional de Educación Musical, (10), 57–61",
+      "url": "https://doi.org/10.1177/23074841211031438"
+    },
+    {
+      "year": "2022",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Hernández-Ascencio, D., & Angel-Alvarado, R. (2022). Ideología patriarcal en la educación musical: Una mirada a las escuelas para hombres.",
+      "venue": "Revista Electrónica de LEEME, (50), 1–15",
+      "url": "https://doi.org/10.7203/LEEME.50.21856"
+    },
+    {
+      "year": "2022",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "López-Íñiguez, G., McPherson, G., Zarza, F., & Angel-Alvarado, R. (2022). Effects of Passion, Experience, and Cultural Politics on Classical Musicians' Practice During the COVID-19 Pandemic.",
+      "venue": "Frontiers in Psychology",
+      "url": "https://doi.org/10.3389/fpsyg.2022.888678"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Belletich, O., & Wilhelmi, M. R. (2021). Isolation at the workplace: The case of music teachers in the Spanish primary education system.",
+      "venue": "Music Education Research, 23(3), 300–310",
+      "url": "https://doi.org/10.1080/14613808.2020.1806809"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2021). Buen Vivir y colonialismo: hacia pedagogías decoloniales en América del Sur.",
+      "venue": "Revista Electrónica de LEEME, (48), 94–114",
+      "url": "https://doi.org/10.7203/LEEME.48.21662"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Quiroga-Fuentes, I., & Angel-Alvarado, R. (2021). Inclusive Practices in Child-Youth Orchestras: A Case Study in Chile.",
+      "venue": "ArtsEduca, (28), 140–151",
+      "url": "https://doi.org/10.6035/Artseduca.2020.28.11"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2021). Construct validity: Basic Psychological Needs Scale for Teachers.",
+      "venue": "Journal for Educators, Teachers and Trainers, 12(2), 1–10",
+      "url": ""
+    },
+    {
+      "year": "2020",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Belletich, O. y Wilhelmi, M. R. (2020). Exploring motivation in music teachers: The case of three primary schools in Spain.",
+      "venue": "British Journal of Music Education, 37(3), 196–206",
+      "url": "https://doi.org/10.1017/S02650517200000145"
+    },
+    {
+      "year": "2020",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Huillipan, J. y Angel-Alvarado, R. (2020). Arreglos musicales en el aula: Factores pedagógicos en la educación primaria.",
+      "venue": "Revista Electrónica de LEEME, (45), 53–68",
+      "url": "https://doi.org/10.7203/LEEME.45.16527"
+    },
+    {
+      "year": "2020",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Wilhelmi, M. R., y Belletich, O. (2020). Teaching autonomy: Does Spanish education system achieve the desired effect?",
+      "venue": "Psychology, Society & Education, 12(1), 85–96",
+      "url": "https://doi.org/10.25115/psye.v0i0.2585"
+    },
+    {
+      "year": "2020",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2020). The Crisis in Music Education Resulting from the Demise of Educational Institutions.",
+      "venue": "Revista de Educación, 44(1), 1–14",
+      "url": "https://doi.org/10.15517/revedu.v44i1.39188"
+    },
+    {
+      "year": "2019",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2019). XXXV Aniversario del Conjunto de Madrigalistas de la Universidad de Playa Ancha.",
+      "venue": "Revista Musical Chilena, 73(232), 183–184",
+      "url": ""
+    },
+    {
+      "year": "2019",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2019). Estimulación musical en el primer año de vida.",
+      "venue": "Zona Próxima, 31, 125–136",
+      "url": ""
+    },
+    {
+      "year": "2019",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2019). Kertz-Welzel, Alexandra. (2018). \"Globalizing Music Education: A Framework [Globalizando la educación musical: Un marco]\". Bloomington: Indiana University Press.",
+      "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 16, 149–152",
+      "url": ""
+    },
+    {
+      "year": "2019",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R., Belletich, O., y Wilhelmi, M. R. (2019). Motivación del estudiantado de secundaria en actividades de paisaje sonoro: Un estudio cuasiexperimental en un contexto de vulnerabilidad social.",
+      "venue": "Revista Electrónica Educare, 23(2), 1–17",
+      "url": "https://doi.org/10.15359/ree.23-2.18"
+    },
+    {
+      "year": "2018a",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2018a). La formación inicial del profesor generalista en Chile: Análisis desde la perspectiva de la educación musical.",
+      "venue": "Revista de Docencia Universitaria, 16(1), 87–102",
+      "url": "https://doi.org/10.4995/redu.2018.7038"
+    },
+    {
+      "year": "2018b",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2018b). La crisis de la educación musical como consecuencia de la decadencia de la institución educativa.",
+      "venue": "Revista de Educación, 42(2), 677–698",
+      "url": "https://doi.org/10.15517/revedu.v42i2.29055"
+    },
+    {
+      "year": "2018c",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2018c). Controversias entre la teoría curricular y la práctica educativa en la educación musical.",
+      "venue": "Revista Electrónica Complutense de Investigación en Educación Musical, 15, 83–95",
+      "url": "https://doi.org/10.5209/RECIEM.58530"
+    },
+    {
+      "year": "2018",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. y Álamos, J. E. (2018). Dirección musical en el conjunto de guitarras Guitárregas: Un liderazgo centrado en la autodeterminación del profesorado de música.",
+      "venue": "Revista Internacional de Educación Musical, 6(1), 53–61",
+      "url": "https://doi.org/10.1177/230748411800600105"
+    },
+    {
+      "year": "2017",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. (2017). El desarrollo auditivo en la primera infancia: Compendio de evidencias científicas relevantes para el profesorado.",
+      "venue": "Revista Electrónica Educare, 21(1), 1–8",
+      "url": ""
+    },
+    {
+      "year": "2017",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Angel-Alvarado, R. y Lira-Cerda, J. P. (2017). Instalaciones y recursos educativos para la educación musical según la representación social de los estudiantes chilenos.",
+      "venue": "Revista Electrónica de LEEME, (40), 1–13",
+      "url": "https://doi.org/10.7203/LEEME.40.10412"
+    },
+    {
+      "year": "2017",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Belletich, O., Angel-Alvarado, R. y Wilhelmi, M. R. (2017). Normas epistémicas en la formación musical del maestro de educación primaria.",
+      "venue": "Journal for Educators, Teachers and Trainers, 8(1), 199–213",
+      "url": ""
+    },
+    {
+      "year": "2016",
+      "type": { "en": "WoS & Scopus", "es": "WoS y Scopus" },
+      "title": "Belletich, O., Wilhelmi, M. R., Angel-Alvarado, R. (2016). La educación musical en la formación básica en España. El problema de la dispersión curricular.",
+      "venue": "Perspectiva Educacional, 55(2), 158–170",
+      "url": "https://doi.org/10.4151/07189729-Vol.55-Iss.2-Art.454"
+    }
+  ],
+  "publicationsOtherJournals": [
+    {
+      "year": "2025",
+      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "title": "Angel-Alvarado, R.; Silva-Ayarza, M.; & Masquiarán-Díaz, N. (2025). Identidades Pedagógicas y Justicia Social: Visiones del Estudiantado Universitario de Pedagogía en Música.",
+      "venue": "Enfoques Educacionales, 22(2)",
+      "url": "https://doi.org/10.5354/2735-7279.2025.76209"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "title": "Angel-Alvarado, R., Gárate-González, B., & Quiroga-Fuentes, I. (2021). Insurrection in Chile: The Effects of Neoliberalism from a Music Education Perspective.",
+      "venue": "Action, Criticism, and Theory for Music Education, 20(3), 108–31",
+      "url": "https://doi.org/10.22176/act20.3.108"
+    },
+    {
+      "year": "2021",
+      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "title": "Valdivia, C. V., & Angel-Alvarado, R. (2021). Representaciones y activismo en la educación musical: El caso de un liceo emblemático.",
+      "venue": "Revista Chilena de Pedagogía, 2(2), 105-134",
+      "url": "https://doi.org/10.5354/2452-5855.2021.58625"
+    },
+    {
+      "year": "2019",
+      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2019). Holistic Architecture for Music Education: A research design for carrying out empiric and interdisciplinary studies in didactics of music.",
+      "venue": "Revista de Investigación Musical: Territorios para el Arte, (5), 335-357",
+      "url": ""
+    },
+    {
+      "year": "2018",
+      "type": { "en": "Other Journal", "es": "Otra Revista" },
+      "title": "Angel-Alvarado, R., Cisternas, M., Molina, J., y San Martín, V. (2018). Formación inicial de educadoras preescolares: Una experiencia a centrada en la autodeterminación de la infancia preescolar.",
+      "venue": "Infancia, Educación y Aprendizaje, 4(2), 132-146",
+      "url": "https://doi.org/10.22370/ieya.2018.4.2.1058"
+    }
+  ],
+  "bookChapters": [
+    {
+      "year": "forthcoming",
+      "type": { "en": "Book Chapter · Forthcoming", "es": "Capítulo de Libro · En prensa" },
+      "title": "Angel-Alvarado, R. (forthcoming). Demystifying Equal Opportunities: Issues Regarding Social Justice in Child-Youth Orchestras from South America.",
+      "venue": "En L. de Bruin, J. Southcott, R. Crawford, & G. McPhail (eds.), Music education, social justice, and the Global South. Bloomsbury",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Silva Ponce, R., & Angel-Alvarado, R. (2024). Sociomusical identities through composition and staging: Co-constructed narratives centred on resistance.",
+      "venue": "En L. de Bruin, & J. Southcott (eds.), Guerrilla Music – Musicking as resistance, defiance and subversion. Lexington Books",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Angel-Alvarado, R. (2024). Struggling Against Inequities: Music Education and Human Rights in Times of Capitalocene.",
+      "venue": "En J. L. Aróstegui, C. Christophersen, J. Nichols, & K. Matsunobu (eds.), The SAGE Handbook of School Music Education. SAGE",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán-Díaz, N. (2024). Agencia y activismo en la formación profesional del profesorado de música: propuesta de orientaciones pedagógicas.",
+      "venue": "En R. Angel-Alvarado (ed.), Activismo, música y educación: miradas desde la realidad chilena (pp. 17-46). UAH",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Book Chapter", "es": "Capítulo de Libro" },
+      "title": "Angel-Alvarado, R., Quiroga-Fuentes, I., & Gárate-González, B. (2023). Hegemonías curriculares en la asignatura de Música: dos casos de la Provincia de Parinacota.",
+      "venue": "En I. Soto-Silva, & J. Silva-Zurita (eds.), Etnomusicología en el Chile del siglo XXI: música, identidades y territorios en el sur del mundo (pp. 205-225). Universidad de Los Lagos",
+      "url": ""
+    }
+  ],
+  "otherPublications": [
+    {
+      "year": "2025",
+      "type": { "en": "Other Publication", "es": "Otra Publicación" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N., Aróstegui, J. L., & López-Íñiguez, G. (2025). Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos.",
+      "venue": "Cuadernillo digital financiado por ANID Chile",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Edited Book", "es": "Libro Editado" },
+      "title": "Angel-Alvarado, R. (2024). Activismo, música y educación: miradas desde la realidad chilena.",
+      "venue": "Libro editado por la Universidad Alberto Hurtado",
+      "url": ""
+    }
+  ],
+  "conferencePublications": [
+    {
+      "year": "2025",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N. (2025). Caracterización de una pedagogía musical problematizadora y activista: experiencias en carreras de pedagogía en música.",
+      "venue": "VI Congreso Chileno de Investigación en Educación Musical, Universidad Alberto Hurtado, Santiago, Chile",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2024). Capitalocene and music education: controversial analysis from socio-ecological and humanising perspectives.",
+      "venue": "36th ISME World Conference, Sibelius Academy, Helsinki, Finlandia",
+      "url": ""
+    },
+    {
+      "year": "2024",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., Masquiarán-Díaz, N. (2024). Music teacher education towards human rights in Chile: Validating professional guidelines through a proof-of-concep.",
+      "venue": "2024 International Seminar of the ISME Music in Schools and Teacher Education Commission (MISTEC), Estonian Academy of Music and Theatre, Tallinn, Estonia",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2023). Capitaloceno y educación musical: miradas socioecológicas y humanizadoras.",
+      "venue": "V Congreso Chileno de Investigación en Educación Musical, Universidad Alberto Hurtado, Santiago, Chile",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2023). Volviendo a lo esencial: La música para aprender a socializar en la primera infancia.",
+      "venue": "Conferencia inaugural en XII Encuentro de Didáctica de la Música, Universidad Mayor, Santiago, Chile",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2023). Panel Plenario: Educación básica, superior y formación docente.",
+      "venue": "XXVII Seminario Latinoamericano de Educación Musical del Foro Latinoamericano de Educación Musical (FLADEM), Valparaíso, Chile",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Masquiarán, N., & Silva-Ayarza, M. (2023). ¿Promovemos una educación musical humanizadora?",
+      "venue": "XXVII Seminario Latinoamericano de Educación Musical de FLADEM, Valparaíso, Chile",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Silva-Ayarza, M., & Masquiarán, N. (2023). Formación inicial del profesorado de música desde la educación en derechos humanos: Debates en torno a un conjunto de orientaciones pedagógicas.",
+      "venue": "XIV Conferencia Regional Latinoamericana y V Panamericana de Educación Musical de la ISME, Santiago, Chile",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2023). Capitalocene and music education: Socio-ecological and humanising perspectives.",
+      "venue": "XIII International Symposium on Sociology of the Music Education, Universidad Veracruzana, México",
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2023). Educación musical en derechos humanos: Desafíos y oportunidades.",
+      "venue": "Conferencia inaugural en IX Seminario Nacional de Educación Musical FLADEM CHILE, Universidad de La Serena, Chile",
+      "url": ""
+    },
+    {
+      "year": "2022a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2022a). Capitaloceno y educación musical: miradas socioecológicas y humanizadoras.",
+      "venue": "I Congreso \"Educación Musical y Musicología. Diálogo Interdisciplinar\". Universidad de La Serena, Chile",
+      "url": ""
+    },
+    {
+      "year": "2022b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2022b). Identidades sociomusicales en el profesorado de música: casos múltiples en Chile.",
+      "venue": "XI Congreso de la Sociedad Chilena de Musicología. Universidad Alberto Hurtado, Chile",
+      "url": ""
+    },
+    {
+      "year": "2021a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2021a). Overcoming music education inequities day-to-day: Exploring some cases from Chile.",
+      "venue": "Conferencia presentada en el 12th biennial International Symposium on the Sociology of Music Education (ISSME) de la Inland Norway University of Applied Sciences, Noruega",
+      "url": "https://www.youtube.com/watch?v=XR7ngT358pA&t=41s"
+    },
+    {
+      "year": "2021b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2021b). Efectos del neoliberalismo en la educación musical de Chile.",
+      "venue": "Conferencia presentada en el 2º Encontro Internacional de Educação Musical PPGED-Uergs de la Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil",
+      "url": "https://www.youtube.com/watch?v=1u4OkD9mZdQ&t=14s"
+    },
+    {
+      "year": "2020a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2020a). Controversias e ignominias en la educación musical chilena.",
+      "venue": "Conferencia Inaugural presentada en el Encuentro Virtual de Didáctica de la Música 2020 de la Universidad Mayor, Santiago, Chile",
+      "url": "https://www.youtube.com/watch?v=OwzXLijvg8Y&t=171s"
+    },
+    {
+      "year": "2020b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2020b). Pesquisa em educação musical: Um design holístico como proposta metodológica.",
+      "venue": "Conferencia presentada en el 1º Encontro Internacional de Educação Musical PPGED-Uergs; Universidade Estadual do Rio Grande do Sul, Montenegro, Brasil",
+      "url": "https://www.youtube.com/watch?v=0zG1MNG8WVs"
+    },
+    {
+      "year": "2020c",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2020c). De la crisis a la revolución: Reflexiones basadas en el estado actual de la educación musical.",
+      "venue": "Conferencia presentada en la 5ta versión del Día de la Educación Musical de Fladem-Chile, Santiago, Chile",
+      "url": "https://www.youtube.com/watch?v=2O5NwNd49fg&t=7s"
+    },
+    {
+      "year": "2020d",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2020d). Dissemination of music education research: the Chilean case of a teacher education programme.",
+      "venue": "Póster presentado en la ISME Music in Schools and Teacher Education Commission Virtual Seminar",
+      "url": "https://mistec2020.sched.com/event/cdsk/poster-session-6"
+    },
+    {
+      "year": "2020e",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2020e). Music teacher motivation: A study based on self-determination theory.",
+      "venue": "Póster presentado en la 28th International Pre-Conference Seminar of the ISME Commission on Research in Music Education, Jyväskylä. Finlandia",
+      "url": "https://www.isme-commissions.org/research-programme.html"
+    },
+    {
+      "year": "2019",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2019). La carencia de aulas de música como reflejo de la crisis del modelo educativo.",
+      "venue": "Ponencia presentada en la XII Conferencia Regional Latinoamericana de Educación Musical y IV Conferencia Regional Panamericana de Educación Musical de la ISME, Resistencia, Argentina",
+      "url": ""
+    },
+    {
+      "year": "2018a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2018a). Autodeterminación del magisterio de música: Análisis desde la psicología ocupacional.",
+      "venue": "Ponencia presentada en el V Congreso Nacional y III Internacional de Conservatorios Superiores de Música de la Sociedad para la Educación Musical del Estado Español, Pamplona, España",
+      "url": ""
+    },
+    {
+      "year": "2018b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2018b). Teaching of musical competences: Didactical situations in Navarrese schools.",
+      "venue": "Ponencia presentada en la 26th European Association for Music in Schools Conference de la European Association for Music in Schools, Jelgava, Letonia",
+      "url": ""
+    },
+    {
+      "year": "2018",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2018). Holistic Architecture for Music Education: A proposal for empirical research in educational situations.",
+      "venue": "Ponencia presentada en la 4º International Conference on Higher Education Advances (HEAd'18), Valencia. DOI:10.4995/HEAd18.2018.8079",
+      "url": ""
+    },
+    {
+      "year": "2017",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R., Wilhelmi, M. R. y Belletich, O. (2017). Design-based research for music education: Didactical engineering.",
+      "venue": "Ponencia presentada en la European Conference Educational Research de la European Educational Research Association (EERA), Copenhague, Dinamarca",
+      "url": ""
+    },
+    {
+      "year": "2016a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2016a). La educación musical: La equidad frente al carácter optativo.",
+      "venue": "Ponencia presentada en el V Congreso Internacional Multidisciplinar de Investigación Educativa (CIMIE) de la Asociación Multidisciplinar de Investigación Educativa, Sevilla, España",
+      "url": ""
+    },
+    {
+      "year": "2016b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2016b). La motivación estudiantil en las actividades creativas.",
+      "venue": "Ponencia presentada en el IV Congreso de Educación Musical e Investigación Musical del Real Conservatorio Superior de Música de Madrid y el Instituto de Educación Musical, Madrid, España",
+      "url": ""
+    },
+    {
+      "year": "2016",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Belletich, O.; Wilhelmi, M. R., y Angel-Alvarado, R. (2016). The impact of the key competences on Music Education of Spain.",
+      "venue": "Póster y Pecha Kucha presentado en EERA, Dublín, Irlanda",
+      "url": ""
+    },
+    {
+      "year": "2015a",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2015a). Formación disciplinar en educación musical que imparten las universidades chilenas en las carreras vinculadas a la Pedagogía General Básica.",
+      "venue": "Ponencia presentada en el Congreso Internacional PEDAGOGÍA 2015 del Ministerio de Educación de la República de Cuba, La Habana, Cuba",
+      "url": ""
+    },
+    {
+      "year": "2015b",
+      "type": { "en": "Conference", "es": "Conferencia / Congreso" },
+      "title": "Angel-Alvarado, R. (2015b). Formación disciplinar en educación musical que reciben los aspirantes a profesores primarios en algunos países occidentales.",
+      "venue": "Ponencia presentada en el VIII Congreso Chileno de Musicología de la Sociedad Chilena de Musicología, Valdivia, Chile",
+      "url": ""
+    }
+  ],
+  "otherPublicActivities": [
+    {
+      "year": "2026",
+      "title": { "en": "2026. Lecture at Jorge Peña Hen Chair: \"Activism of music teachers: sociomusical identities as forms of political agency\".", "es": "2026. Conferencia en Cátedra Jorge Peña Hen: «Activismo del profesorado de música: identidades sociomusicales como formas de agencia política»." },
+      "venue": { "en": "University of La Serena, La Serena, Chile.", "es": "Universidad de La Serena, La Serena, Chile." },
+      "url": "https://userena.cl/actualidad/8391-m%C3%BAsica.-territorio-y-transformaci%C3%B3n-social-marcaron-la-primera-c%C3%A1tedra-jorge-pe%C3%B1a-hen-2026.html"
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. El Mercurio de Calama, Chile. Loa teacher leads educational musical project on human rights.", "es": "2025. El Mercurio de Calama, Chile. Docente loíno lidera proyecto educativo musical en DDHH." },
+      "venue": { "en": "Press coverage.", "es": "Prensa." },
+      "url": "https://www.mercuriocalama.cl/impresa/2025/08/27/papel"
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Atacama Noticias, Chile. Desierto Florido: The flourishing of music education in human rights.", "es": "2025. Atacama Noticias, Chile. Desierto Florido: El florecer de la educación musical en derechos humanos." },
+      "venue": { "en": "Press coverage.", "es": "Prensa." },
+      "url": "https://www.atacamanoticias.cl/2025/08/22/desierto-florido-el-florecer-de-la-educacion-musical-en-derechos-humanos/"
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena».", "es": "2025. Portal Educa, Chile. «Activismo, Música y Educación: Miradas desde la Realidad Chilena»; el nuevo libro que invita a viajar por la Educación Musical en Chile." },
+      "venue": { "en": "Portal Educa, Chile.", "es": "Portal Educa, Chile." },
+      "url": "https://portaleduca.cl/activismo-musica-y-educacion-miradas-desde-la-realidad-chilena-el-nuevo-libro-que-invita-a-viajar-por-la-educacion-musical-en-chile/"
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile.", "es": "Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "University of La Serena, La Serena, Chile.", "es": "Universidad de La Serena, La Serena, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "Universidad Adventista de Chile, Chillán, Chile.", "es": "Universidad Adventista de Chile, Chillán, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. 10th Anniversary Lecture \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Conferencia por 10° Aniversario \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "Music Programme, University of Antofagasta, Chile.", "es": "Carrera Música, Universidad de Antofagasta, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "University of Playa Ancha, Valparaíso, Chile.", "es": "Universidad de Playa Ancha, Valparaíso, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Talk \"Desierto Florido: Key orientations to promote music education in human rights\".", "es": "2025. Charla \"Desierto Florido: Orientaciones clave para promover la educación musical en derechos humanos\"." },
+      "venue": { "en": "University of Concepción, Chile.", "es": "Universidad de Concepción, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2025",
+      "title": { "en": "2025. Opening academic year lecture \"Activism as reflective practice in music teaching\".", "es": "2025. Conferencia inaugural de año académico \"El activismo como práctica reflexiva en la docencia musical\"." },
+      "venue": { "en": "Music Pedagogy Programme, University of Valparaíso, Chile.", "es": "Carrera Pedagogía en Música, Universidad de Valparaíso, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "title": { "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".", "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"." },
+      "venue": { "en": "University of Valparaíso, Chile.", "es": "Universidad de Valparaíso, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2023",
+      "title": { "en": "2023. Talk \"Music education in human rights: challenges and opportunities\".", "es": "2023. Charla \"Educación musical en derechos humanos: desafíos y oportunidades\"." },
+      "venue": { "en": "University of Concepción, Chile.", "es": "Universidad de Concepción, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2022",
+      "title": { "en": "2022. Talk \"From musicking to the sociomusical approach\".", "es": "2022. Charla \"Desde el musicking al enfoque sociomusical\"." },
+      "venue": { "en": "Colloquia on Research and Practice in Music Education, University of Playa Ancha, Chile.", "es": "Coloquios en Investigación y Práctica en Educación Musical, Universidad de Playa Ancha, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2022",
+      "title": { "en": "2022. Talk \"Towards humanising musical pedagogies: Interactions between pedagogical work and human rights\".", "es": "2022. Charla \"Hacia pedagogías musicales humanizadoras: Interacciones entre quehacer pedagógico y derechos humanos\"." },
+      "venue": { "en": "V Encounter of Mediators of Musical Art, PAMN, Ministry of Cultures, Arts and Heritage, Chile.", "es": "V Encuentro de Mediadores del Arte Musical del Programa de Apreciación de la Música Nacional (PAMN), Ministerio de las Culturas las Artes y el Patrimonio, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2022",
+      "title": { "en": "2022. Talk \"Construction of identity through music: Critical views of pedagogical relevance\".", "es": "2022. Charla \"Construcción de la identidad mediante la música: Miradas críticas de pertinencia pedagógica\"." },
+      "venue": { "en": "V FEDU-UDLA Summer Version 2022, Universidad de Las Américas, Chile.", "es": "V Escuela FEDU-UDLA Versión Verano 2022, Universidad de Las Américas, Chile." },
+      "url": "https://www.youtube.com/watch?v=05pS1Cq1vml&t=25s"
+    },
+    {
+      "year": "2021",
+      "title": { "en": "2021. Programme Profes con Actitud, organised by Rock al Patio in collaboration with SCD.", "es": "2021. Programa Profes con Actitud, organizado por Rock al Patio en colaboración con la Sociedad de Derecho de Autor, Chile." },
+      "venue": { "en": "Debate on music education.", "es": "Debate en torno a la educación musical." },
+      "url": ""
+    },
+    {
+      "year": "2020–2021",
+      "title": { "en": "2020–2021. Chair of the II and III Chilean Congress of Research in Music Education.", "es": "2020-2021. Responsable del II y III Congreso Chileno de Investigación en Educación Musical." },
+      "venue": { "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.", "es": "Organiza el Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2020",
+      "title": { "en": "2020. Scientific Committee Member. VII CONSMU.", "es": "2020. Miembro de Comité Científico. VII CONSMU." },
+      "venue": { "en": "VII National and V International Congress of Superior Conservatories of Music, Spain.", "es": "VII Congreso Nacional y V Internacional de Conservatorios Superiores de Música, España." },
+      "url": ""
+    },
+    {
+      "year": "2020",
+      "title": { "en": "2020. Encounters of Music, Education and Culture, Academic Body FIEM UV514.", "es": "2020. Encuentros de Música, Educación y Cultura, organizado por el Cuerpo Académico FIEM UV514." },
+      "venue": { "en": "University of Veracruz, Mexico. Interview with Rolando Angel-Alvarado.", "es": "Universidad de Veracruz, México. Entrevista a Rolando Angel-Alvarado." },
+      "url": "https://www.youtube.com/watch?v=A6ISEUJ2AiU"
+    },
+    {
+      "year": "2019",
+      "title": { "en": "2019. General Coordinator of the Chilean Congress for Music Pedagogy Students.", "es": "2019. Coordinador General del Congreso Chileno para Estudiantes de Pedagogía en Música." },
+      "venue": { "en": "Institute of Music, Alberto Hurtado University, Santiago, Chile.", "es": "Instituto de Música de la Universidad Alberto Hurtado, Santiago, Chile." },
+      "url": ""
+    },
+    {
+      "year": "2017",
+      "title": { "en": "2017. Chair of the Paper Session on Music Education.", "es": "2017. Presidente de la Sesión de Ponencias sobre Educación Musical." },
+      "venue": { "en": "European Conference Educational Research, Copenhagen, Denmark.", "es": "European Conference Educational Research, Copenhague, Dinamarca." },
+      "url": ""
+    }
+  ],
+  "researchProjects": [
+    {
+      "period": { "en": "2023–2026", "es": "2023-2026" },
+      "role": { "en": "Principal Investigator · Fondecyt Initiation in Research 2023 (folio 11230492)", "es": "Investigador Responsable · Fondecyt de Iniciación en Investigación 2023 (folio 11230492)" },
+      "title": { "en": "\"Characterisation of a problematising and activist music pedagogy: Experiences in music teacher education programs\"", "es": "«Caracterización de una pedagogía musical problematizadora y activista: Experiencias en carreras de Pedagogía en Música»" },
+      "detail": { "en": "2023–2026.", "es": "2023-2026." }
+    },
+    {
+      "period": { "en": "2021–2022", "es": "2021-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "Projects \"Semanas del Rock 2021\" and \"Semanas del Rock 2022\"", "es": "Proyectos «Semanas del Rock 2021» y «Semanas del Rock 2022»" },
+      "detail": { "en": "Funded by the Ministry of Cultures, Arts and Heritage. Lead: IMIChile.", "es": "Financiados por el Ministerio de las Culturas, las Artes y el Patrimonio. Responsable: IMIChile." }
+    },
+    {
+      "period": { "en": "2020–2022", "es": "2020-2022" },
+      "role": { "en": "Collaborating Researcher", "es": "Investigador Colaborador" },
+      "title": { "en": "\"Subaltern knowledge and critical pedagogies in music education internationally: Towards Southern epistemologies in music education\"", "es": "«Saberes subalternos y pedagogías críticas en la educación musical a escala internacional: Hacia epistemologías del Sur en la educación musical»" },
+      "detail": { "en": "2020–2022, funded by University of Costa Rica, C0209. Lead: Guillermo Rosabal-Coto.", "es": "2020-2022, financiado por la Universidad de Costa Rica, C0209. Responsable: Guillermo Rosabal-Coto." }
+    },
+    {
+      "period": { "en": "2017–2020", "es": "2017-2020" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Sociomusical approach in the Chilean school panorama\"", "es": "«Enfoque sociomusical en el panorama escolar chileno»" },
+      "detail": { "en": "2017–2020, backed by Rotaract San Fernando within the project \"Creemos Armonía\".", "es": "2017-2020, respaldado por la entidad Rotaract San Fernando en el marco del proyecto «Creemos Armonía»." }
+    },
+    {
+      "period": { "en": "2019–2021", "es": "2019-2021" },
+      "role": { "en": "Principal Investigator", "es": "Investigador Principal" },
+      "title": { "en": "\"Inequity in Chilean music education\"", "es": "«Inequidad en la educación musical chilena»" },
+      "detail": { "en": "2019–2021, self-funded.", "es": "2019-2021, de financiación propia." }
+    }
+  ],
+  "doctoralJuries": [
+    {
+      "year": "2023",
+      "role": { "en": "International Reviewer / Evaluator", "es": "Revisor/evaluador internacional" },
+      "title": { "en": "Doctoral dissertation by Irene Martínez Cantero, Doctoral Programme in Psychology, Autonomous University of Madrid (Spain)", "es": "Memoria de tesis doctoral presentada por Irene Martínez Cantero en el Programa de Doctorado en Psicología, Universidad Autónoma de Madrid (España)" },
+      "detail": { "en": "Titled \"Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música\".", "es": "Titulada «Oportunidades, entornos y trayectorias implícitos en los motivos de inicio de los estudios extraescolares de Música»." }
+    },
+    {
+      "year": "2022",
+      "role": { "en": "Committee Member (Vocal)", "es": "Vocal en Tribunal de Tesis Doctoral" },
+      "title": { "en": "Doctoral dissertation presented on November 28, 2022 by Pedro Antonio Rodríguez Cortés, Doctoral Programme in Education, Universitat Jaume I (Spain)", "es": "Tesis Doctoral presentada el 28 de noviembre del 2022 por Pedro Antonio Rodríguez Cortés en el Programa de Doctorado en Educación, Universitat Jaume I (España)" },
+      "detail": { "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".", "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»." }
+    },
+    {
+      "year": "2022",
+      "role": { "en": "International Reviewer / Evaluator", "es": "Revisor/evaluador internacional" },
+      "title": { "en": "Doctoral dissertation by Pedro Antonio Rodríguez Cortés, Universitat Jaume I (Spain)", "es": "Memoria de tesis doctoral presentada por Pedro Antonio Rodríguez Cortés en la Universitat Jaume I (España)" },
+      "detail": { "en": "Titled \"Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI\".", "es": "Titulada «Nuevas aproximaciones didácticas al contexto y el significado musical del repertorio para viola de los siglos XX-XXI»." }
+    }
+  ],
+  "awardsAndEditorial": [
+    {
+      "period": { "en": "2018 – 2026", "es": "2018 – 2026" },
+      "org": { "en": "International Society for Music Education (ISME)", "es": "International Society for Music Education (ISME)" },
+      "title": { "en": "Editorial Board Member RIEM (2018–2024) & IJME (2020–2026); RIEM Guest Editor \"Entender la educación musical como derecho humano\" (2021–2022)", "es": "Miembro de Consejo Editorial RIEM (2018-2024) e IJME (2020-2026); Editor invitado RIEM número «Entender la educación musical como derecho humano» (2021-2022)" },
+      "url": ""
+    },
+    {
+      "period": { "en": "2020 – 2021", "es": "2020 – 2021" },
+      "org": { "en": "Revista Electrónica de LEEME", "es": "Revista Electrónica de LEEME" },
+      "title": { "en": "Guest editor for special issue \"Desafíos de la educación musical en el Sur Global\" (2020–2021)", "es": "Editor invitado en número: «Desafíos de la educación musical en el Sur Global» (2020-2021)" },
+      "url": "https://ojs.uv.es/index.php/LEEME/article/view/22122"
+    },
+    {
+      "period": { "en": "2020 – Present", "es": "2020 – Actualidad" },
+      "org": { "en": "UAHC", "es": "UAHC" },
+      "title": { "en": "Permanent Editorial Board Member (2020–present), Revista ACTOS", "es": "Miembro permanente del Consejo Editorial (2020-actualidad), Revista ACTOS" },
+      "url": ""
+    },
+    {
+      "period": { "en": "2016", "es": "2016" },
+      "org": { "en": "European Educational Research Association (2016)", "es": "European Educational Research Association (2016)" },
+      "title": { "en": "Dublin, Ireland · Emerging Researcher Grant Winner", "es": "Dublín, Irlanda · Ganador de una beca como Investigador Emergente" },
+      "url": "https://goo.gl/EkZsEQ"
+    },
+    {
+      "period": { "en": "October 2015 – September 2018", "es": "Octubre 2015 – septiembre 2018" },
+      "org": { "en": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)", "es": "Comisión Nacional de Investigación Científica y Tecnológica (CONICYT)" },
+      "title": { "en": "Santiago de Chile · Fellow of \"Doctorado en el Extranjero Becas Chile: Convocatoria 2015\", Grant No. 72160356", "es": "Santiago de Chile · Becario del programa «Doctorado en el Extranjero Becas Chile: Convocatoria 2015», Nro. 72160356" },
+      "url": ""
+    }
+  ],
+  "otherItems": [
+    {
+      "title": { "en": "Musician and producer in Guitárregas (2005–2015)", "es": "Músico y productor en Guitárregas (2005–2015)" },
+      "detail": { "en": "Musician and producer (Contrastes).", "es": "Músico y productor (Contrastes)." },
+      "links": [
+        { "label": "Musician (YouTube)", "url": "https://www.youtube.com/watch?v=7zONBBWFmso" },
+        { "label": "Producer & Musician (Apple Music - Contrastes)", "url": "https://music.apple.com/au/album/contrastes/1078683759" }
+      ]
+    },
+    {
+      "title": { "en": "Baritone in UPLACED Madrigal Ensemble (2007–2010)", "es": "Barítono en el Conjunto de Madrigalistas UPLACED (2007–2010)" },
+      "detail": { "en": "University of Playa Ancha Madrigal Ensemble.", "es": "Conjunto de Madrigalistas de la Universidad de Playa Ancha." },
+      "links": [
+        { "label": "Performance (YouTube)", "url": "https://www.youtube.com/watch?v=cyLtX7g43tA" }
+      ]
+    },
+    {
+      "title": { "en": "Member of the Association of Researchers in Arts and Humanities", "es": "Miembro de la Asociación de Investigadores en Artes y Humanidades" },
+      "detail": { "en": "Academic association membership.", "es": "Membresía académica." },
+      "links": []
+    }
+  ],
+  "references": [
+    {
+      "name": "Dr. Juan Carlos Poveda",
+      "role": { "en": "Director of the Institute of Music, Alberto Hurtado University", "es": "Director del Instituto de Música, Universidad Alberto Hurtado" },
+      "email": "jpoveda@uahurtado.cl"
+    },
+    {
+      "name": "Dr. Miguel R. Wilhelmi",
+      "role": { "en": "Full Professor, Department of Statistics, Computer Science and Mathematics, UPNA", "es": "Catedrático, Departamento de Estadística, Informática y Matemáticas, UPNA" },
+      "email": "miguelr.wilhelmi@unavarra.es"
+    },
+    {
+      "name": "Dra. Heidi Westerlund",
+      "role": { "en": "Professor responsible for doctoral studies at the Sibelius Academy in Helsinki", "es": "Catedrática responsable de los estudios doctorales en Academia Sibelius de Helsinki" },
+      "email": "heidi.westerlund@uniarts.fi"
+    }
+  ]
+}
+```[cite: 1]
+
+---
+
+### 3. `index.html`
 
 ```html
 <!DOCTYPE html>
@@ -52,29 +1116,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rolando Angel-Alvarado — Academic CV</title>
+  <title>Rolando Alfredo Angel-Alvarado — Academic CV</title>
   <style>
     :root {
       --bg: #111312;
-      --surface: rgba(24, 27, 25, 0.86);
-      --surface-2: rgba(32, 36, 34, 0.88);
+      --surface: rgba(24, 27, 25, 0.84);
+      --surface-2: rgba(32, 36, 34, 0.86);
       --text: #f3efe6;
       --muted: #b0a99c;
       --border: rgba(214, 206, 190, 0.16);
       --accent: #95bfa7;
-      --accent-soft: rgba(149, 191, 167, 0.14);
+      --accent-soft: rgba(149, 191, 167, 0.15);
       --tag-bg: rgba(243, 239, 230, 0.06);
       --map-land: #252b27;
       --map-stroke: #3c4640;
       --map-line: #6d917d;
-      --wave-1: rgba(149, 191, 167, 0.14);
-      --wave-2: rgba(196, 169, 118, 0.10);
-      --wave-3: rgba(149, 191, 167, 0.07);
+      --wave-1: rgba(149, 191, 167, 0.28);
+      --wave-2: rgba(214, 184, 126, 0.22);
+      --wave-3: rgba(149, 191, 167, 0.18);
     }
     [data-theme="light"] {
       --bg: #f5f2ec;
-      --surface: rgba(255, 253, 249, 0.90);
-      --surface-2: rgba(250, 247, 241, 0.92);
+      --surface: rgba(255, 253, 249, 0.88);
+      --surface-2: rgba(250, 247, 241, 0.90);
       --text: #1c1b18;
       --muted: #5c584f;
       --border: rgba(28, 27, 24, 0.14);
@@ -84,9 +1148,9 @@
       --map-land: #e7e1d4;
       --map-stroke: #c6beae;
       --map-line: #6b8878;
-      --wave-1: rgba(56, 88, 71, 0.10);
-      --wave-2: rgba(145, 112, 56, 0.07);
-      --wave-3: rgba(56, 88, 71, 0.05);
+      --wave-1: rgba(56, 88, 71, 0.16);
+      --wave-2: rgba(145, 112, 56, 0.12);
+      --wave-3: rgba(56, 88, 71, 0.10);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -132,14 +1196,14 @@
     }
     .nav {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
     }
     .nav a {
       color: var(--muted);
       text-decoration: none;
-      padding: 4px 2px;
+      padding: 3px 2px;
     }
     .nav a:hover { color: var(--accent); }
     .controls { display: flex; gap: 8px; align-items: center; }
@@ -162,7 +1226,7 @@
       color: #ffffff;
     }
     .container {
-      max-width: 980px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 36px 24px 80px;
     }
@@ -174,19 +1238,18 @@
       padding: 28px 32px;
       margin-bottom: 22px;
     }
-    .hero-header {
+    .hero-top-row {
       display: flex;
-      align-items: center;
-      gap: 24px;
-      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 22px;
       margin-bottom: 16px;
     }
     .avatar-wrap {
-      width: 112px;
-      height: 112px;
+      width: 116px;
+      height: 116px;
       border-radius: 50%;
       overflow: hidden;
-      border: 2px solid var(--accent);
+      border: 2.5px solid var(--accent);
       background: var(--surface-2);
       flex-shrink: 0;
       display: flex;
@@ -199,12 +1262,11 @@
       object-fit: cover;
       display: block;
     }
-    .avatar-img.hidden {
-      display: none;
-    }
+    .avatar-img.hidden { display: none; }
+    .hero-identity { flex: 1; min-width: 0; }
     .hero h1 {
       margin: 0 0 6px;
-      font-size: 2.1rem;
+      font-size: 2rem;
       font-weight: 600;
       line-height: 1.2;
     }
@@ -218,7 +1280,7 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    .summary { font-size: 1.02rem; margin: 0; }
+    .summary { font-size: 1rem; margin: 0; }
     .tags, .links {
       display: flex;
       gap: 8px;
@@ -255,6 +1317,14 @@
     h2 {
       margin: 0 0 18px;
       font-size: 1.45rem;
+      font-weight: 600;
+    }
+    h3.subhead {
+      margin: 22px 0 12px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 1.08rem;
+      color: var(--accent);
       font-weight: 600;
     }
     .map-grid {
@@ -358,10 +1428,10 @@
       font-size: 0.9rem;
     }
     .entry {
-      padding: 14px 0;
+      padding: 12px 0;
       border-top: 1px solid var(--border);
     }
-    .entry:first-of-type { border-top: 0; padding-top: 0; }
+    .entry:first-child { border-top: 0; padding-top: 0; }
     .entry-period {
       font-size: 0.82rem;
       color: var(--muted);
@@ -369,31 +1439,49 @@
     }
     .entry-title {
       font-weight: 700;
-      font-size: 1.02rem;
+      font-size: 0.98rem;
       margin-top: 2px;
     }
     .entry-org {
       color: var(--accent);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       margin-top: 2px;
     }
     .entry-detail {
       color: var(--muted);
-      font-size: 0.92rem;
-      margin-top: 5px;
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+    .inline-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 6px;
     }
     a.pub-link {
       color: var(--accent);
       text-decoration: none;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       word-break: break-word;
     }
     a.pub-link:hover { text-decoration: underline; }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
+    .contact-layout {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+      flex-wrap: wrap;
       margin-top: 8px;
+    }
+    .contact-avatar {
+      width: 92px;
+      height: 92px;
+    }
+    .contact-grid {
+      flex: 1;
+      min-width: 260px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
     }
     .contact-card {
       background: var(--surface-2);
@@ -424,8 +1512,10 @@
     }
     @media (max-width: 640px) {
       .hero, section { padding: 20px; }
-      .hero h1 { font-size: 1.7rem; }
-      .avatar-wrap { width: 92px; height: 92px; }
+      .hero-top-row { align-items: center; }
+      .hero h1 { font-size: 1.65rem; }
+      .avatar-wrap { width: 88px; height: 88px; }
+      .contact-avatar { width: 76px; height: 76px; }
     }
   </style>
 </head>
@@ -433,7 +1523,7 @@
   <canvas id="soundwave-bg" aria-hidden="true"></canvas>
 
   <header class="topbar sans">
-    <a class="brand" href="#top" id="brand-name">Rolando Angel-Alvarado</a>
+    <a class="brand" href="#top" id="brand-name">Rolando Alfredo Angel-Alvarado</a>
     <nav class="nav" id="nav-links"></nav>
     <div class="controls">
       <button class="btn active" id="lang-en" type="button">EN</button>
@@ -444,17 +1534,17 @@
 
   <main class="container" id="top">
     <div class="hero">
-      <div class="hero-header">
+      <div class="hero-top-row">
         <div class="avatar-wrap" id="avatar-wrap">
           <img
             class="avatar-img"
             id="hero-photo"
             src="assets/profile.jpg"
-            alt="Rolando Angel-Alvarado"
+            alt="Rolando Alfredo Angel-Alvarado"
           />
         </div>
-        <div>
-          <h1 id="hero-name">Rolando Angel-Alvarado</h1>
+        <div class="hero-identity">
+          <h1 id="hero-name">Rolando Alfredo Angel-Alvarado</h1>
           <div class="role sans" id="hero-role"></div>
           <div class="submeta sans" id="hero-submeta"></div>
         </div>
@@ -463,62 +1553,6 @@
       <div class="tags sans" id="hero-tags"></div>
       <div class="links sans" id="hero-links"></div>
     </div>
-
-    <section id="network-map">
-      <div class="kicker sans" id="kicker-map"></div>
-      <h2 id="title-map"></h2>
-      <div class="map-grid">
-        <div class="map-box">
-          <svg class="map-svg" viewBox="0 0 640 320" role="img" aria-label="Interactive academic network map">
-            <path class="map-land" d="M75,45 L185,38 L215,82 L175,132 L120,145 L82,110 Z" />
-            <path class="map-land" d="M165,152 L225,162 L245,215 L210,295 L178,302 L162,230 Z" />
-            <path class="map-land" d="M305,45 L385,40 L405,88 L365,115 L305,105 Z" />
-            <path class="map-land" d="M315,122 L385,125 L408,185 L372,248 L325,235 L312,175 Z" />
-            <path class="map-land" d="M405,50 L545,52 L575,115 L525,165 L435,155 L405,105 Z" />
-            <path class="map-land" d="M495,210 L565,205 L582,252 L530,275 L492,250 Z" />
-
-            <path class="map-arc" d="M176,238 Q182,246 184,254" />
-            <path class="map-arc" d="M176,238 Q174,244 173,249" />
-            <path class="map-arc" d="M176,238 Q265,135 322,76" />
-            <path class="map-arc" d="M176,238 Q285,110 368,54" />
-            <path class="map-arc" d="M176,238 Q275,120 345,62" />
-
-            <g class="map-node active" data-node="laserena" transform="translate(176, 238)">
-              <circle r="7"></circle>
-              <text class="map-label" x="10" y="4">La Serena (ULS)</text>
-            </g>
-            <g class="map-node" data-node="santiago" transform="translate(184, 254)">
-              <circle r="6.5"></circle>
-              <text class="map-label" x="10" y="4">Santiago (UAH/UChile)</text>
-            </g>
-            <g class="map-node" data-node="valparaiso" transform="translate(173, 249)">
-              <circle r="6"></circle>
-              <text class="map-label" x="-92" y="4">Valparaíso</text>
-            </g>
-            <g class="map-node" data-node="pamplona" transform="translate(322, 76)">
-              <circle r="7"></circle>
-              <text class="map-label" x="10" y="4">Pamplona (UPNA)</text>
-            </g>
-            <g class="map-node" data-node="helsinki" transform="translate(368, 54)">
-              <circle r="7"></circle>
-              <text class="map-label" x="10" y="4">Helsinki (SibA)</text>
-            </g>
-            <g class="map-node" data-node="europe" transform="translate(345, 62)">
-              <circle r="6"></circle>
-              <text class="map-label" x="10" y="16">DE / ES / ISME</text>
-            </g>
-          </svg>
-        </div>
-
-        <div class="map-panel sans">
-          <div class="node-buttons" id="map-buttons"></div>
-          <div class="entry-period" id="map-detail-period"></div>
-          <div class="entry-title" id="map-detail-title"></div>
-          <div class="entry-org" id="map-detail-place"></div>
-          <p class="entry-detail" id="map-detail-desc"></p>
-        </div>
-      </div>
-    </section>
 
     <div class="toolbar sans">
       <input
@@ -541,24 +1575,117 @@
       <div class="kicker sans" id="kicker-edu"></div>
       <h2 id="title-edu"></h2>
       <div id="education-list"></div>
+      <h3 class="subhead sans" id="subtitle-stays"></h3>
+      <div id="stays-list"></div>
     </section>
 
     <section id="publications">
       <div class="kicker sans" id="kicker-pub"></div>
       <h2 id="title-pub"></h2>
-      <div id="publications-list"></div>
+      <h3 class="subhead sans" id="subtitle-wos"></h3>
+      <div id="pub-wos-list"></div>
+      <h3 class="subhead sans" id="subtitle-other-journals"></h3>
+      <div id="pub-other-journals-list"></div>
+      <h3 class="subhead sans" id="subtitle-chapters"></h3>
+      <div id="pub-chapters-list"></div>
+      <h3 class="subhead sans" id="subtitle-other-pubs"></h3>
+      <div id="pub-other-list"></div>
+      <h3 class="subhead sans" id="subtitle-conferences"></h3>
+      <div id="pub-conferences-list"></div>
     </section>
 
     <section id="projects">
       <div class="kicker sans" id="kicker-proj"></div>
       <h2 id="title-proj"></h2>
+      <h3 class="subhead sans" id="subtitle-activities"></h3>
+      <div id="activities-list"></div>
+      <h3 class="subhead sans" id="subtitle-projects"></h3>
       <div id="projects-list"></div>
+      <h3 class="subhead sans" id="subtitle-juries"></h3>
+      <div id="juries-list"></div>
+      <h3 class="subhead sans" id="subtitle-awards"></h3>
+      <div id="awards-list"></div>
+      <h3 class="subhead sans" id="subtitle-other"></h3>
+      <div id="other-list"></div>
+      <h3 class="subhead sans" id="subtitle-references"></h3>
+      <div id="references-list"></div>
+    </section>
+
+    <section id="network-map">
+      <div class="kicker sans" id="kicker-map"></div>
+      <h2 id="title-map"></h2>
+      <div class="map-grid">
+        <div class="map-box">
+          <svg class="map-svg" viewBox="0 0 640 320" role="img" aria-label="Interactive academic network map">
+            <path class="map-land" d="M75,45 L185,38 L215,82 L175,132 L120,145 L82,110 Z" />
+            <path class="map-land" d="M165,152 L225,162 L245,215 L210,295 L178,302 L162,230 Z" />
+            <path class="map-land" d="M305,45 L385,40 L405,88 L365,115 L305,105 Z" />
+            <path class="map-land" d="M315,122 L385,125 L408,185 L372,248 L325,235 L312,175 Z" />
+            <path class="map-land" d="M405,50 L545,52 L575,115 L525,165 L435,155 L405,105 Z" />
+            <path class="map-land" d="M495,210 L565,205 L582,252 L530,275 L492,250 Z" />
+
+            <path class="map-arc" d="M176,238 Q182,246 184,254" />
+            <path class="map-arc" d="M176,238 Q174,244 173,249" />
+            <path class="map-arc" d="M176,238 Q180,255 186,272" />
+            <path class="map-arc" d="M176,238 Q265,135 322,76" />
+            <path class="map-arc" d="M176,238 Q285,110 368,54" />
+            <path class="map-arc" d="M176,238 Q275,120 345,62" />
+
+            <g class="map-node active" data-node="laserena" transform="translate(176, 238)">
+              <circle r="7"></circle>
+              <text class="map-label" x="10" y="4">La Serena (ULS)</text>
+            </g>
+            <g class="map-node" data-node="santiago" transform="translate(184, 254)">
+              <circle r="6.5"></circle>
+              <text class="map-label" x="10" y="4">Santiago (UAH/UChile)</text>
+            </g>
+            <g class="map-node" data-node="valdivia" transform="translate(186, 272)">
+              <circle r="6"></circle>
+              <text class="map-label" x="10" y="4">Valdivia (UACh)</text>
+            </g>
+            <g class="map-node" data-node="valparaiso" transform="translate(173, 249)">
+              <circle r="6"></circle>
+              <text class="map-label" x="-92" y="4">Valparaíso</text>
+            </g>
+            <g class="map-node" data-node="pamplona" transform="translate(322, 76)">
+              <circle r="7"></circle>
+              <text class="map-label" x="10" y="4">Pamplona (UPNA)</text>
+            </g>
+            <g class="map-node" data-node="helsinki" transform="translate(368, 54)">
+              <circle r="7"></circle>
+              <text class="map-label" x="10" y="4">Helsinki (SibA)</text>
+            </g>
+            <g class="map-node" data-node="europe" transform="translate(345, 62)">
+              <circle r="6"></circle>
+              <text class="map-label" x="10" y="16">Granada &amp; Oldenburg</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-panel sans">
+          <div class="node-buttons" id="map-buttons"></div>
+          <div class="entry-period" id="map-detail-period"></div>
+          <div class="entry-title" id="map-detail-title"></div>
+          <div class="entry-org" id="map-detail-place"></div>
+          <p class="entry-detail" id="map-detail-desc"></p>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
       <div class="kicker sans" id="kicker-contact"></div>
       <h2 id="title-contact"></h2>
-      <div class="contact-grid sans" id="contact-grid"></div>
+      <div class="contact-layout sans">
+        <div class="avatar-wrap contact-avatar" id="contact-avatar-wrap">
+          <img
+            class="avatar-img"
+            id="contact-photo"
+            src="assets/profile.jpg"
+            alt="Rolando Alfredo Angel-Alvarado"
+          />
+        </div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
     </section>
   </main>
 
@@ -583,13 +1710,13 @@
 
       function drawWave(baseY, amp, freq, speedOffset, color, lineWidth) {
         ctx.beginPath();
-        const step = 8;
+        const step = 6;
         for (let x = 0; x <= width + step; x += step) {
-          const envelope = 0.65 + 0.35 * Math.sin((x / Math.max(width, 1)) * Math.PI);
+          const envelope = 0.72 + 0.28 * Math.sin((x / Math.max(width, 1)) * Math.PI);
           const y =
             baseY +
             Math.sin(x * freq + phase + speedOffset) * amp * envelope +
-            Math.cos(x * (freq * 0.5) - phase * 0.6) * (amp * 0.35);
+            Math.cos(x * (freq * 0.55) - phase * 0.65) * (amp * 0.4);
           if (x === 0) ctx.moveTo(x, y);
           else ctx.lineTo(x, y);
         }
@@ -607,26 +1734,26 @@
 
         for (let i = 0; i < 4; i++) {
           drawWave(
-            height * (0.22 + i * 0.18),
-            18 + i * 5,
-            0.0045 + i * 0.0008,
-            i * 0.9,
+            height * (0.20 + i * 0.19),
+            24 + i * 6,
+            0.0048 + i * 0.0009,
+            i * 0.95,
             i % 2 === 0 ? w1 : w3,
-            1.4
+            1.9
           );
         }
         for (let j = 0; j < 2; j++) {
           drawWave(
-            height * (0.35 + j * 0.35),
-            26 + j * 8,
-            0.0032 + j * 0.001,
+            height * (0.32 + j * 0.38),
+            34 + j * 9,
+            0.0034 + j * 0.001,
             j * 1.7 + 0.4,
             w2,
-            1.2
+            1.6
           );
         }
 
-        phase += 0.014;
+        phase += 0.016;
         requestAnimationFrame(frame);
       }
 
@@ -640,63 +1767,97 @@
         pageTitleSuffix: "Academic CV",
         nav: [
           { href: "#top", label: "Profile" },
-          { href: "#network-map", label: "Map" },
           { href: "#experience", label: "01 · Experience" },
           { href: "#education", label: "02 · Education" },
           { href: "#publications", label: "03 · Publications" },
-          { href: "#projects", label: "04 · Projects" },
-          { href: "#contact", label: "05 · Contact" }
+          { href: "#projects", label: "04 · Projects & Service" },
+          { href: "#network-map", label: "05 · Network Map" },
+          { href: "#contact", label: "06 · Contact" }
         ],
-        kickerMap: "Interactive Academic & Mobility Map",
-        titleMap: "Research Hubs, Stays & International Network",
-        searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights)...",
-        clearBtn: "Reset",
-        noMatches: "No matching entries for this filter.",
         kickerExp: "01 · Appointments & Trajectory",
         titleExp: "Academic Experience",
         kickerEdu: "02 · Degrees, Postgraduate & Research Stays",
         titleEdu: "Relevant University Education",
-        kickerPub: "03 · Indexed Articles & Chapters",
-        titlePub: "Selected Publications",
-        kickerProj: "04 · Grants, Editorial Roles & Artistic Trajectory",
-        titleProj: "Research Projects, Service & Practice",
-        kickerContact: "05 · Academic & Personal Coordinates",
+        subtitleStays: "Academic Stays",
+        kickerPub: "03 · Articles, Chapters & Conferences",
+        titlePub: "Publications",
+        subtitleWos: "Publications in Web of Science and Scopus Indexed Journals",
+        subtitleOtherJournals: "Publications in Other Journals",
+        subtitleChapters: "Book Chapters",
+        subtitleOtherPubs: "Other Publications",
+        subtitleConferences: "Conference & Congress Publications",
+        kickerProj: "04 · Activities, Grants, Doctoral Juries, Awards & References",
+        titleProj: "Research Projects, Service, Activities & References",
+        subtitleActivities: "Other Public Activities",
+        subtitleProjects: "Research Projects",
+        subtitleJuries: "Participation in Doctoral Dissertation Juries",
+        subtitleAwards: "Awards, Recognition & Editorial Boards",
+        subtitleOther: "Other",
+        subtitleReferences: "References",
+        kickerMap: "05 · Research Hubs, Stays & International Network",
+        titleMap: "Interactive Academic & Mobility Map",
+        kickerContact: "06 · Academic & Personal Coordinates",
         titleContact: "Contact",
-        personalLabel: "Personal Email",
+        searchPlaceholder: "Filter by keyword, university, year, or topic (e.g., Fondecyt, 2026, human rights, Granada)...",
+        clearBtn: "Reset",
+        noMatches: "No matching entries for this filter.",
+        rutLabel: "ID / RUT",
+        birthLabel: "Birth",
+        phoneLabel: "Mobile",
         institutionalLabel: "Institutional Email",
+        personalLabel: "Personal Email",
         locationLabel: "Location",
-        footer: "Rolando Angel-Alvarado · Academic CV on GitHub Pages"
+        workAddressLabel: "Work Address",
+        personalAddressLabel: "Personal Address",
+        footer: "Rolando Alfredo Angel-Alvarado · Academic CV on GitHub Pages"
       },
       es: {
         pageTitleSuffix: "CV Académico",
         nav: [
           { href: "#top", label: "Perfil" },
-          { href: "#network-map", label: "Mapa" },
           { href: "#experience", label: "01 · Trayectoria" },
           { href: "#education", label: "02 · Formación" },
           { href: "#publications", label: "03 · Publicaciones" },
-          { href: "#projects", label: "04 · Proyectos" },
-          { href: "#contact", label: "05 · Contacto" }
+          { href: "#projects", label: "04 · Proyectos y Gestión" },
+          { href: "#network-map", label: "05 · Mapa de Red" },
+          { href: "#contact", label: "06 · Contacto" }
         ],
-        kickerMap: "Mapa Interactivo de Red y Trayectoria",
-        titleMap: "Sedes de Investigación, Pasantías y Red Académica",
-        searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos)...",
-        clearBtn: "Limpiar",
-        noMatches: "No hay registros que coincidan con el filtro.",
         kickerExp: "01 · Cargos y Trayectoria",
         titleExp: "Experiencia Académica",
-        kickerEdu: "02 · Grados, Postgrados y Pasantías",
+        kickerEdu: "02 · Grados, Postgrados y Estancias",
         titleEdu: "Formación Universitaria Relevante",
-        kickerPub: "03 · Artículos Indexados y Capítulos",
-        titlePub: "Publicaciones Seleccionadas",
-        kickerProj: "04 · Proyectos, Consejos Editoriales y Práctica Musical",
-        titleProj: "Investigación, Gestión y Trayectoria",
-        kickerContact: "05 · Coordenadas Académicas y de Contacto",
+        subtitleStays: "Estancias Académicas",
+        kickerPub: "03 · Artículos, Capítulos y Congresos",
+        titlePub: "Publicaciones",
+        subtitleWos: "Publicaciones en Revistas Indexadas en Web of Science y Scopus",
+        subtitleOtherJournals: "Publicaciones en Otras Revistas",
+        subtitleChapters: "Capítulos de Libro",
+        subtitleOtherPubs: "Otras Publicaciones",
+        subtitleConferences: "Publicaciones en Conferencias y Congresos",
+        kickerProj: "04 · Actividades, Proyectos, Tribunales, Premios y Referencias",
+        titleProj: "Investigación, Gestión, Actividades y Referencias",
+        subtitleActivities: "Otras Actividades Públicas",
+        subtitleProjects: "Proyectos de Investigación",
+        subtitleJuries: "Participación en Tribunales de Tesis Doctoral",
+        subtitleAwards: "Premios, Reconocimientos y Consejos Editoriales",
+        subtitleOther: "Otros",
+        subtitleReferences: "Referencias",
+        kickerMap: "05 · Sedes de Investigación, Estancias y Red Académica",
+        titleMap: "Mapa Interactivo de Red y Trayectoria",
+        kickerContact: "06 · Coordenadas Académicas y de Contacto",
         titleContact: "Contacto",
-        personalLabel: "Correo Personal",
+        searchPlaceholder: "Filtrar por palabra clave, institución, año o tema (ej. Fondecyt, 2026, derechos humanos, Granada)...",
+        clearBtn: "Limpiar",
+        noMatches: "No hay registros que coincidan con el filtro.",
+        rutLabel: "RUT",
+        birthLabel: "Nacimiento",
+        phoneLabel: "Móvil",
         institutionalLabel: "Correo Institucional",
+        personalLabel: "Correo Personal",
         locationLabel: "Ubicación",
-        footer: "Rolando Angel-Alvarado · CV Académico en GitHub Pages"
+        workAddressLabel: "Dirección Laboral",
+        personalAddressLabel: "Dirección Personal",
+        footer: "Rolando Alfredo Angel-Alvarado · CV Académico en GitHub Pages"
       }
     };
 
@@ -717,12 +1878,33 @@
 
     function renderEntries(containerId, list, mapper, noMatchesText) {
       const el = document.getElementById(containerId);
+      if (!el) return;
       const filtered = (list || []).filter(matchesFilter);
       if (!filtered.length) {
         el.innerHTML = `<p class="empty-msg sans">${noMatchesText}</p>`;
         return;
       }
       el.innerHTML = filtered.map(mapper).join("");
+    }
+
+    function renderPubList(containerId, list, noMatchesText) {
+      renderEntries(
+        containerId,
+        list,
+        (pub) => `
+          <div class="entry">
+            <div class="entry-period sans">${pick(pub.year)} · ${pick(pub.type)}</div>
+            <div class="entry-title">${pub.title}</div>
+            <div class="entry-org sans">${pub.venue || ""}</div>
+            ${
+              pub.url
+                ? `<div class="sans"><a class="pub-link" href="${pub.url}" target="_blank" rel="noopener noreferrer">${pub.url}</a></div>`
+                : ""
+            }
+          </div>
+        `,
+        noMatchesText
+      );
     }
 
     function renderMap() {
@@ -766,41 +1948,76 @@
         .map((n) => `<a href="${n.href}">${n.label}</a>`)
         .join("");
 
-      document.getElementById("kicker-map").textContent = t.kickerMap;
-      document.getElementById("title-map").textContent = t.titleMap;
+      const mapKeys = [
+        "kicker-exp", "title-exp",
+        "kicker-edu", "title-edu", "subtitle-stays",
+        "kicker-pub", "title-pub", "subtitle-wos", "subtitle-other-journals",
+        "subtitle-chapters", "subtitle-other-pubs", "subtitle-conferences",
+        "kicker-proj", "title-proj", "subtitle-activities", "subtitle-projects",
+        "subtitle-juries", "subtitle-awards", "subtitle-other", "subtitle-references",
+        "kicker-map", "title-map",
+        "kicker-contact", "title-contact",
+        "footer-text", "clear-search"
+      ];
+      const propMap = {
+        "kicker-exp": "kickerExp",
+        "title-exp": "titleExp",
+        "kicker-edu": "kickerEdu",
+        "title-edu": "titleEdu",
+        "subtitle-stays": "subtitleStays",
+        "kicker-pub": "kickerPub",
+        "title-pub": "titlePub",
+        "subtitle-wos": "subtitleWos",
+        "subtitle-other-journals": "subtitleOtherJournals",
+        "subtitle-chapters": "subtitleChapters",
+        "subtitle-other-pubs": "subtitleOtherPubs",
+        "subtitle-conferences": "subtitleConferences",
+        "kicker-proj": "kickerProj",
+        "title-proj": "titleProj",
+        "subtitle-activities": "subtitleActivities",
+        "subtitle-projects": "subtitleProjects",
+        "subtitle-juries": "subtitleJuries",
+        "subtitle-awards": "subtitleAwards",
+        "subtitle-other": "subtitleOther",
+        "subtitle-references": "subtitleReferences",
+        "kicker-map": "kickerMap",
+        "title-map": "titleMap",
+        "kicker-contact": "kickerContact",
+        "title-contact": "titleContact",
+        "footer-text": "footer",
+        "clear-search": "clearBtn"
+      };
+      mapKeys.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = t[propMap[id]];
+      });
 
-      const searchEl = document.getElementById("cv-search");
-      searchEl.placeholder = t.searchPlaceholder;
-      document.getElementById("clear-search").textContent = t.clearBtn;
-
-      document.getElementById("kicker-exp").textContent = t.kickerExp;
-      document.getElementById("title-exp").textContent = t.titleExp;
-      document.getElementById("kicker-edu").textContent = t.kickerEdu;
-      document.getElementById("title-edu").textContent = t.titleEdu;
-      document.getElementById("kicker-pub").textContent = t.kickerPub;
-      document.getElementById("title-pub").textContent = t.titlePub;
-      document.getElementById("kicker-proj").textContent = t.kickerProj;
-      document.getElementById("title-proj").textContent = t.titleProj;
-      document.getElementById("kicker-contact").textContent = t.kickerContact;
-      document.getElementById("title-contact").textContent = t.titleContact;
-      document.getElementById("footer-text").textContent = t.footer;
+      document.getElementById("cv-search").placeholder = t.searchPlaceholder;
 
       if (profileData) {
-        const name = profileData.name || "Rolando Angel-Alvarado";
+        const name = profileData.name || "Rolando Alfredo Angel-Alvarado";
         document.title = `${name} — ${t.pageTitleSuffix}`;
         document.getElementById("brand-name").textContent = name;
         document.getElementById("hero-name").textContent = name;
         document.getElementById("hero-role").textContent = pick(profileData.role);
-        document.getElementById("hero-submeta").textContent =
-          [pick(profileData.affiliation), pick(profileData.location)].filter(Boolean).join(" · ");
+        document.getElementById("hero-submeta").textContent = [
+          pick(profileData.affiliation),
+          pick(profileData.birth),
+          profileData.rut ? `${t.rutLabel}: ${profileData.rut}` : ""
+        ]
+          .filter(Boolean)
+          .join(" · ");
         document.getElementById("hero-summary").textContent = pick(profileData.summary);
 
-        const imgEl = document.getElementById("hero-photo");
-        imgEl.alt = name;
-        if (profileData.photo) {
-          imgEl.src = profileData.photo;
-          imgEl.classList.remove("hidden");
-        }
+        ["hero-photo", "contact-photo"].forEach((id) => {
+          const imgEl = document.getElementById(id);
+          if (!imgEl) return;
+          imgEl.alt = name;
+          if (profileData.photo) {
+            imgEl.src = profileData.photo;
+            imgEl.classList.remove("hidden");
+          }
+        });
 
         const tags = (profileData.researchLines && profileData.researchLines[currentLang]) || [];
         document.getElementById("hero-tags").innerHTML = tags
@@ -824,8 +2041,16 @@
             <div>${profileData.email || ""}</div>
           </div>
           <div class="contact-card">
-            <div class="contact-label">${t.locationLabel}</div>
-            <div>${pick(profileData.location)}</div>
+            <div class="contact-label">${t.phoneLabel}</div>
+            <div>${profileData.phone || ""}</div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-label">${t.workAddressLabel}</div>
+            <div>${pick(profileData.workAddress)}</div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-label">${t.personalAddressLabel}</div>
+            <div>${pick(profileData.personalAddress)}</div>
           </div>
         `;
       }
@@ -862,16 +2087,36 @@
         );
 
         renderEntries(
-          "publications-list",
-          cvData.publications,
-          (pub) => `
+          "stays-list",
+          cvData.academicStays,
+          (item) => `
             <div class="entry">
-              <div class="entry-period sans">${pick(pub.year)} · ${pick(pub.type)}</div>
-              <div class="entry-title">${pick(pub.title)}</div>
-              <div class="entry-org sans">${pick(pub.venue)}</div>
+              <div class="entry-period sans">${pick(item.period)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-org sans">${pick(item.institution)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderPubList("pub-wos-list", cvData.publicationsWosScopus, t.noMatches);
+        renderPubList("pub-other-journals-list", cvData.publicationsOtherJournals, t.noMatches);
+        renderPubList("pub-chapters-list", cvData.bookChapters, t.noMatches);
+        renderPubList("pub-other-list", cvData.otherPublications, t.noMatches);
+        renderPubList("pub-conferences-list", cvData.conferencePublications, t.noMatches);
+
+        renderEntries(
+          "activities-list",
+          cvData.otherPublicActivities,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.year)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-org sans">${pick(item.venue)}</div>
               ${
-                pub.url
-                  ? `<div class="sans"><a class="pub-link" href="${pub.url}" target="_blank" rel="noopener noreferrer">${pub.url}</a></div>`
+                item.url
+                  ? `<div class="sans"><a class="pub-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a></div>`
                   : ""
               }
             </div>
@@ -881,7 +2126,7 @@
 
         renderEntries(
           "projects-list",
-          cvData.projectsAndService,
+          cvData.researchProjects,
           (item) => `
             <div class="entry">
               <div class="entry-period sans">${pick(item.period)}</div>
@@ -892,11 +2137,82 @@
           `,
           t.noMatches
         );
+
+        renderEntries(
+          "juries-list",
+          cvData.doctoralJuries,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.year)} · ${pick(item.role)}</div>
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "awards-list",
+          cvData.awardsAndEditorial,
+          (item) => `
+            <div class="entry">
+              <div class="entry-period sans">${pick(item.period)}</div>
+              <div class="entry-title">${pick(item.org)}</div>
+              <div class="entry-detail">${pick(item.title)}</div>
+              ${
+                item.url
+                  ? `<div class="sans"><a class="pub-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a></div>`
+                  : ""
+              }
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "other-list",
+          cvData.otherItems,
+          (item) => `
+            <div class="entry">
+              <div class="entry-title">${pick(item.title)}</div>
+              <div class="entry-detail">${pick(item.detail)}</div>
+              ${
+                (item.links || []).length
+                  ? `<div class="inline-links sans">${item.links
+                      .map(
+                        (l) =>
+                          `<a class="pub-link" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`
+                      )
+                      .join("")}</div>`
+                  : ""
+              }
+            </div>
+          `,
+          t.noMatches
+        );
+
+        renderEntries(
+          "references-list",
+          cvData.references,
+          (item) => `
+            <div class="entry">
+              <div class="entry-title">${item.name}</div>
+              <div class="entry-org sans">${pick(item.role)}</div>
+              <div class="entry-detail sans">${item.email || ""}</div>
+            </div>
+          `,
+          t.noMatches
+        );
       }
     }
 
-    document.getElementById("hero-photo").addEventListener("error", function () {
-      this.classList.add("hidden");
+    ["hero-photo", "contact-photo"].forEach((id) => {
+      const imgEl = document.getElementById(id);
+      if (imgEl) {
+        imgEl.addEventListener("error", function () {
+          this.classList.add("hidden");
+        });
+      }
     });
 
     document.querySelectorAll(".map-node").forEach((g) => {
@@ -944,3 +2260,4 @@
   </script>
 </body>
 </html>
+```[cite: 1]
